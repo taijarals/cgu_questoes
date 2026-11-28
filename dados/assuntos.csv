@@ -1,0 +1,72 @@
+prova,disciplina,item,assunto
+P1,"Estado, democracia, direitos e ciência política",1,Estado e legitimidade
+P1,"Estado, democracia, direitos e ciência política",2,"Democracia, representação e participação"
+P1,"Estado, democracia, direitos e ciência política",3,Federalismo e capacidade estatal
+P1,"Estado, democracia, direitos e ciência política",4,Ordem constitucional e direitos
+P1,"Estado, democracia, direitos e ciência política",5,Valor público e controle institucional
+P1,"Estado, democracia, direitos e ciência política",6,"Corrupção, clientelismo, patronagem, nepotismo e captura"
+P1,"Estado, democracia, direitos e ciência política",7,"Incentivos, ação coletiva e captura de políticas"
+P1,"Estado, democracia, direitos e ciência política",8,Consequências e respostas à corrupção
+P1,"Estado, democracia, direitos e ciência política",9,Estado e desenvolvimento econômico
+P1,"Sociedade brasileira, desigualdades, diversidade e desenvolvimento",1,Fundamentos sociológicos
+P1,"Sociedade brasileira, desigualdades, diversidade e desenvolvimento",2,Formação social e cidadania brasileira
+P1,"Sociedade brasileira, desigualdades, diversidade e desenvolvimento",3,"População, território e trabalho"
+P1,"Sociedade brasileira, desigualdades, diversidade e desenvolvimento",4,Diversidade e acesso a direitos
+P1,"Sociedade brasileira, desigualdades, diversidade e desenvolvimento",5,"Desenvolvimento, pobreza e indicadores sociais"
+P1,Ética pública e responsabilidade profissional,1,Fundamentos da ética pública
+P1,Ética pública e responsabilidade profissional,2,Deveres e conduta profissional
+P1,Ética pública e responsabilidade profissional,3,"Conflitos de interesses, impedimento e suspeição"
+P1,Ética pública e responsabilidade profissional,4,Relações de trabalho e atendimento
+P1,Ética pública e responsabilidade profissional,5,Integridade institucional
+P1,Administração pública e fundamentos de políticas públicas,1,Organização administrativa
+P1,Administração pública e fundamentos de políticas públicas,2,Modelos de administração pública
+P1,Administração pública e fundamentos de políticas públicas,3,Ciclo de políticas públicas
+P1,Administração pública e fundamentos de políticas públicas,4,Planejamento e orçamento
+P1,Administração pública e fundamentos de políticas públicas,5,Serviços públicos e transformação digital
+P2,"Fundamentos de governança, riscos e integridade pública e privada",1,Governança e responsabilidades
+P2,"Fundamentos de governança, riscos e integridade pública e privada",2,Riscos e controles essenciais
+P2,"Fundamentos de governança, riscos e integridade pública e privada",3,Integridade pública
+P2,"Fundamentos de governança, riscos e integridade pública e privada",4,Integridade privada
+P2,"Fundamentos de governança, riscos e integridade pública e privada",5,Prevenção e melhoria institucional
+P2,"Fundamentos de transparência, ouvidoria e participação social",1,Acesso à informação
+P2,"Fundamentos de transparência, ouvidoria e participação social",2,Transparência e proteção de dados
+P2,"Fundamentos de transparência, ouvidoria e participação social",3,Ouvidoria e proteção das pessoas
+P2,"Fundamentos de transparência, ouvidoria e participação social",4,Participação e melhoria de serviços
+P2,"Fundamentos de transparência, ouvidoria e participação social",5,Integridade da informação e comunicação
+P2,"Fundamentos de direito público aplicado, controle e responsabilização",1,Decisão administrativa
+P2,"Fundamentos de direito público aplicado, controle e responsabilização",2,Processo e garantias
+P2,"Fundamentos de direito público aplicado, controle e responsabilização",3,Funções de controle e melhoria da gestão
+P2,"Fundamentos de direito público aplicado, controle e responsabilização",4,Responsabilização introdutória
+P2,"Fundamentos de direito público aplicado, controle e responsabilização",5,Proteção e encaminhamento
+P2,"Fundamentos de evidências, dados e inteligência artificial",1,Perguntas e fontes
+P2,"Fundamentos de evidências, dados e inteligência artificial",2,Leitura de dados e indicadores
+P2,"Fundamentos de evidências, dados e inteligência artificial",3,"Inferências, causalidade e erros de raciocínio"
+P2,"Fundamentos de evidências, dados e inteligência artificial",4,Integridade da evidência e proteção
+P2,"Fundamentos de evidências, dados e inteligência artificial",5,Uso responsável de IA
+P2,Fundamentos de auditoria governamental e atuação integrada da CGU,1,"Propósito, serviços e papéis"
+P2,Fundamentos de auditoria governamental e atuação integrada da CGU,2,Ciclo do trabalho de auditoria
+P2,Fundamentos de auditoria governamental e atuação integrada da CGU,3,Evidência e conclusão
+P2,Fundamentos de auditoria governamental e atuação integrada da CGU,4,Comunicação e acompanhamento
+P2,Fundamentos de auditoria governamental e atuação integrada da CGU,5,Integração entre funções da CGU
+P3,"Estatística, programação e análise de dados",1,Exploração e descrição
+P3,"Estatística, programação e análise de dados",2,"Probabilidade e inferência: amostragem, estimação, intervalos e testes"
+P3,"Estatística, programação e análise de dados",3,"Relações entre variáveis: correlação, regressão e causalidade"
+P3,"Estatística, programação e análise de dados",4,Programação para análise (Python)
+P3,"Estatística, programação e análise de dados",5,Preparação e transformação de dados
+P3,"Engenharia, arquitetura e governança de dados",1,Modelagem e arquiteturas de dados
+P3,"Engenharia, arquitetura e governança de dados",2,SQL e consultas analíticas
+P3,"Engenharia, arquitetura e governança de dados",3,Ingestão e integração (ETL/ELT)
+P3,"Engenharia, arquitetura e governança de dados",4,Processamento distribuído
+P3,"Engenharia, arquitetura e governança de dados",5,Qualidade e rastreabilidade
+P3,"Engenharia, arquitetura e governança de dados",6,Compartilhamento e proteção
+P3,Aprendizado de máquina e inteligência artificial,1,Seleção e construção de modelos
+P3,Aprendizado de máquina e inteligência artificial,2,Validação e generalização
+P3,Aprendizado de máquina e inteligência artificial,3,Métricas e efeitos das decisões
+P3,Aprendizado de máquina e inteligência artificial,4,Redes neurais
+P3,Aprendizado de máquina e inteligência artificial,5,Linguagem natural e modelos generativos
+P3,Aprendizado de máquina e inteligência artificial,6,Agentes e uso seguro de ferramentas
+P3,"Operação, governança e gestão de soluções de dados e IA",1,Ciclo de vida e MLOps
+P3,"Operação, governança e gestão de soluções de dados e IA",2,Sustentação de soluções analíticas
+P3,"Operação, governança e gestão de soluções de dados e IA",3,Governança e responsabilidade
+P3,"Operação, governança e gestão de soluções de dados e IA",4,Gestão de produtos de dados
+P3,"Operação, governança e gestão de soluções de dados e IA",5,Contratação e controle de soluções
