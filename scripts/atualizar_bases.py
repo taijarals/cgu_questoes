@@ -2,12 +2,12 @@
 
 Cada planilha simulados/CGU_Simulado_Rodada_NN.xlsx contém UMA rodada
 (abas "Rodada" e "Questões"; ver scripts/modelo_rodada.py). A lista oficial de
-assuntos é scripts/edital.csv, com a redação do edital. Prova, disciplina e
+assuntos é scripts/edital.csv e a de subitens, scripts/edital_subitens.csv, com a redação do edital. Prova, disciplina e
 assunto de cada questão são sempre regravados a partir do Código.
 
 Saídas:
   dados/assuntos.csv    – os 71 assuntos do edital (codigo, prova, disciplina, item, assunto)
-  dados/historico.csv   – todas as questões de todas as rodadas
+  dados/historico.csv   – todas as questões de todas as rodadas (com o subitem do edital)
   dados/prioridades.csv – um assunto por linha, ordenado pela prioridade de estudo
   dados/contexto.md     – resumo enxuto para o chat ler antes de montar uma rodada
   dados/avisos.txt      – linhas fora do padrão (vazio quando está tudo certo)
@@ -28,6 +28,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "simulados"
 DADOS = RAIZ / "dados"
 EDITAL = RAIZ / "scripts" / "edital.csv"
+SUBITENS = RAIZ / "scripts" / "edital_subitens.csv"
 
 # Prova oficial: itens e peso. Pontos de um assunto = itens × peso ÷ nº de assuntos da prova (igual ao painel).
 PROVA = {"P1": (40, 1, 8), "P2": (40, 1, 12), "P3": (90, 2, 54)}
@@ -74,6 +75,12 @@ def main() -> int:
         edital = list(csv.DictReader(f))
     por_codigo = {e["codigo"]: e for e in edital}
     por_nome = {(chave(e["disciplina"]), chave(e["assunto"])): e for e in edital}
+    with open(SUBITENS, encoding="utf-8") as f:
+        subitens = list(csv.DictReader(f))
+    sub_por_id = {s["id"]: s for s in subitens}
+    subs_do = defaultdict(list)
+    for s_ in subitens:
+        subs_do[s_["codigo"]].append(s_)
     n_assuntos = defaultdict(int)
     for e in edital:
         n_assuntos[e["prova"]] += 1
@@ -119,6 +126,23 @@ def main() -> int:
                 avisos.append(f"{onde}: Nº questão ausente ou repetido.")
             numeros.add(num)
             e = por_codigo.get(get(l, "Código").upper())
+            sub = get(l, "Subitem").upper().rstrip(".")
+            if sub and e and re.fullmatch(r"\d+(\.\d+)+", sub):
+                sub = f"{e['codigo'][:4]}.{sub}"
+            if sub and sub not in sub_por_id:
+                avisos.append(f"{onde}: Subitem '{get(l, 'Subitem')}' não existe no edital.")
+                sub = ""
+            if not e and sub:
+                e = por_codigo[sub_por_id[sub]["codigo"]]
+                avisos.append(f"{onde}: sem Código válido; assunto deduzido do subitem ({e['codigo']}).")
+            if e and sub and sub_por_id[sub]["codigo"] != e["codigo"]:
+                avisos.append(f"{onde}: Subitem {sub} não pertence ao assunto {e['codigo']}.")
+                sub = ""
+            if e and not sub:
+                if len(subs_do[e["codigo"]]) == 1:
+                    sub = subs_do[e["codigo"]][0]["id"]
+                else:
+                    avisos.append(f"{onde}: sem Subitem.")
             if not e:
                 e = por_nome.get((chave(get(l, "Disciplina")), chave(get(l, "Assunto"))))
                 if e:
@@ -133,7 +157,7 @@ def main() -> int:
                 avisos.append(f"{onde}: Sua resposta '{get(l, 'Sua resposta')}' inválida (use C, E ou B).")
             hist.append({
                 "rodada": rod, "data": datas.get(rod, ""), "questao": num,
-                "codigo": e["codigo"] if e else get(l, "Código"),
+                "codigo": e["codigo"] if e else get(l, "Código"), "subitem": sub,
                 "prova": e["prova"] if e else get(l, "Prova"),
                 "disciplina": e["disciplina"] if e else get(l, "Disciplina"),
                 "assunto": e["assunto"] if e else get(l, "Assunto"),
@@ -155,7 +179,7 @@ def main() -> int:
         w.writerow(["codigo", "prova", "disciplina", "item", "assunto"])
         w.writerows([e["codigo"], e["prova"], e["disciplina"], e["item"], e["assunto"]] for e in edital)
 
-    campos = ["rodada", "data", "questao", "codigo", "prova", "disciplina", "assunto", "tema",
+    campos = ["rodada", "data", "questao", "codigo", "subitem", "prova", "disciplina", "assunto", "tema",
               "enunciado", "gabarito", "resposta", "observacao"]
     with open(DADOS / "historico.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore")
@@ -166,10 +190,13 @@ def main() -> int:
     cont = defaultdict(lambda: [0, 0, 0])
     ultima = {}
     prova_t = defaultdict(lambda: [0, 0, 0])
+    sub_t = defaultdict(lambda: [0, 0, 0])
     for h in validas:
         k = {"Certo": 0, "Errado": 1, "Em branco": 2}[h["resultado"]]
         cont[h["codigo"]][k] += 1
         prova_t[h["prova"]][k] += 1
+        if h["subitem"]:
+            sub_t[h["subitem"]][k] += 1
         ultima[h["codigo"]] = max(ultima.get(h["codigo"], ""), h["rodada"])
     media = {p: liq(*prova_t[p]) or 0 for p in PROVA}
     prio = []
@@ -183,16 +210,19 @@ def main() -> int:
         status = ("Não treinado" if n == 0 else "Crítico" if net < .25 else "Atenção" if net < .6 else "Bom")
         prio.append({**e, "questoes": n, "certas": c, "erradas": er, "brancos": b, "liquido": pct(net),
                      "ultima_rodada": ultima.get(e["codigo"], ""), "status": status,
-                     "acao": "Estudar" if n == 0 else "Revisar", "pontos_em_jogo": round(risco, 2)})
+                     "acao": "Estudar" if n == 0 else "Revisar", "pontos_em_jogo": round(risco, 2),
+                     "sub_total": len(subs_do[e["codigo"]]),
+                     "sub_cobertos": sum(1 for s_ in subs_do[e["codigo"]] if s_["id"] in sub_t)})
     prio.sort(key=lambda x: -x["pontos_em_jogo"])
     with open(DADOS / "prioridades.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["posicao", "codigo", "prova", "disciplina", "assunto", "questoes", "certas", "erradas",
-                    "brancos", "liquido", "status", "ultima_rodada", "acao", "pontos_em_jogo"])
+                    "brancos", "liquido", "status", "ultima_rodada", "acao", "pontos_em_jogo",
+                    "subitens_cobertos", "subitens_total"])
         for i, x in enumerate(prio, 1):
             w.writerow([i, x["codigo"], x["prova"], x["disciplina"], x["assunto"], x["questoes"], x["certas"],
                         x["erradas"], x["brancos"], x["liquido"], x["status"], x["ultima_rodada"], x["acao"],
-                        f"{x['pontos_em_jogo']:.2f}"])
+                        f"{x['pontos_em_jogo']:.2f}", x["sub_cobertos"], x["sub_total"]])
 
     # Contexto para o chat
     L = ["# Contexto dos simulados CGU 2026 (gerado automaticamente — não editar)", "",
@@ -211,11 +241,25 @@ def main() -> int:
     L += [f"| Total | | | | | | {tot:.1f} de 260 | 78 |", "",
           "## Prioridade por assunto (maior primeiro)", "",
           "Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma conta do painel.", "",
-          "| # | Código | Assunto | Q | C/E/B | Líquido | Status | Última | Pts |", "|---|---|---|---|---|---|---|---|---|"]
+          "| # | Código | Assunto | Q | C/E/B | Líquido | Status | Última | Pts | Subitens cobertos |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     for i, x in enumerate(prio, 1):
         L.append(f"| {i} | {x['codigo']} | {x['assunto']} | {x['questoes']} | "
                  f"{x['certas']}/{x['erradas']}/{x['brancos']} | {x['liquido'] or '—'} | {x['status']} | "
-                 f"{x['ultima_rodada'] or '—'} | {x['pontos_em_jogo']:.1f} |")
+                 f"{x['ultima_rodada'] or '—'} | {x['pontos_em_jogo']:.1f} | {x['sub_cobertos']}/{x['sub_total']} |")
+    # Subitens: os nunca cobrados e os com erro/branco, na ordem da prioridade do assunto
+    nunca = [(x["codigo"], s_) for x in prio for s_ in subs_do[x["codigo"]] if s_["id"] not in sub_t]
+    L += ["", f"## Subitens nunca cobrados ({len(nunca)} de {len(subitens)}) — na ordem de prioridade do assunto", "",
+          "Texto completo de cada subitem em `scripts/edital_subitens.csv`.", ""]
+    for c in dict.fromkeys(c for c, _ in nunca):
+        L.append(f"- **{c}:** " + " · ".join(f"{s_['id']} {s_['texto'][:70].rstrip(' ;,.')}…"
+                                             if len(s_['texto']) > 70 else f"{s_['id']} {s_['texto'].rstrip('.')}"
+                                             for cc, s_ in nunca if cc == c))
+    fracos = [(sid, t) for sid, t in sub_t.items() if t[1] + t[2] > 0]
+    fracos.sort(key=lambda x: (-(x[1][1] + x[1][2]), x[0]))
+    L += ["", "## Subitens com erros ou brancos (acumulado)", "",
+          "| Subitem | C/E/B |", "|---|---|"]
+    L += [f"| {sid} | {t[0]}/{t[1]}/{t[2]} |" for sid, t in fracos]
     # Erros e brancos ainda não "resolvidos" (última aparição do mesmo enunciado não foi acerto)
     ult_enun = {}
     for h in validas:
@@ -224,21 +268,21 @@ def main() -> int:
                   key=lambda h: (h["codigo"], h["rodada"]))
     L += ["", f"## Itens para revisão ({len(pend)}) — errados ou em branco na última vez em que apareceram", "",
           "Use como base para questões de revisão com enunciado e contexto diferentes.", "",
-          "| Código | Rodada | Resultado | Gabarito | Enunciado |", "|---|---|---|---|---|"]
+          "| Subitem | Rodada | Resultado | Gabarito | Enunciado |", "|---|---|---|---|---|"]
     for h in pend:
-        L.append(f"| {h['codigo']} | {h['rodada']} | {h['resultado']} | {h['gabarito']} | "
+        L.append(f"| {h['subitem'] or h['codigo']} | {h['rodada']} | {h['resultado']} | {h['gabarito']} | "
                  f"{h['enunciado'].replace('|', '/')} |")
     rec = rodadas[-2:]
     L += ["", f"## Temas das últimas rodadas ({', '.join(rec) or '—'}) — evitar repetir em bloco", ""]
     for r in rec:
-        temas = [f"{h['codigo']} {h['tema'] or h['enunciado'][:70] + '…'}" for h in validas if h["rodada"] == r]
+        temas = [f"{h['subitem'] or h['codigo']} {h['tema'] or h['enunciado'][:70] + '…'}" for h in validas if h["rodada"] == r]
         L.append(f"- **{r}:** " + "; ".join(temas))
     (DADOS / "contexto.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
     (DADOS / "avisos.txt").write_text("\n".join(avisos) + ("\n" if avisos else ""), encoding="utf-8")
     for a in avisos:
         print("  aviso:", a)
-    print(f"{len(edital)} assuntos, {len(hist)} questões ({len(validas)} válidas), "
+    print(f"{len(edital)} assuntos, {len(subitens)} subitens ({len(sub_t)} cobertos), {len(hist)} questões ({len(validas)} válidas), "
           f"rodadas {', '.join(rodadas)}; próxima {proxima}; {len(avisos)} aviso(s).")
     return 0
 
