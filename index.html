@@ -159,7 +159,7 @@ summary{cursor:pointer;color:var(--ink);min-height:32px}
 
 <section class="band upd" id="atualizar">
   <h2>De onde vêm os dados</h2>
-  <p class="sub">Ao fim de cada rodada, o ChatGPT salva a planilha nova em <code>simulados/</code>. O GitHub converte automaticamente a mais recente em <code>dados/historico.csv</code> e <code>dados/assuntos.csv</code>, que é o que este painel lê, e republica a página em cerca de um minuto. Depois é só recarregar.</p>
+  <p class="sub">Ao fim de cada rodada, o chat salva uma planilha só daquela rodada em <code>simulados/</code>. O GitHub junta todas em <code>dados/historico.csv</code>, com os assuntos na redação do edital (<code>dados/assuntos.csv</code>), e republica a página em cerca de um minuto. Depois é só recarregar.</p>
   <div class="inner">
     <button type="button" class="file" id="recarregar">Recarregar dados</button>
     <span id="msg"></span>
