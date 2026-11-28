@@ -1,61 +1,49 @@
 # cgu_questoes
 
-Controle dos simulados para o concurso da CGU 2026 (AFFC – Tecnologia da Informação – Ciência de Dados).
+Controle dos simulados para o concurso da CGU 2026 (AFFC – Tecnologia da Informação – Ciência de Dados, Cebraspe).
 
 **Painel:** https://taijarals.github.io/cgu_questoes/
+**Prompt para abrir um chat de simulado:** [`PROMPT.md`](PROMPT.md)
+
+## Base única: a redação do edital
+
+Os 71 assuntos estão em [`scripts/edital.csv`](scripts/edital.csv), com a **redação literal do edital** (itens 15.2.2, 15.2.3 e 15.2.4, cargo 2) e um código `Pn.d.i` (prova, disciplina na ordem do edital, item). Esse código é a chave de tudo: planilhas, CSVs, painel e frases.
 
 ## Quem mexe em quê
 
 | Pasta / arquivo | Quem altera | O que é |
 |---|---|---|
-| `simulados/` | **ChatGPT** | Planilhas Excel de controle, uma versão por rodada. |
-| `dados/` | **automático** (GitHub Actions) | Bases em CSV geradas a partir da planilha mais recente. Não editar à mão. |
-| `index.html`, `scripts/`, `.github/` | **Claude** | Painel, script de conversão e automação. |
+| `simulados/` | **chat do simulado** (ChatGPT ou Claude) | Uma planilha por rodada: `CGU_Simulado_Rodada_NN.xlsx`. |
+| `frases/frases.md` | **chat do simulado** | Frases corretas para ouvir e fixar. |
+| `dados/` | **automático** (GitHub Actions) | Bases geradas a partir de todas as planilhas. Não editar à mão. |
+| `PROMPT.md`, `index.html`, `scripts/`, `modelos/`, `.github/` | **Claude** | Prompt, painel, scripts, modelo de planilha e automação. |
+| `simulados/legado/` | ninguém | Planilhas cumulativas antigas (R01–R09), só como arquivo. O script não lê. |
 
-A cada push, o GitHub roda `scripts/atualizar_bases.py`, regrava `dados/historico.csv` e `dados/assuntos.csv` a partir da planilha de **maior número de rodada** em `simulados/` e publica o painel atualizado. Leva cerca de um minuto.
+A cada push, o GitHub roda `scripts/atualizar_bases.py`, que lê **todas** as planilhas de `simulados/` (uma rodada cada) e regrava:
 
----
+| Arquivo | Conteúdo |
+|---|---|
+| `dados/assuntos.csv` | Os 71 assuntos do edital. |
+| `dados/historico.csv` | Todas as questões de todas as rodadas. |
+| `dados/prioridades.csv` | Um assunto por linha, ordenado pelos pontos em jogo (mesma conta do painel). |
+| `dados/contexto.md` | Resumo para o chat ler antes de montar uma rodada: próxima rodada, desempenho por prova, prioridades, itens para revisão e temas recentes. |
+| `dados/avisos.txt` | Linhas fora do padrão. Vazio = tudo certo. |
 
-## Instruções para o ChatGPT
+## Instruções para o chat que salva uma rodada
 
-Ao final de cada rodada:
+1. **Número da rodada:** liste `simulados/` e use o maior `Rodada_NN` + 1 (confira com a linha “Próxima rodada” de `dados/contexto.md`).
+2. **Planilha:** parta de [`modelos/Modelo_Rodada.xlsx`](modelos/Modelo_Rodada.xlsx). Preencha só as questões **desta** rodada.
+   - Aba `Rodada`: Rodada (`R10`), Data (`dd/mm/aaaa`), Modalidade (`20`, `50`, `85`, `20-P1`, `20-P2` ou `20-P3`).
+   - Aba `Questões`: cabeçalho na linha 3, dados a partir da linha 4, colunas `Rodada | Nº questão | Código | Prova | Disciplina | Assunto | Tema | Enunciado | Gabarito | Sua resposta | Resultado | Observação`.
+   - **Código** obrigatório e existente na aba `Edital`. Prova, Disciplina e Assunto copiados da mesma linha da aba `Edital` (o script regrava a partir do código, de todo modo).
+   - Gabarito `C`/`E`; Sua resposta `C`/`E`/`B`; Resultado `Certo`/`Errado`/`Em branco`; Tema = o conceito específico cobrado, em poucas palavras.
+   - Não renomeie abas nem colunas.
+3. Salve como `simulados/CGU_Simulado_Rodada_NN.xlsx` (dois dígitos). Nunca altere planilhas de outras rodadas.
+4. Commit: `Rodada NN: X questões`. Não altere nada fora de `simulados/` e `frases/`.
+5. **Conferência:** o número de linhas e o placar (certas, erradas, em branco) batem com o relatório dado ao usuário. Cerca de um minuto depois do push, `dados/avisos.txt` deve estar vazio.
 
-1. Atualize a planilha de controle como já vem fazendo e salve uma **nova** versão em `simulados/` com o nome `CGU_Controle_de_Simulados_Rodada_NN.xlsx`, em que `NN` é o número da rodada com dois dígitos (`Rodada_10`, `Rodada_11`…). Não sobrescreva nem apague as versões anteriores.
-2. Faça o commit com a mensagem `Rodada NN: X questões`.
-3. **Não altere** nada fora de `simulados/` (nem `dados/`, nem `index.html`, nem `scripts/`).
-
-### O que a planilha precisa ter
-
-O painel lê apenas duas abas. As outras (Resumo, Questões Rxx) podem continuar existindo como hoje.
-
-**Aba `Controle`:** a lista dos 71 assuntos do edital, com o cabeçalho iniciando por `Prova` e uma linha por assunto (prova, disciplina, item, assunto). Não renomeie os assuntos. A data de cada rodada, quando houver, vai na célula ao lado do título `Rodada NN` do cabeçalho.
-
-**Aba `Histórico de questões`:** **todas** as questões de **todas** as rodadas, acumuladas, uma por linha, a partir da linha 4, nestas colunas:
-
-| Coluna | Conteúdo | Regra |
-|---|---|---|
-| A | Rodada | `R10`, `R11`… |
-| B | Nº questão | 1, 2, 3… sem repetir dentro da rodada |
-| C | Prova | `P1`, `P2` ou `P3` |
-| D | Disciplina | Copiada exatamente da aba Controle |
-| E | Assunto | Copiado exatamente da aba Controle, da mesma linha da disciplina |
-| F | Enunciado | Texto completo do item |
-| G | Gabarito | `C` ou `E` |
-| H | Sua resposta | `C`, `E` ou `B` (em branco) |
-| I | Resultado | `Certo`, `Errado` ou `Em branco` (o painel recalcula por G e H) |
-| J | Observação | Opcional |
-
-Uma questão que não aparece no Histórico não entra no painel, mesmo que esteja em outra aba. Linhas com assunto escrito diferente da aba Controle, ou com gabarito/resposta fora do padrão, ficam de fora da contagem e aparecem em uma lista de avisos no fim do painel.
-
-### Conferência antes do commit
-
-1. O Histórico tem as questões da rodada nova **e** de todas as anteriores.
-2. A contagem de certas, erradas e em branco da rodada bate com o placar informado ao usuário.
-3. O nome do arquivo segue `CGU_Controle_de_Simulados_Rodada_NN.xlsx`.
-
----
-
-## Cálculo usado no painel
+## Cálculo usado no painel e em `prioridades.csv`
 
 - Líquido = (certas − erradas) ÷ questões feitas, com as em branco contando no total.
 - Projeção na objetiva = líquido de cada prova × itens do edital × peso (P1: 40 × 1, P2: 40 × 1, P3: 90 × 2; máximo 260). Mínimos: P1 8, P2 12, P3 54, total 78.
+- Pontos em jogo de um assunto = (1 − líquido ajustado) × itens × peso ÷ nº de assuntos da prova. O líquido ajustado puxa o do assunto para a média da prova quando há poucas questões; assunto nunca treinado usa a média da prova − 15 pontos.
