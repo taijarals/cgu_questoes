@@ -2,59 +2,60 @@
 
 Controle dos simulados para o concurso da CGU 2026 (AFFC – Tecnologia da Informação – Ciência de Dados).
 
-- **Painel:** https://taijarals.github.io/cgu_questoes/ (lê os arquivos de `dados/` a cada abertura)
-- **Dados:** `dados/historico.csv` (uma linha por questão respondida) e `dados/assuntos.csv` (os 71 itens principais do edital, seção 15.2)
-- **Arquivo antigo:** `simulados/` guarda as planilhas Excel das rodadas 01 a 06, só como histórico. O painel não lê esses arquivos.
+**Painel:** https://taijarals.github.io/cgu_questoes/
+
+## Quem mexe em quê
+
+| Pasta / arquivo | Quem altera | O que é |
+|---|---|---|
+| `simulados/` | **ChatGPT** | Planilhas Excel de controle, uma versão por rodada. |
+| `dados/` | **automático** (GitHub Actions) | Bases em CSV geradas a partir da planilha mais recente. Não editar à mão. |
+| `index.html`, `scripts/`, `.github/` | **Claude** | Painel, script de conversão e automação. |
+
+A cada push, o GitHub roda `scripts/atualizar_bases.py`, regrava `dados/historico.csv` e `dados/assuntos.csv` a partir da planilha de **maior número de rodada** em `simulados/` e publica o painel atualizado. Leva cerca de um minuto.
 
 ---
 
-## Instruções para o ChatGPT (ou qualquer assistente) registrar uma rodada
+## Instruções para o ChatGPT
 
-Ao final de cada rodada, **acrescente** uma linha por questão no fim de `dados/historico.csv` e faça um commit com a mensagem `Rodada XX: N questões`. Não apague nem reescreva linhas já existentes, exceto para corrigir um erro que o usuário apontou.
+Ao final de cada rodada:
 
-### Formato
+1. Atualize a planilha de controle como já vem fazendo e salve uma **nova** versão em `simulados/` com o nome `CGU_Controle_de_Simulados_Rodada_NN.xlsx`, em que `NN` é o número da rodada com dois dígitos (`Rodada_10`, `Rodada_11`…). Não sobrescreva nem apague as versões anteriores.
+2. Faça o commit com a mensagem `Rodada NN: X questões`.
+3. **Não altere** nada fora de `simulados/` (nem `dados/`, nem `index.html`, nem `scripts/`).
 
-CSV com vírgula como separador e codificação UTF-8. Qualquer campo que contenha vírgula, aspas ou quebra de linha vai entre aspas duplas. Aspas dentro do texto são escritas duplicadas (`""`). Na dúvida, coloque todos os campos de texto entre aspas.
+### O que a planilha precisa ter
 
-Cabeçalho (já existe, não repetir):
+O painel lê apenas duas abas. As outras (Resumo, Questões Rxx) podem continuar existindo como hoje.
 
-```
-rodada,data,questao,prova,disciplina,assunto,tema,enunciado,gabarito,resposta,observacao
-```
+**Aba `Controle`:** a lista dos 71 assuntos do edital, com o cabeçalho iniciando por `Prova` e uma linha por assunto (prova, disciplina, item, assunto). Não renomeie os assuntos. A data de cada rodada, quando houver, vai na célula ao lado do título `Rodada NN` do cabeçalho.
 
-| Coluna | Regra |
-|---|---|
-| `rodada` | `R` + dois dígitos: `R07`, `R08`, `R10`… Continue a numeração a partir da última rodada do arquivo. |
-| `data` | Data da rodada no formato `dd/mm/aaaa`. |
-| `questao` | Número da questão dentro da rodada (1, 2, 3…). Não repita o par rodada + questão. |
-| `prova` | `P1`, `P2` ou `P3`. |
-| `disciplina` | **Copiada exatamente** da coluna `disciplina` de `dados/assuntos.csv`. |
-| `assunto` | **Copiado exatamente** da coluna `assunto` de `dados/assuntos.csv`, da mesma linha da disciplina. Não invente nomes nem abrevie. |
-| `tema` | Resumo curto do tema da questão (opcional). |
-| `enunciado` | Texto completo do item, entre aspas. |
-| `gabarito` | `C` ou `E`. |
-| `resposta` | Resposta do usuário: `C`, `E` ou `B` (em branco). |
-| `observacao` | Opcional. Ex.: resposta inferida, gabarito discutido. |
+**Aba `Histórico de questões`:** **todas** as questões de **todas** as rodadas, acumuladas, uma por linha, a partir da linha 4, nestas colunas:
 
-Não existe coluna de resultado: o painel calcula sozinho (B = em branco; resposta igual ao gabarito = certa; diferente = errada).
+| Coluna | Conteúdo | Regra |
+|---|---|---|
+| A | Rodada | `R10`, `R11`… |
+| B | Nº questão | 1, 2, 3… sem repetir dentro da rodada |
+| C | Prova | `P1`, `P2` ou `P3` |
+| D | Disciplina | Copiada exatamente da aba Controle |
+| E | Assunto | Copiado exatamente da aba Controle, da mesma linha da disciplina |
+| F | Enunciado | Texto completo do item |
+| G | Gabarito | `C` ou `E` |
+| H | Sua resposta | `C`, `E` ou `B` (em branco) |
+| I | Resultado | `Certo`, `Errado` ou `Em branco` (o painel recalcula por G e H) |
+| J | Observação | Opcional |
 
-### Exemplo
-
-```
-R07,28/11/2026,1,P1,"Estado, democracia, direitos e ciência política",Estado e legitimidade,Dominação legal-racional,"Na tipologia weberiana, a dominação legal-racional fundamenta-se na crença na validade de normas impessoais.",C,C,
-R07,28/11/2026,2,P3,"Estatística, programação e análise de dados",Preparação e transformação de dados,Imputação e vazamento,"Imputar a média calculada sobre todo o conjunto antes da divisão treino/teste pode causar vazamento de informação.",C,B,
-```
+Uma questão que não aparece no Histórico não entra no painel, mesmo que esteja em outra aba. Linhas com assunto escrito diferente da aba Controle, ou com gabarito/resposta fora do padrão, ficam de fora da contagem e aparecem em uma lista de avisos no fim do painel.
 
 ### Conferência antes do commit
 
-1. O número de linhas novas é igual ao número de questões da rodada.
-2. Toda dupla disciplina + assunto existe em `dados/assuntos.csv`.
-3. Gabarito só tem `C`/`E`; resposta só tem `C`/`E`/`B`.
-4. A contagem de certas, erradas e em branco bate com o placar que você informou ao usuário.
+1. O Histórico tem as questões da rodada nova **e** de todas as anteriores.
+2. A contagem de certas, erradas e em branco da rodada bate com o placar informado ao usuário.
+3. O nome do arquivo segue `CGU_Controle_de_Simulados_Rodada_NN.xlsx`.
 
-Linhas fora do padrão não quebram o painel: elas ficam de fora da contagem e aparecem em uma lista de avisos no fim da página.
+---
 
-### Cálculo usado no painel
+## Cálculo usado no painel
 
 - Líquido = (certas − erradas) ÷ questões feitas, com as em branco contando no total.
-- Projeção na objetiva = líquido de cada prova × número de itens do edital × peso (P1: 40 × 1, P2: 40 × 1, P3: 90 × 2; máximo 260). Mínimos: P1 8, P2 12, P3 54, total 78.
+- Projeção na objetiva = líquido de cada prova × itens do edital × peso (P1: 40 × 1, P2: 40 × 1, P3: 90 × 2; máximo 260). Mínimos: P1 8, P2 12, P3 54, total 78.

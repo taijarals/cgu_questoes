@@ -141,7 +141,7 @@ summary{cursor:pointer;color:var(--ink);min-height:32px}
 
 <section class="band upd" id="atualizar">
   <h2>De onde vêm os dados</h2>
-  <p class="sub">O painel lê os arquivos <code>dados/historico.csv</code> (uma linha por questão) e <code>dados/assuntos.csv</code> (os 71 itens do edital) deste repositório. Ao fim de cada rodada, o ChatGPT acrescenta as questões no histórico seguindo o README. Depois é só recarregar esta página.</p>
+  <p class="sub">Ao fim de cada rodada, o ChatGPT salva a planilha nova em <code>simulados/</code>. O GitHub converte automaticamente a mais recente em <code>dados/historico.csv</code> e <code>dados/assuntos.csv</code>, que é o que este painel lê, e republica a página em cerca de um minuto. Depois é só recarregar.</p>
   <div class="inner">
     <button type="button" class="file" id="recarregar">Recarregar dados</button>
     <span id="msg"></span>
