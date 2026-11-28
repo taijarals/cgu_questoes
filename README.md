@@ -9,6 +9,8 @@ Controle dos simulados para o concurso da CGU 2026 (AFFC – Tecnologia da Infor
 
 Os 71 assuntos estão em [`scripts/edital.csv`](scripts/edital.csv), com a **redação literal do edital** (itens 15.2.2, 15.2.3 e 15.2.4, cargo 2) e um código `Pn.d.i` (prova, disciplina na ordem do edital, item). Esse código é a chave de tudo: planilhas, CSVs, painel e frases.
 
+Os 177 subitens estão em [`scripts/edital_subitens.csv`](scripts/edital_subitens.csv), extraídos literalmente do Edital nº 1 – CGU – AFFC, na versão atualizada pela retificação de 14/10/2026. O id de um subitem é o código do assunto + o número do subitem (`P3.1.2.1` = subitem 2.1 de P3.1.2). A análise de desempenho continua por assunto; o subitem serve para controlar a cobertura do edital. As questões de R01–R09 foram classificadas por subitem retroativamente.
+
 ## Quem mexe em quê
 
 | Pasta / arquivo | Quem altera | O que é |
@@ -24,9 +26,9 @@ A cada push, o GitHub roda `scripts/atualizar_bases.py`, que lê **todas** as pl
 | Arquivo | Conteúdo |
 |---|---|
 | `dados/assuntos.csv` | Os 71 assuntos do edital. |
-| `dados/historico.csv` | Todas as questões de todas as rodadas. |
-| `dados/prioridades.csv` | Um assunto por linha, ordenado pelos pontos em jogo (mesma conta do painel). |
-| `dados/contexto.md` | Resumo para o chat ler antes de montar uma rodada: próxima rodada, desempenho por prova, prioridades, itens para revisão e temas recentes. |
+| `dados/historico.csv` | Todas as questões de todas as rodadas, com o subitem. |
+| `dados/prioridades.csv` | Um assunto por linha, ordenado pelos pontos em jogo (mesma conta do painel), com subitens cobertos/total. |
+| `dados/contexto.md` | Resumo para o chat ler antes de montar uma rodada: próxima rodada, desempenho por prova, prioridades, subitens nunca cobrados, subitens com erros/brancos, itens para revisão e temas recentes. |
 | `dados/avisos.txt` | Linhas fora do padrão. Vazio = tudo certo. |
 
 ## Instruções para o chat que salva uma rodada
@@ -34,8 +36,8 @@ A cada push, o GitHub roda `scripts/atualizar_bases.py`, que lê **todas** as pl
 1. **Número da rodada:** liste `simulados/` e use o maior `Rodada_NN` + 1 (confira com a linha “Próxima rodada” de `dados/contexto.md`).
 2. **Planilha:** parta de [`modelos/Modelo_Rodada.xlsx`](modelos/Modelo_Rodada.xlsx). Preencha só as questões **desta** rodada.
    - Aba `Rodada`: Rodada (`R10`), Data (`dd/mm/aaaa`), Modalidade (`20`, `50`, `85`, `20-P1`, `20-P2` ou `20-P3`).
-   - Aba `Questões`: cabeçalho na linha 3, dados a partir da linha 4, colunas `Rodada | Nº questão | Código | Prova | Disciplina | Assunto | Tema | Enunciado | Gabarito | Sua resposta | Resultado | Observação`.
-   - **Código** obrigatório e existente na aba `Edital`. Prova, Disciplina e Assunto copiados da mesma linha da aba `Edital` (o script regrava a partir do código, de todo modo).
+   - Aba `Questões`: cabeçalho na linha 3, dados a partir da linha 4, colunas `Rodada | Nº questão | Código | Subitem | Prova | Disciplina | Assunto | Tema | Enunciado | Gabarito | Sua resposta | Resultado | Observação`.
+   - **Código** obrigatório e existente na aba `Edital`. **Subitem** obrigatório, existente na aba `Subitens` e pertencente ao código. Prova, Disciplina e Assunto copiados da mesma linha da aba `Edital` (o script regrava a partir do código, de todo modo).
    - Gabarito `C`/`E`; Sua resposta `C`/`E`/`B`; Resultado `Certo`/`Errado`/`Em branco`; Tema = o conceito específico cobrado, em poucas palavras.
    - Não renomeie abas nem colunas.
 3. Salve como `simulados/CGU_Simulado_Rodada_NN.xlsx` (dois dígitos). Nunca altere planilhas de outras rodadas.
