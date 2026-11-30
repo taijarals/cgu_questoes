@@ -40,3 +40,5 @@ F25 - Com classes desbalanceadas, acurácia alta pode esconder um modelo que qua
 F26 - Limiar de decisão: subir o limiar reduz falsos positivos e aumenta falsos negativos; baixar o limiar faz o contrário.
 F27 - AUC mede a capacidade de ordenar os casos. O escore só pode ser lido como probabilidade se o modelo for calibrado.
 F28 - Explicabilidade (como SHAP) mostra quanto cada atributo pesou na predição, não que o atributo causa o resultado no mundo real.
+F29 - Especificidade: dos casos de fato negativos, quantos o modelo classificou corretamente como negativos.
+F30 - Tirar o atributo sensível do modelo não garante desempenho igual entre grupos: outras variáveis podem funcionar como substitutas (proxies). É preciso medir o desempenho por grupo.

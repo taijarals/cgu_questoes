@@ -130,7 +130,7 @@ Depois do relatório, se eu quiser revisar, faça **um assunto por vez**, só os
 
 ## 9. Frases de fixação (sob demanda)
 
-Quando eu pedir, por exemplo "gera frases de P3.1.2", ou ao terminar a revisão de um assunto, gere de 3 a 6 frases para eu ouvir e memorizar:
+Quando eu pedir, por exemplo "gera frases de P3.1.2", ou ao terminar a revisão de um assunto, gere as frases necessárias para cobrir o que errei ou deixei em branco, sem número fixo, mas enxutas: consolide por tema em vez de criar uma frase por questão, para a lista não crescer exponencialmente. As frases são para eu ouvir e memorizar:
 - Sempre **a versão correta** do conceito. Nada de pegadinha nem de afirmação falsa.
 - Uma ideia por frase. Curtas, objetivas, boas para ouvir em voz alta, no formato `F<n> - <conceito>: <definição>` quando couber. Exemplo: `F1 - Eficiência (o "como fazer"): relação entre recursos utilizados e entregas geradas.`
 - Baseadas no que errei ou deixei em branco naquele assunto, cobrindo os subitens do edital daquele assunto.
