@@ -32,3 +32,11 @@ F9 - Carga incremental: lê só o que veio depois do marco (watermark), e o marc
 F10 - Um registro que chega atrasado, com data anterior ao marco, fica fora da carga.
 F11 - Janela de releitura: volta antes do marco para pegar os atrasados e só é segura com escrita idempotente.
 F12 - Logs e metadados são essenciais para auditoria, rastreabilidade e reprodutibilidade.
+
+## P3.3.3 — Métricas e efeitos das decisões
+F23 - Precisão: dos casos que o modelo sinalizou, quantos eram de fato positivos. Verdadeiros positivos divididos por todos os sinalizados.
+F24 - Sensibilidade (recall): dos casos de fato positivos, quantos o modelo encontrou. Verdadeiros positivos divididos por todos os positivos reais.
+F25 - Com classes desbalanceadas, acurácia alta pode esconder um modelo que quase não encontra a classe rara.
+F26 - Limiar de decisão: subir o limiar reduz falsos positivos e aumenta falsos negativos; baixar o limiar faz o contrário.
+F27 - AUC mede a capacidade de ordenar os casos. O escore só pode ser lido como probabilidade se o modelo for calibrado.
+F28 - Explicabilidade (como SHAP) mostra quanto cada atributo pesou na predição, não que o atributo causa o resultado no mundo real.
