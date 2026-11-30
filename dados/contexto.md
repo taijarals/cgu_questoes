@@ -1,17 +1,17 @@
 # Contexto dos simulados CGU 2026 (gerado automaticamente — não editar)
 
-- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11
-- **Próxima rodada: R12** → salvar como `simulados/CGU_Simulado_Rodada_12.xlsx`
-- Questões registradas: 310
+- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12
+- **Próxima rodada: R13** → salvar como `simulados/CGU_Simulado_Rodada_13.xlsx`
+- Questões registradas: 330
 
 ## Desempenho acumulado por prova
 
 | Prova | Questões | C | E | B | Líquido | Projeção | Mínimo |
 |---|---|---|---|---|---|---|---|
-| P1 | 65 | 49 | 8 | 8 | 63% | 25.2 de 40 | 8 |
-| P2 | 62 | 47 | 9 | 6 | 61% | 24.5 de 40 | 12 |
-| P3 | 183 | 106 | 17 | 60 | 49% | 87.5 de 180 | 54 |
-| Total | | | | | | 137.3 de 260 | 78 |
+| P1 | 70 | 53 | 8 | 9 | 64% | 25.7 de 40 | 8 |
+| P2 | 67 | 52 | 9 | 6 | 64% | 25.7 de 40 | 12 |
+| P3 | 193 | 114 | 17 | 62 | 50% | 90.5 de 180 | 54 |
+| Total | | | | | | 141.9 de 260 | 78 |
 
 ## Prioridade por assunto (maior primeiro)
 
@@ -19,71 +19,71 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 
 | # | Código | Assunto | Q | C/E/B | Líquido | Status | Última | Pts | Subitens cobertos |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | P3.1.2 | Probabilidade e inferência | 18 | 5/5/8 | 0% | Crítico | R11 | 7.6 | 2/2 |
-| 2 | P3.2.3 | Ingestão e integração | 16 | 6/5/5 | 6% | Crítico | R11 | 7.1 | 1/1 |
-| 3 | P3.3.4 | Redes neurais | 4 | 0/0/4 | 0% | Crítico | R11 | 6.5 | 4/5 |
-| 4 | P3.1.5 | Preparação e transformação | 3 | 0/0/3 | 0% | Crítico | R11 | 6.2 | 1/1 |
-| 5 | P3.2.4 | Processamento distribuído | 8 | 3/1/4 | 25% | Atenção | R11 | 5.6 | 4/4 |
-| 6 | P3.3.3 | Métricas e efeitos das decisões | 22 | 8/1/13 | 32% | Atenção | R11 | 5.4 | 5/5 |
-| 7 | P3.1.1 | Exploração e descrição | 10 | 5/2/3 | 30% | Atenção | R11 | 5.4 | 1/1 |
-| 8 | P3.4.2 | Sustentação de soluções analíticas | 4 | 2/1/1 | 25% | Atenção | R11 | 5.3 | 3/4 |
+| 1 | P3.1.2 | Probabilidade e inferência | 19 | 6/5/8 | 5% | Crítico | R12 | 7.2 | 2/2 |
+| 2 | P3.2.3 | Ingestão e integração | 17 | 7/5/5 | 12% | Crítico | R12 | 6.8 | 1/1 |
+| 3 | P3.3.4 | Redes neurais | 5 | 0/0/5 | 0% | Crítico | R12 | 6.6 | 5/5 |
+| 4 | P3.1.5 | Preparação e transformação | 3 | 0/0/3 | 0% | Crítico | R11 | 6.1 | 1/1 |
+| 5 | P3.4.2 | Sustentação de soluções analíticas | 5 | 2/1/2 | 20% | Crítico | R12 | 5.6 | 4/4 |
+| 6 | P3.2.4 | Processamento distribuído | 8 | 3/1/4 | 25% | Atenção | R11 | 5.6 | 4/4 |
+| 7 | P3.3.3 | Métricas e efeitos das decisões | 22 | 8/1/13 | 32% | Atenção | R11 | 5.4 | 5/5 |
+| 8 | P3.1.1 | Exploração e descrição | 10 | 5/2/3 | 30% | Atenção | R11 | 5.3 | 1/1 |
 | 9 | P3.3.2 | Validação e generalização | 9 | 4/1/4 | 33% | Atenção | R11 | 5.1 | 6/6 |
-| 10 | P3.3.5 | Linguagem natural e modelos generativos | 11 | 5/0/6 | 45% | Atenção | R11 | 4.4 | 4/5 |
-| 11 | P3.4.5 | Contratação e controle de soluções | 2 | 1/0/1 | 50% | Atenção | R11 | 4.2 | 2/7 |
-| 12 | P3.1.3 | Relações entre variáveis | 8 | 5/1/2 | 50% | Atenção | R11 | 4.1 | 2/2 |
-| 13 | P3.3.1 | Seleção e construção de modelos | 2 | 2/0/0 | 100% | Bom | R01 | 2.5 | 2/2 |
-| 14 | P3.4.3 | Governança e responsabilidade | 2 | 2/0/0 | 100% | Bom | R01 | 2.5 | 2/5 |
-| 15 | P3.4.4 | Gestão de produtos de dados | 2 | 2/0/0 | 100% | Bom | R11 | 2.5 | 2/6 |
-| 16 | P3.2.6 | Compartilhamento e proteção | 9 | 7/0/2 | 78% | Bom | R09 | 2.4 | 5/5 |
-| 17 | P3.2.5 | Qualidade e rastreabilidade | 10 | 8/0/2 | 80% | Bom | R11 | 2.2 | 5/5 |
-| 18 | P3.3.6 | Agentes e uso seguro de ferramentas | 3 | 3/0/0 | 100% | Bom | R11 | 2.1 | 3/4 |
+| 10 | P3.1.3 | Relações entre variáveis | 8 | 5/1/2 | 50% | Atenção | R11 | 4.1 | 2/2 |
+| 11 | P3.3.5 | Linguagem natural e modelos generativos | 12 | 6/0/6 | 50% | Atenção | R12 | 4.1 | 5/5 |
+| 12 | P3.4.5 | Contratação e controle de soluções | 4 | 3/0/1 | 75% | Bom | R12 | 2.9 | 4/7 |
+| 13 | P3.3.1 | Seleção e construção de modelos | 2 | 2/0/0 | 100% | Bom | R01 | 2.4 | 2/2 |
+| 14 | P3.4.4 | Gestão de produtos de dados | 2 | 2/0/0 | 100% | Bom | R11 | 2.4 | 2/6 |
+| 15 | P3.2.6 | Compartilhamento e proteção | 9 | 7/0/2 | 78% | Bom | R09 | 2.4 | 5/5 |
+| 16 | P3.2.5 | Qualidade e rastreabilidade | 10 | 8/0/2 | 80% | Bom | R11 | 2.2 | 5/5 |
+| 17 | P3.4.3 | Governança e responsabilidade | 3 | 3/0/0 | 100% | Bom | R12 | 2.0 | 3/5 |
+| 18 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.7 | 4/4 |
 | 19 | P3.2.1 | Modelagem e arquiteturas | 11 | 10/0/1 | 91% | Bom | R09 | 1.5 | 2/2 |
 | 20 | P3.1.4 | Programação para análise | 6 | 6/0/0 | 100% | Bom | R11 | 1.4 | 1/1 |
-| 21 | P3.4.1 | Ciclo de vida e MLOps | 12 | 11/0/1 | 92% | Bom | R11 | 1.4 | 5/6 |
-| 22 | P1.1.9 | Estado e modelos de desenvolvimento econômico | 1 | 0/1/0 | -100% | Crítico | R11 | 1.3 | 1/4 |
-| 23 | P2.2.1 | Acesso à informação | 4 | 2/2/0 | 0% | Crítico | R09 | 1.2 | 2/2 |
+| 21 | P3.4.1 | Ciclo de vida e MLOps | 13 | 12/0/1 | 92% | Bom | R12 | 1.3 | 6/6 |
+| 22 | P2.2.1 | Acesso à informação | 4 | 2/2/0 | 0% | Crítico | R09 | 1.2 | 2/2 |
+| 23 | P1.1.9 | Estado e modelos de desenvolvimento econômico | 2 | 1/1/0 | 0% | Crítico | R12 | 1.0 | 2/4 |
 | 24 | P1.4.2 | Modelos de administração | 2 | 0/0/2 | 0% | Crítico | R11 | 1.0 | 1/1 |
-| 25 | P3.2.2 | SQL e consultas analíticas | 11 | 11/0/0 | 100% | Bom | R08 | 0.9 | 2/2 |
-| 26 | P1.1.7 | Mecanismos de reprodução e captura | 1 | 0/0/1 | 0% | Crítico | R10 | 0.9 | 1/2 |
-| 27 | P1.4.4 | Planejamento e recursos | 1 | 0/0/1 | 0% | Crítico | R11 | 0.9 | 1/1 |
-| 28 | P2.1.2 | Riscos e controles essenciais | 10 | 7/3/0 | 40% | Atenção | R11 | 0.9 | 2/2 |
-| 29 | P1.1.3 | Federalismo e capacidades estatais | 3 | 2/1/0 | 33% | Atenção | R09 | 0.9 | 1/1 |
-| 30 | P2.1.1 | Governança e responsabilidades | 1 | 0/0/1 | 0% | Crítico | R11 | 0.9 | 1/1 |
-| 31 | P2.3.3 | Funções de controle e melhoria da gestão | 1 | 0/0/1 | 0% | Crítico | R11 | 0.9 | 1/4 |
-| 32 | P2.4.1 | Perguntas e fontes | 1 | 0/0/1 | 0% | Crítico | R10 | 0.9 | 1/2 |
-| 33 | P1.4.1 | Organização administrativa | 7 | 5/2/0 | 43% | Atenção | R10 | 0.8 | 1/1 |
-| 34 | P1.4.3 | Políticas públicas | 9 | 6/2/1 | 44% | Atenção | R11 | 0.8 | 1/1 |
-| 35 | P2.2.4 | Participação e melhoria de serviços | 3 | 2/1/0 | 33% | Atenção | R07 | 0.8 | 2/5 |
-| 36 | P2.4.5 | Uso responsável de inteligência artificial | 3 | 2/1/0 | 33% | Atenção | R11 | 0.8 | 2/3 |
-| 37 | P2.4.3 | Inferências e erros de raciocínio | 7 | 4/1/2 | 43% | Atenção | R11 | 0.8 | 2/2 |
-| 38 | P1.2.4 | Diversidade e acesso a direitos | 4 | 3/1/0 | 50% | Atenção | R09 | 0.7 | 1/1 |
-| 39 | P2.5.2 | Ciclo do trabalho | 4 | 3/1/0 | 50% | Atenção | R11 | 0.7 | 3/3 |
-| 40 | P1.2.1 | Fundamentos sociológicos | 2 | 1/0/1 | 50% | Atenção | R11 | 0.7 | 1/1 |
-| 41 | P2.4.2 | Leitura de dados e indicadores | 2 | 1/0/1 | 50% | Atenção | R09 | 0.7 | 1/2 |
-| 42 | P1.2.3 | População, território e trabalho | 5 | 4/1/0 | 60% | Bom | R11 | 0.7 | 1/1 |
+| 25 | P1.4.4 | Planejamento e recursos | 2 | 0/0/2 | 0% | Crítico | R12 | 1.0 | 1/1 |
+| 26 | P2.1.2 | Riscos e controles essenciais | 10 | 7/3/0 | 40% | Atenção | R11 | 0.9 | 2/2 |
+| 27 | P3.2.2 | SQL e consultas analíticas | 11 | 11/0/0 | 100% | Bom | R08 | 0.9 | 2/2 |
+| 28 | P1.1.3 | Federalismo e capacidades estatais | 3 | 2/1/0 | 33% | Atenção | R09 | 0.8 | 1/1 |
+| 29 | P1.4.1 | Organização administrativa | 7 | 5/2/0 | 43% | Atenção | R10 | 0.8 | 1/1 |
+| 30 | P1.4.3 | Políticas públicas | 9 | 6/2/1 | 44% | Atenção | R11 | 0.8 | 1/1 |
+| 31 | P2.1.1 | Governança e responsabilidades | 1 | 0/0/1 | 0% | Crítico | R11 | 0.8 | 1/1 |
+| 32 | P2.4.1 | Perguntas e fontes | 1 | 0/0/1 | 0% | Crítico | R10 | 0.8 | 1/2 |
+| 33 | P2.4.5 | Uso responsável de inteligência artificial | 3 | 2/1/0 | 33% | Atenção | R11 | 0.8 | 2/3 |
+| 34 | P2.4.3 | Inferências e erros de raciocínio | 7 | 4/1/2 | 43% | Atenção | R11 | 0.8 | 2/2 |
+| 35 | P1.2.4 | Diversidade e acesso a direitos | 4 | 3/1/0 | 50% | Atenção | R09 | 0.7 | 1/1 |
+| 36 | P2.2.4 | Participação e melhoria de serviços | 4 | 3/1/0 | 50% | Atenção | R12 | 0.7 | 3/5 |
+| 37 | P2.5.2 | Ciclo do trabalho | 4 | 3/1/0 | 50% | Atenção | R11 | 0.7 | 3/3 |
+| 38 | P1.1.7 | Mecanismos de reprodução e captura | 2 | 1/0/1 | 50% | Atenção | R12 | 0.7 | 2/2 |
+| 39 | P1.2.1 | Fundamentos sociológicos | 2 | 1/0/1 | 50% | Atenção | R11 | 0.7 | 1/1 |
+| 40 | P2.3.3 | Funções de controle e melhoria da gestão | 2 | 1/0/1 | 50% | Atenção | R12 | 0.7 | 2/4 |
+| 41 | P1.2.3 | População, território e trabalho | 5 | 4/1/0 | 60% | Bom | R11 | 0.6 | 1/1 |
+| 42 | P2.4.2 | Leitura de dados e indicadores | 3 | 2/0/1 | 67% | Bom | R12 | 0.6 | 2/2 |
 | 43 | P1.1.2 | Democracia e representação | 7 | 5/0/2 | 71% | Bom | R07 | 0.5 | 1/1 |
 | 44 | P1.1.1 | Estado e legitimidade | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/1 |
 | 45 | P1.1.4 | Ordem constitucional e direitos | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/1 |
 | 46 | P1.1.5 | Valor público e controle | 1 | 1/0/0 | 100% | Bom | R09 | 0.5 | 1/1 |
-| 47 | P1.1.6 | Corrupção como fenômeno político e social | 1 | 1/0/0 | 100% | Bom | R04 | 0.5 | 1/2 |
-| 48 | P1.1.8 | Consequências e respostas à corrupção | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/3 |
-| 49 | P1.2.2 | Formação social e cidadania no Brasil | 1 | 1/0/0 | 100% | Bom | R10 | 0.5 | 1/1 |
-| 50 | P1.3.1 | Fundamentos da ética pública | 1 | 1/0/0 | 100% | Bom | R05 | 0.5 | 1/1 |
-| 51 | P1.3.5 | Integridade como responsabilidade institucional | 1 | 1/0/0 | 100% | Bom | R03 | 0.5 | 1/1 |
-| 52 | P1.4.5 | Serviços e transformação digital | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/1 |
-| 53 | P2.1.3 | Integridade pública | 1 | 1/0/0 | 100% | Bom | R03 | 0.5 | 1/2 |
-| 54 | P2.1.4 | Integridade privada | 1 | 1/0/0 | 100% | Bom | R10 | 0.5 | 1/2 |
-| 55 | P2.1.5 | Prevenção e melhoria institucional | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/3 |
-| 56 | P2.2.3 | Ouvidoria e proteção das pessoas | 1 | 1/0/0 | 100% | Bom | R10 | 0.5 | 1/3 |
-| 57 | P2.2.5 | Integridade da informação e comunicação | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/4 |
-| 58 | P2.3.2 | Processo e garantias | 1 | 1/0/0 | 100% | Bom | R04 | 0.5 | 1/2 |
-| 59 | P2.3.4 | Responsabilização em nível introdutório | 1 | 1/0/0 | 100% | Bom | R10 | 0.5 | 1/2 |
-| 60 | P2.3.5 | Proteção e encaminhamento | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/1 |
-| 61 | P2.5.4 | Comunicação e acompanhamento | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/2 |
-| 62 | P2.5.5 | Integração entre funções da CGU | 1 | 1/0/0 | 100% | Bom | R10 | 0.5 | 1/2 |
-| 63 | P1.3.4 | Relações de trabalho e atendimento | 2 | 2/0/0 | 100% | Bom | R11 | 0.4 | 2/2 |
-| 64 | P2.2.2 | Transparência e proteção de dados | 2 | 2/0/0 | 100% | Bom | R11 | 0.4 | 2/2 |
-| 65 | P2.4.4 | Integridade da evidência e proteção | 2 | 2/0/0 | 100% | Bom | R06 | 0.4 | 1/3 |
+| 47 | P1.2.2 | Formação social e cidadania no Brasil | 1 | 1/0/0 | 100% | Bom | R10 | 0.5 | 1/1 |
+| 48 | P1.3.1 | Fundamentos da ética pública | 1 | 1/0/0 | 100% | Bom | R05 | 0.5 | 1/1 |
+| 49 | P1.3.5 | Integridade como responsabilidade institucional | 1 | 1/0/0 | 100% | Bom | R03 | 0.5 | 1/1 |
+| 50 | P1.4.5 | Serviços e transformação digital | 1 | 1/0/0 | 100% | Bom | R11 | 0.5 | 1/1 |
+| 51 | P2.1.3 | Integridade pública | 1 | 1/0/0 | 100% | Bom | R03 | 0.4 | 1/2 |
+| 52 | P2.1.5 | Prevenção e melhoria institucional | 1 | 1/0/0 | 100% | Bom | R11 | 0.4 | 1/3 |
+| 53 | P2.2.3 | Ouvidoria e proteção das pessoas | 1 | 1/0/0 | 100% | Bom | R10 | 0.4 | 1/3 |
+| 54 | P2.2.5 | Integridade da informação e comunicação | 1 | 1/0/0 | 100% | Bom | R11 | 0.4 | 1/4 |
+| 55 | P2.3.2 | Processo e garantias | 1 | 1/0/0 | 100% | Bom | R04 | 0.4 | 1/2 |
+| 56 | P2.3.4 | Responsabilização em nível introdutório | 1 | 1/0/0 | 100% | Bom | R10 | 0.4 | 1/2 |
+| 57 | P2.3.5 | Proteção e encaminhamento | 1 | 1/0/0 | 100% | Bom | R11 | 0.4 | 1/1 |
+| 58 | P2.5.5 | Integração entre funções da CGU | 1 | 1/0/0 | 100% | Bom | R10 | 0.4 | 1/2 |
+| 59 | P1.1.6 | Corrupção como fenômeno político e social | 2 | 2/0/0 | 100% | Bom | R12 | 0.4 | 2/2 |
+| 60 | P1.1.8 | Consequências e respostas à corrupção | 2 | 2/0/0 | 100% | Bom | R12 | 0.4 | 2/3 |
+| 61 | P1.3.4 | Relações de trabalho e atendimento | 2 | 2/0/0 | 100% | Bom | R11 | 0.4 | 2/2 |
+| 62 | P2.1.4 | Integridade privada | 2 | 2/0/0 | 100% | Bom | R12 | 0.3 | 2/2 |
+| 63 | P2.2.2 | Transparência e proteção de dados | 2 | 2/0/0 | 100% | Bom | R11 | 0.3 | 2/2 |
+| 64 | P2.4.4 | Integridade da evidência e proteção | 2 | 2/0/0 | 100% | Bom | R06 | 0.3 | 1/3 |
+| 65 | P2.5.4 | Comunicação e acompanhamento | 2 | 2/0/0 | 100% | Bom | R12 | 0.3 | 2/2 |
 | 66 | P1.3.2 | Deveres profissionais | 3 | 3/0/0 | 100% | Bom | R11 | 0.3 | 2/2 |
 | 67 | P2.5.1 | Propósito, serviços e papéis | 3 | 3/0/0 | 100% | Bom | R11 | 0.3 | 3/4 |
 | 68 | P2.5.3 | Evidência e conclusão | 3 | 3/0/0 | 100% | Bom | R08 | 0.3 | 2/2 |
@@ -91,36 +91,26 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 | 70 | P1.2.5 | Desenvolvimento e realidade brasileira | 5 | 5/0/0 | 100% | Bom | R09 | 0.2 | 1/1 |
 | 71 | P2.3.1 | Decisão administrativa | 6 | 6/0/0 | 100% | Bom | R07 | 0.2 | 2/2 |
 
-## Subitens nunca cobrados (49 de 177) — na ordem de prioridade do assunto
+## Subitens nunca cobrados (32 de 177) — na ordem de prioridade do assunto
 
 Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 
-- **P3.3.4:** P3.3.4.4 Adequação ao tipo de dado, custo, limitações e alternativas
-- **P3.4.2:** P3.4.2.2 Requisitos de processamento, memória, armazenamento e aceleradores
-- **P3.3.5:** P3.3.5.1 Pré-processamento e classificação de textos
-- **P3.4.5:** P3.4.5.1 Estudo técnico preliminar e termo de referência · P3.4.5.3 Comparação entre desenvolvimento próprio, contratação e serviços de nu… · P3.4.5.4 Pesquisa de preços · P3.4.5.5 Requisitos de qualidade, proteção e desempenho · P3.4.5.7 Propriedade intelectual, portabilidade, acesso a dados e modelos, depe…
-- **P3.4.3:** P3.4.3.2 Rastreabilidade, avaliação de impacto, revisão humana e contestação · P3.4.3.4 Prevenção e tratamento de discriminação e de uso fora da finalidade · P3.4.3.5 Avaliação de resultados e limites da automação
+- **P3.4.5:** P3.4.5.4 Pesquisa de preços · P3.4.5.5 Requisitos de qualidade, proteção e desempenho · P3.4.5.7 Propriedade intelectual, portabilidade, acesso a dados e modelos, depe…
 - **P3.4.4:** P3.4.4.1 Alinhamento entre problema público, produto e resultado · P3.4.4.3 Descoberta de necessidades, entrega e ciclo de vida · P3.4.4.5 Articulação com PDTIC, plano de transformação digital e plano de dados… · P3.4.4.6 Comunicação dos resultados e das incertezas aos usuários
-- **P3.3.6:** P3.3.6.1 Agentes de IA e integração com ferramentas e fontes
-- **P3.4.1:** P3.4.1.3 Pipelines, testes e integração e entrega contínuas
-- **P1.1.9:** P1.1.9.1 Arranjos de desenvolvimento com diferentes combinações de mercado, pla… · P1.1.9.3 Relações entre finalidade pública, concorrência, universalização, sust… · P1.1.9.4 Fundamentos constitucionais da atuação econômica do Estado e comparaçã…
-- **P1.1.7:** P1.1.7.1 Assimetrias de poder e informação, incentivos e oportunidades; relaçõe…
-- **P2.3.3:** P2.3.3.2 Avaliação da ação governamental e apoio ao aprimoramento da gestão, da… · P2.3.3.3 Autonomia técnica e responsabilidades dos gestores; diferenças de comp… · P2.3.3.4 Distinção entre avaliar a gestão, apurar fatos e aplicar sanções; coop…
+- **P3.4.3:** P3.4.3.4 Prevenção e tratamento de discriminação e de uso fora da finalidade · P3.4.3.5 Avaliação de resultados e limites da automação
+- **P1.1.9:** P1.1.9.3 Relações entre finalidade pública, concorrência, universalização, sust… · P1.1.9.4 Fundamentos constitucionais da atuação econômica do Estado e comparaçã…
 - **P2.4.1:** P2.4.1.1 Relação entre problema, pergunta e informação necessária; fontes docum…
-- **P2.2.4:** P2.2.4.2.1 Subnotificação · P2.2.4.3 Transparência ativa, dados abertos e Portal da Transparência como meio… · P2.2.4.4 Papel da CGU na orientação e no monitoramento da transparência e do ac…
 - **P2.4.5:** P2.4.5.1 Possibilidades de classificação, busca, síntese e apoio à análise; esc…
-- **P2.4.2:** P2.4.2.2 Distinção entre indicadores de percepção, experiência, denúncias, dete…
-- **P1.1.6:** P1.1.6.1 Abuso do poder confiado e apropriação de decisões públicas em benefíci…
-- **P1.1.8:** P1.1.8.1 Efeitos sobre direitos, desigualdades, competição, alocação de recurso… · P1.1.8.3 Avaliação crítica das respostas e de seus efeitos não pretendidos, pre…
+- **P2.2.4:** P2.2.4.2.1 Subnotificação · P2.2.4.4 Papel da CGU na orientação e no monitoramento da transparência e do ac…
+- **P2.3.3:** P2.3.3.2 Avaliação da ação governamental e apoio ao aprimoramento da gestão, da… · P2.3.3.3 Autonomia técnica e responsabilidades dos gestores; diferenças de comp…
 - **P2.1.3:** P2.1.3.2 Prevenção de favorecimento, assédio e discriminação; ambiente seguro e…
-- **P2.1.4:** P2.1.4.1 Finalidades dos programas de integridade e sua relação com o poder púb…
 - **P2.1.5:** P2.1.5.1 Cultura, incentivos e confiança; diferenças de capacidade entre organi… · P2.1.5.2 Denúncias e resultados de controle como insumos de melhoria
 - **P2.2.3:** P2.2.3.1 Finalidades das manifestações; acolhimento, encaminhamento e resposta… · P2.2.3.3 Distinção entre receber um relato, apurar fatos e decidir sobre respon…
 - **P2.2.5:** P2.2.5.2 Desinformação e efeitos sobre políticas públicas; comunicação de incer… · P2.2.5.3 Liberdade de expressão e pluralismo · P2.2.5.3.1 Distinção entre crítica legítima e desinformação
 - **P2.3.2:** P2.3.2.1 Devido processo, contraditório, defesa e imparcialidade; finalidade da…
 - **P2.3.4:** P2.3.4.2 Finalidades e diferenças entre responsabilização de agentes públicos e…
-- **P2.5.4:** P2.5.4.1 Clareza, contexto e utilidade dos resultados; publicidade e proteção d…
 - **P2.5.5:** P2.5.5.2 Resultados do controle como insumos de integridade e melhoria de servi…
+- **P1.1.8:** P1.1.8.3 Avaliação crítica das respostas e de seus efeitos não pretendidos, pre…
 - **P2.4.4:** P2.4.4.2 Escuta sem indução, confidencialidade e risco de identificação indiret… · P2.4.4.3 Distinção entre as condições e os regimes de proteção de entrevistados…
 - **P2.5.1:** P2.5.1.3 Finalidades e diferenças entre as três formas de atuação da SFC; relaç…
 
@@ -128,8 +118,8 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 
 | Subitem | C/E/B |
 |---|---|
-| P3.1.2.1 | 2/5/5 |
-| P3.2.3.1 | 6/5/5 |
+| P3.1.2.1 | 3/5/5 |
+| P3.2.3.1 | 7/5/5 |
 | P3.3.3.1 | 6/1/7 |
 | P3.1.1.1 | 5/2/3 |
 | P3.3.3.2 | 1/0/4 |
@@ -141,6 +131,7 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P1.1.2.1 | 5/0/2 |
 | P1.4.1.1 | 5/2/0 |
 | P1.4.2.1 | 0/0/2 |
+| P1.4.4.1 | 0/0/2 |
 | P2.4.3.1 | 3/1/1 |
 | P3.1.3.1 | 1/0/2 |
 | P3.2.4.1 | 1/1/1 |
@@ -152,7 +143,6 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P1.2.1.1 | 1/0/1 |
 | P1.2.3.1 | 4/1/0 |
 | P1.2.4.1 | 3/1/0 |
-| P1.4.4.1 | 0/0/1 |
 | P2.1.1.1 | 0/0/1 |
 | P2.2.1.1 | 2/1/0 |
 | P2.2.1.2 | 0/1/0 |
@@ -180,14 +170,16 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.3.4.1 | 0/0/1 |
 | P3.3.4.2 | 0/0/1 |
 | P3.3.4.3 | 0/0/1 |
+| P3.3.4.4 | 0/0/1 |
 | P3.3.4.5 | 0/0/1 |
 | P3.3.5.3 | 0/0/1 |
 | P3.4.1.6 | 4/0/1 |
+| P3.4.2.2 | 0/0/1 |
 | P3.4.2.3 | 1/1/0 |
 | P3.4.2.4 | 0/0/1 |
 | P3.4.5.2 | 0/0/1 |
 
-## Itens para revisão (103) — errados ou em branco na última vez em que apareceram
+## Itens para revisão (106) — errados ou em branco na última vez em que apareceram
 
 Use como base para questões de revisão com enunciado e contexto diferentes.
 
@@ -209,6 +201,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P1.4.3.1 | R06 | Errado | E | Um órgão público atingiu a meta de analisar mil requerimentos no mês, mas precisou gastar o dobro dos recursos previstos. O cumprimento da meta, por si só, é suficiente para concluir que o órgão atuou com eficiência. |
 | P1.4.3.1 | R09 | Errado | C | Um programa de qualificação profissional manteve o número de concluintes e o padrão de qualidade dos cursos, mas reduziu o custo por concluinte. Esses dados indicam ganho de eficiência. Para avaliar a efetividade do programa quanto à inserção no mercado de trabalho, é preciso examinar também o que aconteceu com o emprego dos participantes. |
 | P1.4.4.1 | R11 | Em branco | C | A lei de diretrizes orçamentárias (LDO), entre outras funções, compreende as metas e prioridades da administração pública federal e orienta a elaboração da lei orçamentária anual (LOA). |
+| P1.4.4.1 | R12 | Em branco | C | O plano plurianual estabelece, de forma regionalizada, as diretrizes, os objetivos e as metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. |
 | P2.1.1.1 | R11 | Em branco | C | Na governança pública, a instância de direção estabelece diretrizes e avalia resultados, enquanto a gestão planeja e executa as operações necessárias para alcançar os objetivos definidos. |
 | P2.1.2.1 | R02 | Errado | C | Um controle detectivo pode contribuir para a redução do risco residual de uma organização, mesmo quando atua após a ocorrência de uma irregularidade. |
 | P2.1.2.1 | R06 | Errado | E | Tratar risco é sempre eliminar completamente sua probabilidade de ocorrência. |
@@ -287,6 +280,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.4.2 | R10 | Em branco | C | No treinamento de uma rede neural, a perda no conjunto de treino continuou caindo, enquanto a perda no conjunto de validação passou a subir. Esse padrão sugere sobreajuste, e técnicas como dropout e parada antecipada podem ser empregadas para mitigá-lo. |
 | P3.3.4.1 | R11 | Em branco | E | Um perceptron simples, de uma única camada, consegue separar corretamente classes que não são linearmente separáveis, como as do problema XOR. |
 | P3.3.4.5 | R11 | Em branco | C | Na transferência de aprendizado, um modelo pré-treinado em uma grande base genérica é reaproveitado e ajustado com um conjunto menor de dados da tarefa específica, o que pode reduzir a quantidade de dados rotulados e o custo de treinamento necessários. |
+| P3.3.4.4 | R12 | Em branco | C | Em um problema com poucos registros tabulares e exigência de interpretabilidade, um modelo de árvore de decisão ou de regressão logística pode ser mais adequado que uma rede neural profunda, que tende a exigir mais dados e maior custo computacional. |
 | P3.3.5.4 | R01 | Em branco | C | A técnica RAG permite que um modelo de linguagem consulte fontes externas de informação para fundamentar suas respostas, sem mudar os parâmetros do modelo. |
 | P3.3.5.2 | R04 | Em branco | C | Em sistemas com modelos de linguagem, embeddings podem representar textos como vetores, permitindo recuperar documentos por proximidade semântica mesmo quando a consulta e o documento usam palavras diferentes. |
 | P3.3.5.4 | R05 | Em branco | C | Em modelos de linguagem, o ajuste fino, fine-tuning, altera os parâmetros do modelo a partir de dados adicionais de treinamento. |
@@ -295,9 +289,10 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.4.1.6 | R04 | Em branco | C | No aprendizado supervisionado, pode ocorrer mudança na relação entre as variáveis de entrada e o alvo mesmo quando a distribuição das variáveis de entrada permanece estável. |
 | P3.4.2.3 | R04 | Errado | C | Uma equipe usa o tempo médio de resposta para monitorar um serviço de inferência. Mesmo que essa média permaneça estável, o tempo de resposta das solicitações mais lentas pode aumentar. |
 | P3.4.2.4 | R10 | Em branco | C | Guardar as credenciais de acesso ao banco de dados em um cofre de segredos, com acesso concedido pelo princípio do menor privilégio, reduz o risco de exposição dessas credenciais mesmo quando o código da solução é compartilhado entre equipes. |
+| P3.4.2.2 | R12 | Em branco | C | O treinamento de redes neurais profundas costuma se beneficiar de aceleradores como GPUs, ao passo que a inferência de um modelo de regressão logística em lotes pequenos geralmente pode ser feita apenas com CPU. |
 | P3.4.5.2 | R11 | Em branco | E | O custo total de propriedade de uma solução de IA corresponde ao preço de aquisição das licenças, sem considerar custos de operação, manutenção, capacitação e eventual saída do fornecedor. |
 
-## Temas das últimas rodadas (R10, R11) — evitar repetir em bloco
+## Temas das últimas rodadas (R11, R12) — evitar repetir em bloco
 
-- **R10:** P1.4.1.1 Desconcentração sem nova pessoa jurídica; P1.4.2.1 Gerencialismo e burocracia no Brasil; P1.1.7.2 Representação legítima versus captura; P1.3.4.1 Assédio moral entre pares; P1.2.2.1 Abolição sem políticas de integração; P2.1.4.2 Programa de integridade só documental; P2.5.5.1 Denúncias como insumo de risco; P2.4.1.2 Dado versus juízo de valor; P2.3.4.1 Indício não é responsabilidade; P2.2.3.2 Identidade do denunciante no encaminhamento; P3.2.3.1 Parquet colunar e leitura seletiva; P3.1.2.2 Significância estatística versus relevância prática; P3.1.1.1 Desvio padrão sensível a extremos; P3.1.5.1 Padronização antes da divisão vaza informação; P3.3.6.3 Injeção de instruções em conteúdo externo; P3.3.3.5 Escore ordenado não é probabilidade; P3.3.3.3 Excluir atributo sensível não garante equidade; P3.3.4.2 Curvas de perda indicam sobreajuste; P3.4.5.6 Pagamento por entrega, não por hora; P3.4.2.4 Cofre de segredos e menor privilégio
 - **R11:** P1.4.4.1 Funções da LDO; P1.4.5.1 Digitalização não dispensa canais alternativos; P1.4.3.1 Eficácia da meta versus efetividade; P1.4.2.1 Burocracia persiste após reformas gerenciais; P1.1.1.1 Estado não se confunde com governo; P1.1.4.1 Objetivos fundamentais da República; P1.1.8.2 Respostas à corrupção são complementares; P1.1.9.2 Estatais e investimento de longo prazo; P1.3.4.2 Acolher relato não é responsabilizar; P1.3.2.2 Sigilo de auditoria em andamento; P1.2.1.1 Ascensão individual não prova igualdade; P1.2.3.1 Envelhecimento e demanda por cuidado; P2.5.1.2 Consultoria sem assumir gestão; P2.5.4.2 Plano de ação não é implementação; P2.5.2.3 Decisão de implementar cabe ao gestor; P2.1.1.1 Direção versus gestão; P2.1.5.3 Mais denúncias não é mais ocorrência; P2.1.2.1 Segregação de funções é preventiva; P2.4.5.3 IA que afeta direitos exige revisão; P2.4.3.2 Falácia ecológica; P2.3.3.1 Controle externo e interno federal; P2.3.5.1 Proteção não depende de sanção; P2.2.5.1 Fato versus alegação; P2.2.2.1 Tarja de dados pessoais na LAI; P3.3.4.1 Perceptron e separabilidade linear; P3.3.4.5 Transferência de aprendizado; P3.3.3.4 SHAP explica predição, não causa; P3.3.2.4 Sintomas de viés e de variância; P3.3.2.6 Escolha de modelo pelo uso pretendido; P3.3.5.3 LLMs e alucinação; P3.3.6.2 Logs de agentes e rastreabilidade; P3.3.6.4 Acertos iniciais não justificam autonomia; P3.3.3.1 Cálculo de precisão e sensibilidade; P3.1.2.1 Amostra maior estreita o intervalo; P3.1.2.2 Erro tipo I e significância; P3.1.1.1 Assimetria à direita e média; P3.1.3.1 Pearson zero não exclui relação; P3.1.5.1 Codificação one-hot evita ordem artificial; P3.1.5.1 Imputação pela média reduz variância; P3.1.4.1 Tratamento de exceção em Python; P3.2.3.1 ELT carrega antes de transformar; P3.2.3.1 Carga completa e registros atrasados; P3.2.4.3 Plano de execução antes de rodar; P3.2.4.4 Chave concentrada e partição lenta; P3.2.5.5 Homônimos no cruzamento de bases; P3.2.5.2 Completude versus validade; P3.4.2.1 Serviço gerenciado e responsabilidade de acesso; P3.4.5.2 Custo total vai além da licença; P3.4.4.2 Critérios de aceitação prévios; P3.4.1.4 Reprodutibilidade exige versões e dados
+- **R12:** P1.1.9.1 Arranjos combinam mercado e Estado; P1.1.7.1 Principal-agente e assimetria de informação; P1.1.6.1 Corrupção como abuso do poder confiado; P1.1.8.1 Efeitos da corrupção além do desvio; P1.4.4.1 Conteúdo do PPA; P2.3.3.4 Avaliar gestão não é sancionar; P2.2.4.3 Limites dos dados do Portal; P2.4.2.2 Condenações não medem ocorrência; P2.1.4.1 Elementos do programa de integridade; P2.5.4.1 Publicidade com proteção de pessoas; P3.3.4.4 Rede profunda nem sempre é adequada; P3.3.5.1 Stopwords e negação; P3.3.6.1 Agente combina LLM e ferramentas; P3.4.2.2 GPU no treino, CPU na inferência simples; P3.4.5.1 ETP antecede o termo de referência; P3.4.5.3 Fazer, contratar ou usar nuvem; P3.4.3.2 Contestação em decisões automatizadas; P3.4.1.3 Testes em CI/CD de modelos; P3.1.2.1 Taxa-base e valor preditivo; P3.2.3.1 Marco avança só após sucesso

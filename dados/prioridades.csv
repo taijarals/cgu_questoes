@@ -1,72 +1,72 @@
 posicao,codigo,prova,disciplina,assunto,questoes,certas,erradas,brancos,liquido,status,ultima_rodada,acao,pontos_em_jogo,subitens_cobertos,subitens_total
-1,P3.1.2,P3,"Estatística, Programação e Análise de Dados",Probabilidade e inferência,18,5,5,8,0%,Crítico,R11,Revisar,7.61,2,2
-2,P3.2.3,P3,"Engenharia, Arquitetura e Governança de Dados",Ingestão e integração,16,6,5,5,6%,Crítico,R11,Revisar,7.12,1,1
-3,P3.3.4,P3,Aprendizado de Máquina e Inteligência Artificial,Redes neurais,4,0,0,4,0%,Crítico,R11,Revisar,6.48,4,5
-4,P3.1.5,P3,"Estatística, Programação e Análise de Dados",Preparação e transformação,3,0,0,3,0%,Crítico,R11,Revisar,6.19,1,1
-5,P3.2.4,P3,"Engenharia, Arquitetura e Governança de Dados",Processamento distribuído,8,3,1,4,25%,Atenção,R11,Revisar,5.61,4,4
-6,P3.3.3,P3,Aprendizado de Máquina e Inteligência Artificial,Métricas e efeitos das decisões,22,8,1,13,32%,Atenção,R11,Revisar,5.41,5,5
-7,P3.1.1,P3,"Estatística, Programação e Análise de Dados",Exploração e descrição,10,5,2,3,30%,Atenção,R11,Revisar,5.38,1,1
-8,P3.4.2,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Sustentação de soluções analíticas,4,2,1,1,25%,Atenção,R11,Revisar,5.31,3,4
-9,P3.3.2,P3,Aprendizado de Máquina e Inteligência Artificial,Validação e generalização,9,4,1,4,33%,Atenção,R11,Revisar,5.14,6,6
-10,P3.3.5,P3,Aprendizado de Máquina e Inteligência Artificial,Linguagem natural e modelos generativos,11,5,0,6,45%,Atenção,R11,Revisar,4.41,4,5
-11,P3.4.5,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Contratação e controle de soluções,2,1,0,1,50%,Atenção,R11,Revisar,4.16,2,7
-12,P3.1.3,P3,"Estatística, Programação e Análise de Dados",Relações entre variáveis,8,5,1,2,50%,Atenção,R11,Revisar,4.12,2,2
-13,P3.3.1,P3,Aprendizado de Máquina e Inteligência Artificial,Seleção e construção de modelos,2,2,0,0,100%,Bom,R01,Revisar,2.52,2,2
-14,P3.4.3,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Governança e responsabilidade,2,2,0,0,100%,Bom,R01,Revisar,2.52,2,5
-15,P3.4.4,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Gestão de produtos de dados,2,2,0,0,100%,Bom,R11,Revisar,2.52,2,6
-16,P3.2.6,P3,"Engenharia, Arquitetura e Governança de Dados",Compartilhamento e proteção,9,7,0,2,78%,Bom,R09,Revisar,2.41,5,5
-17,P3.2.5,P3,"Engenharia, Arquitetura e Governança de Dados",Qualidade e rastreabilidade,10,8,0,2,80%,Bom,R11,Revisar,2.23,5,5
-18,P3.3.6,P3,Aprendizado de Máquina e Inteligência Artificial,Agentes e uso seguro de ferramentas,3,3,0,0,100%,Bom,R11,Revisar,2.10,3,4
-19,P3.2.1,P3,"Engenharia, Arquitetura e Governança de Dados",Modelagem e arquiteturas,11,10,0,1,91%,Bom,R09,Revisar,1.48,2,2
-20,P3.1.4,P3,"Estatística, Programação e Análise de Dados",Programação para análise,6,6,0,0,100%,Bom,R11,Revisar,1.40,1,1
-21,P3.4.1,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Ciclo de vida e MLOps,12,11,0,1,92%,Bom,R11,Revisar,1.39,5,6
-22,P1.1.9,P1,"Estado, Democracia, Direitos e Ciência Política",Estado e modelos de desenvolvimento econômico,1,0,1,0,-100%,Crítico,R11,Revisar,1.29,1,4
-23,P2.2.1,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Acesso à informação,4,2,2,0,0%,Crítico,R09,Revisar,1.18,2,2
-24,P1.4.2,P1,Administração Pública e Fundamentos de Políticas Públicas,Modelos de administração,2,0,0,2,0%,Crítico,R11,Revisar,1.04,1,1
-25,P3.2.2,P3,"Engenharia, Arquitetura e Governança de Dados",SQL e consultas analíticas,11,11,0,0,100%,Bom,R08,Revisar,0.90,2,2
-26,P1.1.7,P1,"Estado, Democracia, Direitos e Ciência Política",Mecanismos de reprodução e captura,1,0,0,1,0%,Crítico,R10,Revisar,0.88,1,2
-27,P1.4.4,P1,Administração Pública e Fundamentos de Políticas Públicas,Planejamento e recursos,1,0,0,1,0%,Crítico,R11,Revisar,0.88,1,1
-28,P2.1.2,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Riscos e controles essenciais,10,7,3,0,40%,Atenção,R11,Revisar,0.88,2,2
-29,P1.1.3,P1,"Estado, Democracia, Direitos e Ciência Política",Federalismo e capacidades estatais,3,2,1,0,33%,Atenção,R09,Revisar,0.86,1,1
-30,P2.1.1,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Governança e responsabilidades,1,0,0,1,0%,Crítico,R11,Revisar,0.86,1,1
-31,P2.3.3,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Funções de controle e melhoria da gestão,1,0,0,1,0%,Crítico,R11,Revisar,0.86,1,4
-32,P2.4.1,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Perguntas e fontes,1,0,0,1,0%,Crítico,R10,Revisar,0.86,1,2
-33,P1.4.1,P1,Administração Pública e Fundamentos de Políticas Públicas,Organização administrativa,7,5,2,0,43%,Atenção,R10,Revisar,0.85,1,1
-34,P1.4.3,P1,Administração Pública e Fundamentos de Políticas Públicas,Políticas públicas,9,6,2,1,44%,Atenção,R11,Revisar,0.85,1,1
-35,P2.2.4,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Participação e melhoria de serviços,3,2,1,0,33%,Atenção,R07,Revisar,0.84,2,5
-36,P2.4.5,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Uso responsável de inteligência artificial,3,2,1,0,33%,Atenção,R11,Revisar,0.84,2,3
-37,P2.4.3,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Inferências e erros de raciocínio,7,4,1,2,43%,Atenção,R11,Revisar,0.83,2,2
-38,P1.2.4,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Diversidade e acesso a direitos,4,3,1,0,50%,Atenção,R09,Revisar,0.74,1,1
-39,P2.5.2,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Ciclo do trabalho,4,3,1,0,50%,Atenção,R11,Revisar,0.72,3,3
-40,P1.2.1,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Fundamentos sociológicos,2,1,0,1,50%,Atenção,R11,Revisar,0.70,1,1
-41,P2.4.2,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Leitura de dados e indicadores,2,1,0,1,50%,Atenção,R09,Revisar,0.69,1,2
-42,P1.2.3,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento","População, território e trabalho",5,4,1,0,60%,Bom,R11,Revisar,0.65,1,1
-43,P1.1.2,P1,"Estado, Democracia, Direitos e Ciência Política",Democracia e representação,7,5,0,2,71%,Bom,R07,Revisar,0.52,1,1
-44,P1.1.1,P1,"Estado, Democracia, Direitos e Ciência Política",Estado e legitimidade,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,1
-45,P1.1.4,P1,"Estado, Democracia, Direitos e Ciência Política",Ordem constitucional e direitos,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,1
-46,P1.1.5,P1,"Estado, Democracia, Direitos e Ciência Política",Valor público e controle,1,1,0,0,100%,Bom,R09,Revisar,0.46,1,1
-47,P1.1.6,P1,"Estado, Democracia, Direitos e Ciência Política",Corrupção como fenômeno político e social,1,1,0,0,100%,Bom,R04,Revisar,0.46,1,2
-48,P1.1.8,P1,"Estado, Democracia, Direitos e Ciência Política",Consequências e respostas à corrupção,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,3
-49,P1.2.2,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Formação social e cidadania no Brasil,1,1,0,0,100%,Bom,R10,Revisar,0.46,1,1
-50,P1.3.1,P1,Ética Pública e Responsabilidade Profissional,Fundamentos da ética pública,1,1,0,0,100%,Bom,R05,Revisar,0.46,1,1
-51,P1.3.5,P1,Ética Pública e Responsabilidade Profissional,Integridade como responsabilidade institucional,1,1,0,0,100%,Bom,R03,Revisar,0.46,1,1
-52,P1.4.5,P1,Administração Pública e Fundamentos de Políticas Públicas,Serviços e transformação digital,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,1
-53,P2.1.3,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Integridade pública,1,1,0,0,100%,Bom,R03,Revisar,0.46,1,2
-54,P2.1.4,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Integridade privada,1,1,0,0,100%,Bom,R10,Revisar,0.46,1,2
-55,P2.1.5,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Prevenção e melhoria institucional,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,3
-56,P2.2.3,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Ouvidoria e proteção das pessoas,1,1,0,0,100%,Bom,R10,Revisar,0.46,1,3
-57,P2.2.5,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Integridade da informação e comunicação,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,4
-58,P2.3.2,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Processo e garantias,1,1,0,0,100%,Bom,R04,Revisar,0.46,1,2
-59,P2.3.4,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Responsabilização em nível introdutório,1,1,0,0,100%,Bom,R10,Revisar,0.46,1,2
-60,P2.3.5,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Proteção e encaminhamento,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,1
-61,P2.5.4,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Comunicação e acompanhamento,1,1,0,0,100%,Bom,R11,Revisar,0.46,1,2
-62,P2.5.5,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Integração entre funções da CGU,1,1,0,0,100%,Bom,R10,Revisar,0.46,1,2
-63,P1.3.4,P1,Ética Pública e Responsabilidade Profissional,Relações de trabalho e atendimento,2,2,0,0,100%,Bom,R11,Revisar,0.37,2,2
-64,P2.2.2,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Transparência e proteção de dados,2,2,0,0,100%,Bom,R11,Revisar,0.37,2,2
-65,P2.4.4,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Integridade da evidência e proteção,2,2,0,0,100%,Bom,R06,Revisar,0.37,1,3
-66,P1.3.2,P1,Ética Pública e Responsabilidade Profissional,Deveres profissionais,3,3,0,0,100%,Bom,R11,Revisar,0.31,2,2
-67,P2.5.1,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,"Propósito, serviços e papéis",3,3,0,0,100%,Bom,R11,Revisar,0.31,3,4
-68,P2.5.3,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Evidência e conclusão,3,3,0,0,100%,Bom,R08,Revisar,0.31,2,2
+1,P3.1.2,P3,"Estatística, Programação e Análise de Dados",Probabilidade e inferência,19,6,5,8,5%,Crítico,R12,Revisar,7.25,2,2
+2,P3.2.3,P3,"Engenharia, Arquitetura e Governança de Dados",Ingestão e integração,17,7,5,5,12%,Crítico,R12,Revisar,6.75,1,1
+3,P3.3.4,P3,Aprendizado de Máquina e Inteligência Artificial,Redes neurais,5,0,0,5,0%,Crítico,R12,Revisar,6.64,5,5
+4,P3.1.5,P3,"Estatística, Programação e Análise de Dados",Preparação e transformação,3,0,0,3,0%,Crítico,R11,Revisar,6.13,1,1
+5,P3.4.2,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Sustentação de soluções analíticas,5,2,1,2,20%,Crítico,R12,Revisar,5.62,4,4
+6,P3.2.4,P3,"Engenharia, Arquitetura e Governança de Dados",Processamento distribuído,8,3,1,4,25%,Atenção,R11,Revisar,5.57,4,4
+7,P3.3.3,P3,Aprendizado de Máquina e Inteligência Artificial,Métricas e efeitos das decisões,22,8,1,13,32%,Atenção,R11,Revisar,5.40,5,5
+8,P3.1.1,P3,"Estatística, Programação e Análise de Dados",Exploração e descrição,10,5,2,3,30%,Atenção,R11,Revisar,5.34,1,1
+9,P3.3.2,P3,Aprendizado de Máquina e Inteligência Artificial,Validação e generalização,9,4,1,4,33%,Atenção,R11,Revisar,5.11,6,6
+10,P3.1.3,P3,"Estatística, Programação e Análise de Dados",Relações entre variáveis,8,5,1,2,50%,Atenção,R11,Revisar,4.09,2,2
+11,P3.3.5,P3,Aprendizado de Máquina e Inteligência Artificial,Linguagem natural e modelos generativos,12,6,0,6,50%,Atenção,R12,Revisar,4.09,5,5
+12,P3.4.5,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Contratação e controle de soluções,4,3,0,1,75%,Bom,R12,Revisar,2.91,4,7
+13,P3.3.1,P3,Aprendizado de Máquina e Inteligência Artificial,Seleção e construção de modelos,2,2,0,0,100%,Bom,R01,Revisar,2.44,2,2
+14,P3.4.4,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Gestão de produtos de dados,2,2,0,0,100%,Bom,R11,Revisar,2.44,2,6
+15,P3.2.6,P3,"Engenharia, Arquitetura e Governança de Dados",Compartilhamento e proteção,9,7,0,2,78%,Bom,R09,Revisar,2.38,5,5
+16,P3.2.5,P3,"Engenharia, Arquitetura e Governança de Dados",Qualidade e rastreabilidade,10,8,0,2,80%,Bom,R11,Revisar,2.20,5,5
+17,P3.4.3,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Governança e responsabilidade,3,3,0,0,100%,Bom,R12,Revisar,2.03,3,5
+18,P3.3.6,P3,Aprendizado de Máquina e Inteligência Artificial,Agentes e uso seguro de ferramentas,4,4,0,0,100%,Bom,R12,Revisar,1.74,4,4
+19,P3.2.1,P3,"Engenharia, Arquitetura e Governança de Dados",Modelagem e arquiteturas,11,10,0,1,91%,Bom,R09,Revisar,1.46,2,2
+20,P3.1.4,P3,"Estatística, Programação e Análise de Dados",Programação para análise,6,6,0,0,100%,Bom,R11,Revisar,1.36,1,1
+21,P3.4.1,P3,"Operação, Governança e Gestão de Soluções de Dados e IA",Ciclo de vida e MLOps,13,12,0,1,92%,Bom,R12,Revisar,1.27,6,6
+22,P2.2.1,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Acesso à informação,4,2,2,0,0%,Crítico,R09,Revisar,1.16,2,2
+23,P1.1.9,P1,"Estado, Democracia, Direitos e Ciência Política",Estado e modelos de desenvolvimento econômico,2,1,1,0,0%,Crítico,R12,Revisar,1.02,2,4
+24,P1.4.2,P1,Administração Pública e Fundamentos de Políticas Públicas,Modelos de administração,2,0,0,2,0%,Crítico,R11,Revisar,1.02,1,1
+25,P1.4.4,P1,Administração Pública e Fundamentos de Políticas Públicas,Planejamento e recursos,2,0,0,2,0%,Crítico,R12,Revisar,1.02,1,1
+26,P2.1.2,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Riscos e controles essenciais,10,7,3,0,40%,Atenção,R11,Revisar,0.87,2,2
+27,P3.2.2,P3,"Engenharia, Arquitetura e Governança de Dados",SQL e consultas analíticas,11,11,0,0,100%,Bom,R08,Revisar,0.87,2,2
+28,P1.1.3,P1,"Estado, Democracia, Direitos e Ciência Política",Federalismo e capacidades estatais,3,2,1,0,33%,Atenção,R09,Revisar,0.85,1,1
+29,P1.4.1,P1,Administração Pública e Fundamentos de Políticas Públicas,Organização administrativa,7,5,2,0,43%,Atenção,R10,Revisar,0.85,1,1
+30,P1.4.3,P1,Administração Pública e Fundamentos de Políticas Públicas,Políticas públicas,9,6,2,1,44%,Atenção,R11,Revisar,0.84,1,1
+31,P2.1.1,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Governança e responsabilidades,1,0,0,1,0%,Crítico,R11,Revisar,0.83,1,1
+32,P2.4.1,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Perguntas e fontes,1,0,0,1,0%,Crítico,R10,Revisar,0.83,1,2
+33,P2.4.5,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Uso responsável de inteligência artificial,3,2,1,0,33%,Atenção,R11,Revisar,0.82,2,3
+34,P2.4.3,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Inferências e erros de raciocínio,7,4,1,2,43%,Atenção,R11,Revisar,0.81,2,2
+35,P1.2.4,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Diversidade e acesso a direitos,4,3,1,0,50%,Atenção,R09,Revisar,0.73,1,1
+36,P2.2.4,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Participação e melhoria de serviços,4,3,1,0,50%,Atenção,R12,Revisar,0.70,3,5
+37,P2.5.2,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Ciclo do trabalho,4,3,1,0,50%,Atenção,R11,Revisar,0.70,3,3
+38,P1.1.7,P1,"Estado, Democracia, Direitos e Ciência Política",Mecanismos de reprodução e captura,2,1,0,1,50%,Atenção,R12,Revisar,0.69,2,2
+39,P1.2.1,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Fundamentos sociológicos,2,1,0,1,50%,Atenção,R11,Revisar,0.69,1,1
+40,P2.3.3,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Funções de controle e melhoria da gestão,2,1,0,1,50%,Atenção,R12,Revisar,0.66,2,4
+41,P1.2.3,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento","População, território e trabalho",5,4,1,0,60%,Bom,R11,Revisar,0.64,1,1
+42,P2.4.2,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Leitura de dados e indicadores,3,2,0,1,67%,Bom,R12,Revisar,0.55,2,2
+43,P1.1.2,P1,"Estado, Democracia, Direitos e Ciência Política",Democracia e representação,7,5,0,2,71%,Bom,R07,Revisar,0.51,1,1
+44,P1.1.1,P1,"Estado, Democracia, Direitos e Ciência Política",Estado e legitimidade,1,1,0,0,100%,Bom,R11,Revisar,0.45,1,1
+45,P1.1.4,P1,"Estado, Democracia, Direitos e Ciência Política",Ordem constitucional e direitos,1,1,0,0,100%,Bom,R11,Revisar,0.45,1,1
+46,P1.1.5,P1,"Estado, Democracia, Direitos e Ciência Política",Valor público e controle,1,1,0,0,100%,Bom,R09,Revisar,0.45,1,1
+47,P1.2.2,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Formação social e cidadania no Brasil,1,1,0,0,100%,Bom,R10,Revisar,0.45,1,1
+48,P1.3.1,P1,Ética Pública e Responsabilidade Profissional,Fundamentos da ética pública,1,1,0,0,100%,Bom,R05,Revisar,0.45,1,1
+49,P1.3.5,P1,Ética Pública e Responsabilidade Profissional,Integridade como responsabilidade institucional,1,1,0,0,100%,Bom,R03,Revisar,0.45,1,1
+50,P1.4.5,P1,Administração Pública e Fundamentos de Políticas Públicas,Serviços e transformação digital,1,1,0,0,100%,Bom,R11,Revisar,0.45,1,1
+51,P2.1.3,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Integridade pública,1,1,0,0,100%,Bom,R03,Revisar,0.43,1,2
+52,P2.1.5,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Prevenção e melhoria institucional,1,1,0,0,100%,Bom,R11,Revisar,0.43,1,3
+53,P2.2.3,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Ouvidoria e proteção das pessoas,1,1,0,0,100%,Bom,R10,Revisar,0.43,1,3
+54,P2.2.5,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Integridade da informação e comunicação,1,1,0,0,100%,Bom,R11,Revisar,0.43,1,4
+55,P2.3.2,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Processo e garantias,1,1,0,0,100%,Bom,R04,Revisar,0.43,1,2
+56,P2.3.4,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Responsabilização em nível introdutório,1,1,0,0,100%,Bom,R10,Revisar,0.43,1,2
+57,P2.3.5,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Proteção e encaminhamento,1,1,0,0,100%,Bom,R11,Revisar,0.43,1,1
+58,P2.5.5,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Integração entre funções da CGU,1,1,0,0,100%,Bom,R10,Revisar,0.43,1,2
+59,P1.1.6,P1,"Estado, Democracia, Direitos e Ciência Política",Corrupção como fenômeno político e social,2,2,0,0,100%,Bom,R12,Revisar,0.36,2,2
+60,P1.1.8,P1,"Estado, Democracia, Direitos e Ciência Política",Consequências e respostas à corrupção,2,2,0,0,100%,Bom,R12,Revisar,0.36,2,3
+61,P1.3.4,P1,Ética Pública e Responsabilidade Profissional,Relações de trabalho e atendimento,2,2,0,0,100%,Bom,R11,Revisar,0.36,2,2
+62,P2.1.4,P2,"Fundamentos de Governança, Riscos e Integridade Pública e Privada",Integridade privada,2,2,0,0,100%,Bom,R12,Revisar,0.34,2,2
+63,P2.2.2,P2,"Fundamentos de Transparência, Ouvidoria e Participação Social",Transparência e proteção de dados,2,2,0,0,100%,Bom,R11,Revisar,0.34,2,2
+64,P2.4.4,P2,"Fundamentos de Evidências, Dados e Inteligência Artificial",Integridade da evidência e proteção,2,2,0,0,100%,Bom,R06,Revisar,0.34,1,3
+65,P2.5.4,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Comunicação e acompanhamento,2,2,0,0,100%,Bom,R12,Revisar,0.34,2,2
+66,P1.3.2,P1,Ética Pública e Responsabilidade Profissional,Deveres profissionais,3,3,0,0,100%,Bom,R11,Revisar,0.30,2,2
+67,P2.5.1,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,"Propósito, serviços e papéis",3,3,0,0,100%,Bom,R11,Revisar,0.29,3,4
+68,P2.5.3,P2,Fundamentos de Auditoria Governamental e Atuação Integrada da CGU,Evidência e conclusão,3,3,0,0,100%,Bom,R08,Revisar,0.29,2,2
 69,P1.3.3,P1,Ética Pública e Responsabilidade Profissional,Conflitos de interesses e imparcialidade,4,4,0,0,100%,Bom,R07,Revisar,0.26,2,2
-70,P1.2.5,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Desenvolvimento e realidade brasileira,5,5,0,0,100%,Bom,R09,Revisar,0.23,1,1
-71,P2.3.1,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Decisão administrativa,6,6,0,0,100%,Bom,R07,Revisar,0.21,2,2
+70,P1.2.5,P1,"Sociedade Brasileira, Desigualdades, Diversidade e Desenvolvimento",Desenvolvimento e realidade brasileira,5,5,0,0,100%,Bom,R09,Revisar,0.22,1,1
+71,P2.3.1,P2,"Fundamentos de Direito Público Aplicado, Controle e Responsabilização",Decisão administrativa,6,6,0,0,100%,Bom,R07,Revisar,0.19,2,2
