@@ -14,13 +14,14 @@ F4 - A média é uma medida sensível a valores extremos.
 ## P3.1.2 — Probabilidade e inferência
 F13 - Aumentar a amostra reduz a margem de erro, mantidos o nível de confiança e a variabilidade.
 F14 - Aumentar a amostra não corrige viés: uma amostra enviesada grande continua enviesada.
-F15 - Amplitude do intervalo de confiança: aumenta com o nível de confiança e com a variabilidade, e diminui com o tamanho da amostra. Mais estreito, no mesmo nível de confiança, significa mais preciso.
-F16 - Intervalo de confiança de 95%: o procedimento, repetido muitas vezes, gera intervalos que contêm o parâmetro em 95% das vezes. Não quer dizer que 95% dos casos estão dentro do intervalo.
-F17 - p-valor: probabilidade de um resultado tão extremo quanto o observado, supondo a hipótese nula verdadeira e o modelo assumido. Não é a probabilidade de a hipótese nula ser verdadeira.
-F18 - Rejeita-se a hipótese nula só quando o p-valor é menor que o nível de significância. Com 5% de significância, um p-valor de 0,08 não rejeita.
-F19 - Rejeitar a hipótese nula não prova que ela é falsa. O nível de significância é a chance aceita de erro tipo I: rejeitar uma hipótese nula verdadeira.
-F20 - Taxa-base: quando o evento é raro, a maioria dos alertas pode ser falso positivo. Com 2% de irregulares, 90% de detecção e 10% de alarme falso, só cerca de 16% dos sinalizados são irregulares.
-F21 - Na distribuição normal, média, mediana e moda coincidem. A volta não vale: medidas iguais não garantem que a distribuição é normal.
+F15 - Amplitude do intervalo de confiança: aumenta com o nível de confiança e com a variabilidade, e diminui com o tamanho da amostra.
+F16 - Intervalo de confiança mais estreito, no mesmo nível de confiança, significa estimativa mais precisa.
+F17 - Intervalo de confiança de 95%: o procedimento, repetido muitas vezes, gera intervalos que contêm o parâmetro em 95% das vezes. Não quer dizer que 95% dos casos estão dentro do intervalo.
+F18 - p-valor: probabilidade de um resultado tão extremo quanto o observado, supondo a hipótese nula verdadeira e o modelo assumido. Não é a probabilidade de a hipótese nula ser verdadeira.
+F19 - Rejeita-se a hipótese nula só quando o p-valor é menor que o nível de significância. Com 5% de significância, um p-valor de 0,08 não rejeita.
+F20 - Rejeitar a hipótese nula não prova que ela é falsa. O nível de significância é a chance aceita de erro tipo I: rejeitar uma hipótese nula verdadeira.
+F21 - Taxa-base: quando o evento é raro, a maioria dos alertas pode ser falso positivo. Com 2% de irregulares, 90% de detecção e 10% de alarme falso, só cerca de 16% dos sinalizados são irregulares.
+F22 - Na distribuição normal, média, mediana e moda coincidem. A volta não vale: medidas iguais não garantem que a distribuição é normal.
 
 ## P3.2.3 — Ingestão e integração
 F5 - Idempotência: executar uma ou várias vezes e o resultado final ser sempre o mesmo, sem duplicar registros.
