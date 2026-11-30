@@ -8,6 +8,11 @@ F1 - Eficiência (o "como fazer"): relação entre os recursos utilizados (tempo
 F2 - Eficácia (o "o que entregar"): capacidade de cumprir o objetivo ou a meta definida, independentemente do custo envolvido.
 F3 - Efetividade (o "impacto gerado"): mudança concreta e sustentável provocada na realidade ou no público-alvo após a entrega.
 
+## P1.4.4 — Planejamento e recursos
+F31 - PPA: plano de médio prazo que fixa, de forma regionalizada, diretrizes, objetivos e metas para as despesas de capital e para os programas de duração continuada.
+F32 - LDO: define as metas e prioridades da administração e orienta a elaboração da LOA.
+F33 - LOA: estima a receita e fixa a despesa do ano, de forma compatível com o PPA e a LDO.
+
 ## P3.1.1 — Exploração e descrição
 F4 - A média é uma medida sensível a valores extremos.
 
@@ -42,3 +47,13 @@ F27 - AUC mede a capacidade de ordenar os casos. O escore só pode ser lido como
 F28 - Explicabilidade (como SHAP) mostra quanto cada atributo pesou na predição, não que o atributo causa o resultado no mundo real.
 F29 - Especificidade: dos casos de fato negativos, quantos o modelo classificou corretamente como negativos.
 F30 - Tirar o atributo sensível do modelo não garante desempenho igual entre grupos: outras variáveis podem funcionar como substitutas (proxies). É preciso medir o desempenho por grupo.
+
+## P3.3.4 — Redes neurais
+F34 - Perceptron de uma camada só separa classes linearmente separáveis. Problemas como o XOR exigem rede com camada oculta.
+F35 - Sobreajuste na curva de perda: a perda de treino continua caindo e a de validação passa a subir. Dropout e parada antecipada ajudam a mitigar.
+F36 - Transferência de aprendizado: reaproveitar um modelo pré-treinado e ajustá-lo à tarefa, com menos dados rotulados e menor custo.
+F37 - Rede profunda não é escolha automática: com poucos dados tabulares ou exigência de interpretação, árvore de decisão ou regressão logística podem ser mais adequadas.
+
+## P3.4.2 — Sustentação de soluções analíticas
+F38 - GPUs e outros aceleradores beneficiam sobretudo o treino de redes profundas. Modelos simples costumam fazer inferência bem só com CPU.
+F39 - Credenciais ficam em cofre de segredos, com acesso pelo menor privilégio, e não no código-fonte.
