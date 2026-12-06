@@ -109,6 +109,19 @@ summary{cursor:pointer;color:var(--ink);min-height:32px}
 @media(max-width:600px){#tab thead{display:none}#tab tr.sub{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"a a a" "l t s" "r r r";gap:6px 12px;padding:12px 2px;border-bottom:1px solid var(--line)}#tab tr.sub td{border:0;padding:0}#tab tr.sub td:nth-child(1){grid-area:a;font-weight:600}#tab tr.sub td:nth-child(4){grid-area:l}#tab tr.sub td:nth-child(5){grid-area:r}#tab tr.sub td:nth-child(6){grid-area:t}#tab tr.sub td:nth-child(7){grid-area:s;text-align:right}#tab tr.disc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--soft);border-bottom:1px solid var(--ink)}#tab tr.disc td{border:0;padding:10px 4px}#tab tr.disc .meter{display:none}.tr-up .few,.tr-dn .few,.tr-eq .few{display:inline;margin-left:6px}.bar{display:grid;grid-template-columns:1fr 1fr}.bar .seg-btn,.bar input{grid-column:1/-1}.seg-btn{display:flex}.seg-btn button{flex:1}.bar select{width:100%}.pn{font-size:18px}.lq .meter{display:block !important;width:60px}.lq{display:flex !important;gap:8px;align-items:center}
 .hide-xs{display:none}.lq{display:block}.lq .meter{display:none}.tag{font-size:12px;padding:1px 5px;white-space:normal}.focus li{grid-template-columns:minmax(0,1fr)}.focus li .num{text-align:left}table{font-size:14px}th,td{padding:7px 4px}.lq{grid-template-columns:3em 40px}.chart{height:240px}.col .stk{height:150px}}
 @media(prefers-reduced-motion:no-preference){.seg{transition:flex-grow .4s ease}}
+.tog{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:-4px 4px -4px -6px;cursor:pointer;color:var(--mute);vertical-align:middle}
+.tog::before{content:"";width:0;height:0;border-left:7px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent;transition:transform .15s}
+.tog[aria-expanded=true]::before{transform:rotate(90deg)}.tog:hover{color:var(--ink)}.tog:focus-visible{outline:3px solid var(--red)}
+.tog0{display:inline-block;width:30px;margin:0 4px 0 -6px}
+.cov{display:flex;align-items:center;gap:8px;margin-top:4px;font-size:12px;color:var(--mute);flex-wrap:wrap}
+.covb{display:flex;width:84px;height:7px;background:var(--soft);outline:1px solid var(--line)}
+.covb i{display:block;height:100%}.covb .cd{background:var(--ink)}.covb .cr{background:var(--red)}
+tr.si td{font-size:14px;background:var(--bg);border-bottom:1px dashed var(--line)}
+tr.si td:first-child{padding-left:40px}
+.sin{font-weight:700;font-variant-numeric:tabular-nums;margin-right:6px}
+.t-dom{color:var(--ink)}.t-rev{color:var(--bg);background:var(--red);border-color:var(--red)}
+.ult{font-size:13px;color:var(--mute);white-space:nowrap}
+@media(max-width:600px){#tab tr.si{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"a a a" "l t s";gap:6px 12px;padding:10px 2px 10px 18px;border-bottom:1px dashed var(--line);background:var(--soft)}#tab tr.si td{border:0;padding:0;background:transparent}#tab tr.si td:nth-child(1){grid-area:a;padding-left:0}#tab tr.si td:nth-child(4){grid-area:l}#tab tr.si td:nth-child(6){grid-area:t}#tab tr.si td:nth-child(7){grid-area:s;text-align:right}#tab tr.si td:nth-child(2),#tab tr.si td:nth-child(3),#tab tr.si td:nth-child(5){display:none}}
 </style>
 </head>
 <body>
@@ -141,13 +154,14 @@ summary{cursor:pointer;color:var(--ink);min-height:32px}
 
 <section class="band" id="edital">
   <h2>Todos os assuntos do edital</h2>
-  <p class="sub">Clique em um assunto para ver as questões que você já fez dele. Os quadradinhos são as rodadas em ordem: preto = líquido ≥ 60%, cinza = entre 25% e 60%, vermelho = abaixo de 25%, vazio = não caiu.</p>
+  <p class="sub">Clique em um assunto para ver as questões que você já fez dele; a setinha abre os subitens do edital. Os quadradinhos são as rodadas em ordem: preto = líquido ≥ 60%, cinza = entre 25% e 60%, vermelho = abaixo de 25%, vazio = não caiu. A barrinha sob cada assunto conta os subitens: preto = dominado (acertou a última questão do subitem), vermelho = a revisar (errou ou deixou em branco a última), vazio = falta ver (nunca caiu).</p>
+  <p class="sub" id="covtot"></p>
   <div class="bar">
     <div class="seg-btn" id="fProva" role="group" aria-label="Filtrar por prova">
       <button type="button" data-v="" aria-pressed="true">Todas</button><button type="button" data-v="P1" aria-pressed="false">P1</button><button type="button" data-v="P2" aria-pressed="false">P2</button><button type="button" data-v="P3" aria-pressed="false">P3</button>
     </div>
     <select id="fStatus" aria-label="Filtrar por situação">
-      <option value="">Todas as situações</option><option value="cr">Crítico</option><option value="at">Atenção</option><option value="bom">Bom</option><option value="nt">Não treinado</option><option value="dn">Piorando</option><option value="up">Evoluindo</option>
+      <option value="">Todas as situações</option><option value="cr">Crítico</option><option value="at">Atenção</option><option value="bom">Bom</option><option value="nt">Não treinado</option><option value="dn">Piorando</option><option value="up">Evoluindo</option><option value="srev">Com subitens a revisar</option><option value="sfal">Com subitens que faltam ver</option>
     </select>
     <select id="fOrd" aria-label="Ordenar">
       <option value="ed">Ordem do edital</option><option value="prio">Prioridade de estudo</option><option value="pior">Pior líquido primeiro</option><option value="vol">Mais questões primeiro</option>
@@ -190,8 +204,9 @@ function csv(t){
   return rows.map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]??'').trim()])));
 }
 const norm=x=>String(x||'').trim().toUpperCase();
-function montar(as,hs){
-  const subjects=as.map(a=>({p:a.prova,disc:a.disciplina,item:a.item,assunto:a.assunto}));
+function montar(as,hs,si=[]){
+  const subjects=as.map(a=>({p:a.prova,disc:a.disciplina,item:a.item,assunto:a.assunto,cod:a.codigo||''}));
+  const sitems={};for(const x of si)if(x.id&&x.codigo)(sitems[x.codigo]??=[]).push({id:x.id,num:x.subitem,txt:x.texto});
   const ok=new Set(subjects.map(s=>s.disc+'\u0001'+s.assunto)),vistos=new Set(),avisos=[],hist=[],dates={};
   hs.forEach((h,i)=>{
     const lin=i+2,rod=norm(h.rodada).replace(/^R(\d)$/,'R0$1'),gab=norm(h.gabarito),resp=norm(h.resposta);
@@ -201,17 +216,17 @@ function montar(as,hs){
     if(!['C','E'].includes(gab)||!['C','E','B'].includes(resp)){avisos.push(`Linha ${lin} (${rod} q${h.questao}): gabarito deve ser C/E e resposta C/E/B.`);return}
     if(vistos.has(id))avisos.push(`Linha ${lin}: ${rod} questão ${h.questao} aparece repetida.`);vistos.add(id);
     if(h.data&&!dates[rod])dates[rod]=h.data;
-    hist.push({r:rod,n:h.questao,p:h.prova,disc:h.disciplina,assunto:h.assunto,tema:h.tema||'',enun:h.enunciado,gab,resp,res:resp==='B'?'Em branco':resp===gab?'Certo':'Errado',obs:h.observacao||''});
+    hist.push({r:rod,n:h.questao,p:h.prova,disc:h.disciplina,assunto:h.assunto,tema:h.tema||'',sub:h.subitem||'',enun:h.enunciado,gab,resp,res:resp==='B'?'Em branco':resp===gab?'Certo':'Errado',obs:h.observacao||''});
   });
   const rounds=[...new Set(hist.map(h=>h.r))].sort().map(id=>({id,date:dates[id]||''}));
-  return {rounds,subjects,hist,avisos};
+  return {rounds,subjects,hist,avisos,sitems};
 }
 async function carregar(){
   msg('Carregando…');
   try{
     const get=async f=>{const r=await fetch(f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f+' ('+r.status+')');return csv(await r.text())};
-    const [as,hs]=await Promise.all([get('dados/assuntos.csv'),get('dados/historico.csv')]);
-    D=montar(as,hs);render();
+    const [as,hs,si]=await Promise.all([get('dados/assuntos.csv'),get('dados/historico.csv'),get('dados/subitens.csv').catch(()=>[])]);
+    D=montar(as,hs,si);render();
     msg(`Dados carregados às ${new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}: ${D.hist.length} questões válidas.`);
     $('#avisos').innerHTML=D.avisos.length?`<div class="warn"><b>${D.avisos.length} linha(s) do histórico com problema (ficaram de fora):</b><ul>${D.avisos.slice(0,30).map(a=>'<li>'+esc(a)+'</li>').join('')}</ul></div>`:'';
   }catch(e){msg('Não consegui ler os dados: '+e.message+'. Abra a página pelo GitHub Pages, não como arquivo local.')}
@@ -221,8 +236,18 @@ const st={prova:'',status:'',ord:'ed',busca:''};
 function modelo(d){
   const ids=d.rounds.map(r=>r.id);const cnt={};
   for(const h of d.hist){const k=h.disc+'\u0001'+h.assunto;(cnt[k]??={});const t=(cnt[k][h.r]??=[0,0,0]);t[h.res==='Certo'?0:h.res==='Errado'?1:2]++}
-  const subs=d.subjects.map(s=>{const per=ids.map(id=>cnt[s.disc+'\u0001'+s.assunto]?.[id]||null);return {...s,per,qs:d.hist.filter(h=>h.disc===s.disc&&h.assunto===s.assunto),...calc(per)}});
+  const subs=d.subjects.map(s=>{const per=ids.map(id=>cnt[s.disc+'\u0001'+s.assunto]?.[id]||null);const qs=d.hist.filter(h=>h.disc===s.disc&&h.assunto===s.assunto);return {...s,per,qs,...calc(per),...subitens(d.sitems?.[s.cod]||[],qs,ids)}});
   return {rounds:d.rounds,subs};
+}
+const ordQ=(a,b)=>a.r.localeCompare(b.r)||(+a.n)-(+b.n);
+function subitens(lista,qs,ids){
+  const sis=lista.map(x=>{
+    const q=qs.filter(h=>h.sub===x.id).sort(ordQ),per=ids.map(id=>{const r=q.filter(h=>h.r===id);return r.length?[r.filter(h=>h.res==='Certo').length,r.filter(h=>h.res==='Errado').length,r.filter(h=>h.res==='Em branco').length]:null});
+    const t=soma(per),u=q[q.length-1];
+    return {...x,per,t,n:q.length,net:liq(t),ult:u||null,est:!u?'falta':u.res==='Certo'?'dom':'rev'};
+  });
+  const cov={dom:sis.filter(x=>x.est==='dom').length,rev:sis.filter(x=>x.est==='rev').length,falta:sis.filter(x=>x.est==='falta').length,total:sis.length};
+  return {sis,cov};
 }
 function soma(list){const t=[0,0,0];for(const x of list)if(x){t[0]+=x[0];t[1]+=x[1];t[2]+=x[2]}return t}
 function liq(t){const n=t[0]+t[1]+t[2];return n?(t[0]-t[1])/n:null}
@@ -277,6 +302,8 @@ function render(){
   $('#provas').innerHTML=`<h2>Por prova</h2><p class="small">Barra = cobertura do edital. À direita, o líquido acumulado e a projeção na prova real com esse desempenho.</p>`+pv.map(o=>{const q=o.t[0]+o.t[1]+o.t[2],max=o.e.itens*o.e.peso,abaixo=o.proj!=null&&o.proj<o.e.min;return `<div class="row"><b>${o.p}</b><span><span class="meter"><i style="width:${o.ss.length?o.c/o.ss.length*100:0}%"></i></span><span class="small">${o.c} de ${o.ss.length} assuntos · ${q} questões · projeção <span class="${abaixo?'neg':''}">${f1(o.proj)} de ${max}</span> (mín. ${o.e.min})</span></span><span class="num${o.l!=null&&o.l<.25?' neg':''}" style="font-weight:800;font-size:20px">${pct(o.l)}</span></div>`}).join('')+
   `<div class="row"><b>Σ</b><span class="small">Projeção na objetiva, com pesos (P3 vale 2)${falta?' — falta dado de alguma prova':''}</span><span class="num${tot<78?' neg':''}" style="font-weight:800;font-size:20px">${f1(tot)}<span class="small"> / 260</span></span></div>`;
   prioridade(subs,pv);
+  const C=subs.reduce((a,s)=>(a.dom+=s.cov.dom,a.rev+=s.cov.rev,a.falta+=s.cov.falta,a.total+=s.cov.total,a),{dom:0,rev:0,falta:0,total:0});
+  $('#covtot').textContent=C.total?`Subitens do edital: ${C.dom} dominados · ${C.rev} a revisar · ${C.falta} faltam ver, de ${C.total}.`:'';
   tabela();
 }
 const PTS={P1:40/24,P2:40/25,P3:90/22*2};
@@ -301,10 +328,16 @@ function desenhaPrio(){
   $('#pmais').hidden=pLim>=M.prio.length;
   $('#pmais').textContent=pLim<30?'Ver os 20 seguintes':'Ver todos';
 }
+const abertos=new Set();
+const SILAB={dom:'Dominado',rev:'A revisar',falta:'Falta ver'},SICLS={dom:'t-dom',rev:'t-rev',falta:'t-nt'};
+function covHtml(c){if(!c.total)return '';const w=x=>x/c.total*100;return `<span class="cov"><span class="covb" aria-hidden="true"><i class="cd" style="width:${w(c.dom)}%"></i><i class="cr" style="width:${w(c.rev)}%"></i></span><span>${c.dom} ${c.dom===1?'dominado':'dominados'} · ${c.rev} a revisar · ${c.falta} ${c.falta===1?'falta':'faltam'} ver</span></span>`}
+function curto(t){t=String(t||'');const i=t.search(/[;.]/);t=i>0?t.slice(0,i):t;return t.length>80?t.slice(0,78).replace(/\s+\S*$/,'')+'…':t}
+function siRow(x){return `<tr class="si"><td title="${esc(x.txt)}"><span class="sin">${esc(x.num)}</span>${esc(curto(x.txt))}</td><td class="num hide-xs">${x.n||''}</td><td class="num hide-s">${x.n?x.t.join(' · '):''}</td><td>${lqHtml(x.net)}</td><td class="cst">${stripHtml(x.per)}</td><td>${x.ult?`<span class="ult">última: ${esc(x.ult.res.toLowerCase())} (${esc(x.ult.r)})</span>`:'<span class="ult">nunca caiu</span>'}</td><td><span class="tag ${SICLS[x.est]}">${SILAB[x.est]}</span></td></tr>`}
 function tabela(){
   const {subs}=M,b=st.busca.trim().toLowerCase();
-  let ls=subs.filter(s=>(!st.prova||s.p===st.prova)&&(!st.status||s.status===st.status||s.trend===st.status)&&(!b||(s.assunto+' '+s.disc).toLowerCase().includes(b)));
-  const row=s=>`<tr class="sub" tabindex="0" data-i="${subs.indexOf(s)}"><td>${esc(s.assunto)}${st.ord!=='ed'?`<span class="few">${esc(s.p)} · ${esc(s.disc)}</span>`:''}${s.n>0&&s.n<3?'<span class="few">poucas questões</span>':''}</td><td class="num hide-xs">${s.n||''}</td><td class="num hide-s">${s.n?s.t.join(' · '):''}</td><td>${lqHtml(s.net)}</td><td class="cst">${stripHtml(s.per)}</td><td>${trendHtml(s)}</td><td><span class="tag ${SCLS[s.status]}">${SLAB[s.status]}</span></td></tr>`;
+  const fs=st.status==='srev'?s=>s.cov.rev>0:st.status==='sfal'?s=>s.cov.falta>0:s=>!st.status||s.status===st.status||s.trend===st.status;
+  let ls=subs.filter(s=>(!st.prova||s.p===st.prova)&&fs(s)&&(!b||(s.assunto+' '+s.disc).toLowerCase().includes(b)));
+  const row=s=>`<tr class="sub" tabindex="0" data-i="${subs.indexOf(s)}"><td>${s.sis.length>1?`<button type="button" class="tog" data-c="${esc(s.cod)}" aria-expanded="${abertos.has(s.cod)}" aria-label="${abertos.has(s.cod)?'Fechar':'Abrir'} subitens de ${esc(s.assunto)}"></button>`:'<span class="tog0"></span>'}${esc(s.assunto)}${st.ord!=='ed'?`<span class="few">${esc(s.p)} · ${esc(s.disc)}</span>`:''}${s.n>0&&s.n<3?'<span class="few">poucas questões</span>':''}${covHtml(s.cov)}</td><td class="num hide-xs">${s.n||''}</td><td class="num hide-s">${s.n?s.t.join(' · '):''}</td><td>${lqHtml(s.net)}</td><td class="cst">${stripHtml(s.per)}</td><td>${trendHtml(s)}</td><td><span class="tag ${SCLS[s.status]}">${SLAB[s.status]}</span></td></tr>`+(abertos.has(s.cod)&&s.sis.length>1?s.sis.map(siRow).join(''):'');
   let html='';
   if(st.ord==='ed'){
     const g=[];for(const s of ls){const k=s.p+' · '+s.disc;let x=g.find(y=>y.k===k);if(!x)g.push(x={k,l:[]});x.l.push(s)}
@@ -320,12 +353,13 @@ function abrir(i){
   const qs=[...s.qs].sort((a,b)=>a.r.localeCompare(b.r)||(+a.n)-(+b.n));
   $('#dlgc').innerHTML=`<button type="button" class="x" id="fechar">Fechar</button><p class="kicker">${esc(s.p)} · ${esc(s.disc)}</p><h2>${esc(s.assunto)}</h2>
   <p class="small">${s.n?`${s.n} questões · ${s.t[0]} certas, ${s.t[1]} erradas, ${s.t[2]} em branco · líquido ${pct(s.net)}`:'Ainda não caiu em nenhuma rodada.'}</p><p class="small">Prioridade: ${M.prio.indexOf(s)+1}º de ${M.prio.length} · ${s.risco.toLocaleString('pt-BR',{maximumFractionDigits:1})} pts em jogo na prova real</p>`+
-  qs.map(q=>`<div class="q"><div class="meta"><span>${esc(q.r)} · questão ${esc(q.n)}</span><span>Gabarito ${esc(q.gab)} · você ${esc(q.resp)}</span><span class="res-${esc(String(q.res).split(' ')[0])}">${esc(q.res)}</span>${q.tema?`<span>${esc(q.tema)}</span>`:''}</div><p>${esc(q.enun)}</p>${q.obs?`<p class="small">${esc(q.obs)}</p>`:''}</div>`).join('');
+  qs.map(q=>`<div class="q"><div class="meta"><span>${esc(q.r)} · questão ${esc(q.n)}</span><span>Gabarito ${esc(q.gab)} · você ${esc(q.resp)}</span><span class="res-${esc(String(q.res).split(' ')[0])}">${esc(q.res)}</span>${q.tema?`<span>${esc(q.tema)}</span>`:''}${q.sub?`<span>subitem ${esc(q.sub)}</span>`:''}</div><p>${esc(q.enun)}</p>${q.obs?`<p class="small">${esc(q.obs)}</p>`:''}</div>`).join('');
   $('#fechar').onclick=()=>$('#dlg').close();
   $('#dlg').showModal();
 }
+document.addEventListener('click',e=>{const g=e.target.closest('.tog');if(g){e.stopPropagation();const c=g.dataset.c;abertos.has(c)?abertos.delete(c):abertos.add(c);tabela();document.querySelector(`.tog[data-c="${CSS.escape(c)}"]`)?.focus();return}},true);
 document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t&&(t.closest('#tab')||t.closest('#plist')))abrir(+t.dataset.i)});
-$('#tab').addEventListener('keydown',e=>{const t=e.target.closest('tr.sub');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();abrir(+t.dataset.i)}});
+$('#tab').addEventListener('keydown',e=>{if(e.target.closest('.tog'))return;const t=e.target.closest('tr.sub');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();abrir(+t.dataset.i)}});
 $('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').close()});
 $('#fProva').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.prova=b.dataset.v;for(const x of $('#fProva').children)x.setAttribute('aria-pressed',x===b);tabela()});
 $('#fStatus').onchange=e=>{st.status=e.target.value;tabela()};

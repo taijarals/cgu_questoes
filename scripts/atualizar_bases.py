@@ -8,6 +8,7 @@ assunto de cada questão são sempre regravados a partir do Código.
 Saídas:
   dados/assuntos.csv    – os 71 assuntos do edital (codigo, prova, disciplina, item, assunto)
   dados/historico.csv   – todas as questões de todas as rodadas (com o subitem do edital)
+  dados/subitens.csv    – os 177 subitens do edital (cópia de scripts/edital_subitens.csv, para o painel)
   dados/prioridades.csv – um assunto por linha, ordenado pela prioridade de estudo
   dados/contexto.md     – resumo enxuto para o chat ler antes de montar uma rodada
   dados/avisos.txt      – linhas fora do padrão (vazio quando está tudo certo)
@@ -278,6 +279,11 @@ def main() -> int:
         temas = [f"{h['subitem'] or h['codigo']} {h['tema'] or h['enunciado'][:70] + '…'}" for h in validas if h["rodada"] == r]
         L.append(f"- **{r}:** " + "; ".join(temas))
     (DADOS / "contexto.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+    with open(DADOS / "subitens.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "codigo", "subitem", "texto"])
+        w.writerows([s_["id"], s_["codigo"], s_["subitem"], s_["texto"]] for s_ in subitens)
 
     (DADOS / "avisos.txt").write_text("\n".join(avisos) + ("\n" if avisos else ""), encoding="utf-8")
     for a in avisos:
