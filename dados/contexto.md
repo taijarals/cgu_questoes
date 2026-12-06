@@ -1,8 +1,8 @@
 # Contexto dos simulados CGU 2026 (gerado automaticamente — não editar)
 
-- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16
-- **Próxima rodada: R17** → salvar como `simulados/CGU_Simulado_Rodada_17.xlsx`
-- Questões registradas: 440
+- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17
+- **Próxima rodada: R18** → salvar como `simulados/CGU_Simulado_Rodada_18.xlsx`
+- Questões registradas: 460
 
 ## Desempenho acumulado por prova
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|---|---|
 | P1 | 97 | 73 | 10 | 14 | 65% | 26.0 de 40 | 8 |
 | P2 | 94 | 74 | 10 | 10 | 68% | 27.2 de 40 | 12 |
-| P3 | 249 | 138 | 24 | 87 | 46% | 82.4 de 180 | 54 |
-| Total | | | | | | 135.6 de 260 | 78 |
+| P3 | 269 | 155 | 26 | 88 | 48% | 86.3 de 180 | 54 |
+| Total | | | | | | 139.5 de 260 | 78 |
 
 ## Prioridade por assunto (maior primeiro)
 
@@ -19,28 +19,28 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 
 | # | Código | Assunto | Q | C/E/B | Líquido | Status | Última | Pts | Subitens cobertos |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | P3.1.2 | Probabilidade e inferência | 24 | 6/8/10 | -8% | Crítico | R16 | 8.4 | 2/2 |
-| 2 | P3.3.4 | Redes neurais | 11 | 0/0/11 | 0% | Crítico | R16 | 7.4 | 5/5 |
-| 3 | P3.1.1 | Exploração e descrição | 13 | 5/3/5 | 15% | Crítico | R16 | 6.5 | 1/1 |
+| 1 | P3.1.2 | Probabilidade e inferência | 24 | 6/8/10 | -8% | Crítico | R16 | 8.3 | 2/2 |
+| 2 | P3.3.4 | Redes neurais | 11 | 0/0/11 | 0% | Crítico | R16 | 7.3 | 5/5 |
+| 3 | P3.1.1 | Exploração e descrição | 13 | 5/3/5 | 15% | Crítico | R16 | 6.4 | 1/1 |
 | 4 | P3.2.3 | Ingestão e integração | 21 | 10/5/6 | 24% | Crítico | R14 | 6.0 | 1/1 |
 | 5 | P3.3.3 | Métricas e efeitos das decisões | 28 | 9/1/18 | 29% | Atenção | R16 | 5.7 | 5/5 |
 | 6 | P3.3.2 | Validação e generalização | 11 | 4/1/6 | 27% | Atenção | R15 | 5.6 | 6/6 |
 | 7 | P3.1.5 | Preparação e transformação | 6 | 2/0/4 | 33% | Atenção | R16 | 5.1 | 1/1 |
-| 8 | P3.4.2 | Sustentação de soluções analíticas | 6 | 3/1/2 | 33% | Atenção | R14 | 5.1 | 4/4 |
-| 9 | P3.1.3 | Relações entre variáveis | 11 | 6/2/3 | 36% | Atenção | R15 | 5.0 | 2/2 |
-| 10 | P3.2.4 | Processamento distribuído | 11 | 5/1/5 | 36% | Atenção | R15 | 5.0 | 4/4 |
-| 11 | P3.3.5 | Linguagem natural e modelos generativos | 15 | 7/0/8 | 47% | Atenção | R15 | 4.4 | 5/5 |
-| 12 | P3.4.5 | Contratação e controle de soluções | 7 | 5/1/1 | 57% | Atenção | R15 | 3.8 | 7/7 |
-| 13 | P3.2.6 | Compartilhamento e proteção | 10 | 7/1/2 | 60% | Bom | R14 | 3.5 | 5/5 |
-| 14 | P3.3.1 | Seleção e construção de modelos | 4 | 3/0/1 | 75% | Bom | R16 | 3.1 | 2/2 |
-| 15 | P3.2.5 | Qualidade e rastreabilidade | 12 | 10/0/2 | 83% | Bom | R16 | 2.0 | 5/5 |
-| 16 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.9 | 4/4 |
-| 17 | P3.4.4 | Gestão de produtos de dados | 4 | 4/0/0 | 100% | Bom | R15 | 1.9 | 4/6 |
-| 18 | P3.4.1 | Ciclo de vida e MLOps | 14 | 12/0/2 | 86% | Bom | R16 | 1.8 | 6/6 |
-| 19 | P3.4.3 | Governança e responsabilidade | 5 | 5/0/0 | 100% | Bom | R15 | 1.7 | 5/5 |
-| 20 | P3.2.1 | Modelagem e arquiteturas | 12 | 11/0/1 | 92% | Bom | R16 | 1.4 | 2/2 |
-| 21 | P3.1.4 | Programação para análise | 7 | 7/0/0 | 100% | Bom | R14 | 1.3 | 1/1 |
-| 22 | P1.4.4 | Planejamento e recursos | 4 | 0/0/4 | 0% | Crítico | R14 | 1.2 | 1/1 |
+| 8 | P3.1.3 | Relações entre variáveis | 11 | 6/2/3 | 36% | Atenção | R15 | 5.0 | 2/2 |
+| 9 | P3.2.4 | Processamento distribuído | 11 | 5/1/5 | 36% | Atenção | R15 | 5.0 | 4/4 |
+| 10 | P3.4.2 | Sustentação de soluções analíticas | 10 | 6/2/2 | 40% | Atenção | R17 | 4.8 | 4/4 |
+| 11 | P3.3.5 | Linguagem natural e modelos generativos | 15 | 7/0/8 | 47% | Atenção | R15 | 4.3 | 5/5 |
+| 12 | P3.2.6 | Compartilhamento e proteção | 10 | 7/1/2 | 60% | Bom | R14 | 3.5 | 5/5 |
+| 13 | P3.3.1 | Seleção e construção de modelos | 4 | 3/0/1 | 75% | Bom | R16 | 3.0 | 2/2 |
+| 14 | P3.4.5 | Contratação e controle de soluções | 13 | 10/1/2 | 69% | Bom | R17 | 2.8 | 7/7 |
+| 15 | P3.4.3 | Governança e responsabilidade | 8 | 7/1/0 | 75% | Bom | R17 | 2.6 | 5/5 |
+| 16 | P3.2.5 | Qualidade e rastreabilidade | 12 | 10/0/2 | 83% | Bom | R16 | 1.9 | 5/5 |
+| 17 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.8 | 4/4 |
+| 18 | P3.4.1 | Ciclo de vida e MLOps | 17 | 15/0/2 | 88% | Bom | R17 | 1.5 | 6/6 |
+| 19 | P3.2.1 | Modelagem e arquiteturas | 12 | 11/0/1 | 92% | Bom | R16 | 1.4 | 2/2 |
+| 20 | P3.1.4 | Programação para análise | 7 | 7/0/0 | 100% | Bom | R14 | 1.3 | 1/1 |
+| 21 | P1.4.4 | Planejamento e recursos | 4 | 0/0/4 | 0% | Crítico | R14 | 1.2 | 1/1 |
+| 22 | P3.4.4 | Gestão de produtos de dados | 8 | 8/0/0 | 100% | Bom | R17 | 1.2 | 6/6 |
 | 23 | P1.4.1 | Organização administrativa | 8 | 5/3/0 | 25% | Atenção | R14 | 1.1 | 1/1 |
 | 24 | P2.1.2 | Riscos e controles essenciais | 12 | 7/4/1 | 25% | Atenção | R16 | 1.1 | 2/2 |
 | 25 | P2.2.1 | Acesso à informação | 5 | 3/2/0 | 20% | Crítico | R14 | 1.0 | 2/2 |
@@ -91,11 +91,10 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 | 70 | P2.5.3 | Evidência e conclusão | 5 | 5/0/0 | 100% | Bom | R16 | 0.2 | 2/2 |
 | 71 | P2.3.1 | Decisão administrativa | 6 | 6/0/0 | 100% | Bom | R07 | 0.2 | 2/2 |
 
-## Subitens nunca cobrados (5 de 177) — na ordem de prioridade do assunto
+## Subitens nunca cobrados (3 de 177) — na ordem de prioridade do assunto
 
 Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 
-- **P3.4.4:** P3.4.4.3 Descoberta de necessidades, entrega e ciclo de vida · P3.4.4.5 Articulação com PDTIC, plano de transformação digital e plano de dados…
 - **P2.2.4:** P2.2.4.2.1 Subnotificação
 - **P2.3.3:** P2.3.3.2 Avaliação da ação governamental e apoio ao aprimoramento da gestão, da…
 - **P2.2.5:** P2.2.5.3 Liberdade de expressão e pluralismo
@@ -129,7 +128,8 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.3.2.3 | 0/0/2 |
 | P3.3.2.4 | 0/0/2 |
 | P3.3.4.1 | 0/0/2 |
-| P3.4.1.6 | 4/0/2 |
+| P3.4.1.6 | 5/0/2 |
+| P3.4.2.2 | 0/1/1 |
 | P1.1.3.1 | 3/1/0 |
 | P1.1.9.2 | 0/1/0 |
 | P1.2.1.1 | 2/0/1 |
@@ -169,13 +169,14 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.3.4.4 | 0/0/1 |
 | P3.3.4.5 | 0/0/1 |
 | P3.3.5.3 | 0/0/1 |
-| P3.4.2.2 | 0/0/1 |
-| P3.4.2.3 | 2/1/0 |
-| P3.4.2.4 | 0/0/1 |
-| P3.4.5.2 | 0/0/1 |
-| P3.4.5.5 | 0/1/0 |
+| P3.4.2.3 | 3/1/0 |
+| P3.4.2.4 | 1/0/1 |
+| P3.4.3.2 | 1/1/0 |
+| P3.4.5.2 | 1/0/1 |
+| P3.4.5.5 | 1/1/0 |
+| P3.4.5.6 | 1/0/1 |
 
-## Itens para revisão (150) — errados ou em branco na última vez em que apareceram
+## Itens para revisão (153) — errados ou em branco na última vez em que apareceram
 
 Use como base para questões de revisão com enunciado e contexto diferentes.
 
@@ -329,10 +330,13 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.4.2.3 | R04 | Errado | C | Uma equipe usa o tempo médio de resposta para monitorar um serviço de inferência. Mesmo que essa média permaneça estável, o tempo de resposta das solicitações mais lentas pode aumentar. |
 | P3.4.2.4 | R10 | Em branco | C | Guardar as credenciais de acesso ao banco de dados em um cofre de segredos, com acesso concedido pelo princípio do menor privilégio, reduz o risco de exposição dessas credenciais mesmo quando o código da solução é compartilhado entre equipes. |
 | P3.4.2.2 | R12 | Em branco | C | O treinamento de redes neurais profundas costuma se beneficiar de aceleradores como GPUs, ao passo que a inferência de um modelo de regressão logística em lotes pequenos geralmente pode ser feita apenas com CPU. |
+| P3.4.2.2 | R17 | Errado | C | Para executar localmente a inferência de um modelo de linguagem de grande porte, é preciso, entre outros recursos, memória suficiente para carregar seus parâmetros, de modo que o tamanho do modelo é determinante no dimensionamento do hardware. |
+| P3.4.3.2 | R17 | Errado | C | A avaliação de impacto de um sistema de IA que afeta direitos deve ser realizada antes de sua implantação, podendo ser atualizada ao longo da operação. |
 | P3.4.5.2 | R11 | Em branco | E | O custo total de propriedade de uma solução de IA corresponde ao preço de aquisição das licenças, sem considerar custos de operação, manutenção, capacitação e eventual saída do fornecedor. |
 | P3.4.5.5 | R15 | Errado | E | No termo de referência de uma solução de IA, requisitos de desempenho, como tempo de resposta e disponibilidade, são dispensáveis quando o fornecedor apresenta certificação de qualidade. |
+| P3.4.5.6 | R17 | Em branco | C | Em contratos de desenvolvimento de soluções analíticas, vincular o pagamento a entregas verificáveis, com critérios de aceite definidos, favorece a fiscalização em comparação com o pagamento por horas trabalhadas sem aferição de resultado. |
 
-## Temas das últimas rodadas (R15, R16) — evitar repetir em bloco
+## Temas das últimas rodadas (R16, R17) — evitar repetir em bloco
 
-- **R15:** P1.1.8.3 Efeitos não pretendidos do endurecimento; P1.4.2.1 Impessoalidade e mérito não são disfunções; P1.1.5.1 Valor público além da eficiência; P1.2.5.1 PIB per capita não mede desigualdade; P1.3.2.1 Limites da obediência hierárquica; P2.2.3.1 Linguagem cidadã na resposta; P2.2.5.2 Correção pública de dado errado; P2.1.5.1 Medidas de integridade proporcionais; P2.4.4.3 Regimes distintos de proteção; P2.5.5.2 Resultados do controle e melhoria; P3.3.2.4 Árvore profunda: menos viés, mais variância; P3.3.5.2 Embeddings captam significado; P3.3.3.5 Escore prioriza, não prova; P3.1.1.1 Linha do boxplot é a mediana; P3.1.3.1 ANOVA compara variabilidades; P3.2.4.4 Salting contra chave concentrada; P3.4.4.1 Sucesso é efeito no problema público; P3.4.3.5 Revisão humana e limites da automação; P3.4.5.5 Certificação não substitui requisitos; P3.3.5.5 Citar fontes não elimina alucinação
 - **R16:** P1.4.3.1 Avaliação subsidia ajustes na execução; P1.1.4.1 Direitos sociais são fundamentais; P1.2.2.1 Sequência invertida da cidadania; P1.3.5.1 Integridade depende da organização; P1.1.2.1 Veto e derrubada como freios; P2.3.4.1 Falha de gestão não é irregularidade; P2.2.4.4 CGU monitora a LAI e julga recursos; P2.5.3.2 Sinal de risco não é conclusão; P2.4.3.1 Regressão à média como explicação; P2.1.2.1 Risco inerente versus residual; P3.1.2.1 Regra empírica da normal; P3.1.1.1 Coeficiente de variação adimensional; P3.3.3.1 Definição de especificidade; P3.1.5.1 Seleção de atributos antes da divisão vaza; P3.2.2.2 COUNT(coluna) ignora nulos; P3.2.1.1 Fato e dimensão no esquema estrela; P3.3.4.2 Retropropagação atualiza todas as camadas; P3.4.1.6 Monitorar drift mesmo com boa acurácia; P3.2.5.4 Conciliação detecta perdas e duplicações; P3.3.1.1 Agrupamento é não supervisionado
+- **R17:** P3.4.4.3 Descoberta contínua com usuários; P3.4.1.6 Concept drift sem drift de entrada; P3.4.2.3 Média estável esconde cauda de latência; P3.4.5.2 Licença não é custo total; P3.4.3.1 Documentação gera evidência auditável; P3.4.4.5 Produto de dados alinhado ao PDTIC; P3.4.2.4 Senha no código, mesmo em repositório privado; P3.4.1.2 Registro completo de experimentos; P3.4.5.6 Pagamento por entregas verificáveis; P3.4.3.3 Salvaguardas persistem após o treino; P3.4.4.2 Priorização por valor e esforço; P3.4.2.2 Memória limita LLM local; P3.4.5.3 Nuvem não dispensa equipe própria; P3.4.1.5 Versão anterior permite reversão; P3.4.3.2 Avaliação de impacto antes e durante; P3.4.5.4 Pesquisa de preços com várias fontes; P3.4.4.4 Sprints são do Scrum, WIP do Kanban; P3.4.2.1 Serviço gerenciado: menos manutenção, mais dependência; P3.4.5.5 Requisitos de proteção não só para sigilosos; P3.4.5.7 Propriedade intelectual definida em contrato
