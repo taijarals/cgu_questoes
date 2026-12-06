@@ -54,6 +54,17 @@ F35 - Sobreajuste na curva de perda: a perda de treino continua caindo e a de va
 F36 - Transferência de aprendizado: reaproveitar um modelo pré-treinado e ajustá-lo à tarefa, com menos dados rotulados e menor custo.
 F37 - Rede profunda não é escolha automática: com poucos dados tabulares ou exigência de interpretação, árvore de decisão ou regressão logística podem ser mais adequadas.
 
+## P3.4.1 — Ciclo de vida e MLOps
+F42 - Concept drift: a relação entre as entradas e o alvo muda, mesmo com a distribuição das entradas estável.
+F43 - Data drift: a distribuição das entradas em produção muda em relação à do treino.
+F44 - Comparar as entradas de produção com as do treino continua necessário mesmo com acurácia inicial alta: os dados mudam com o tempo, e esse monitoramento alerta antes de o resultado real chegar.
+
 ## P3.4.2 — Sustentação de soluções analíticas
 F38 - GPUs e outros aceleradores beneficiam sobretudo o treino de redes profundas. Modelos simples costumam fazer inferência bem só com CPU.
 F39 - Credenciais ficam em cofre de segredos, com acesso pelo menor privilégio, e não no código-fonte.
+F40 - Média × percentis: a média pode ficar estável enquanto as requisições mais lentas pioram. Por isso o tempo de resposta é monitorado também por percentis (p95, p99).
+F41 - Menor privilégio: cada usuário ou sistema recebe só o acesso mínimo necessário à sua função.
+
+## P3.4.5 — Contratação e controle de soluções
+F45 - Custo total de propriedade (TCO): soma todos os custos do ciclo de vida da solução (aquisição, implantação, operação, manutenção, capacitação e saída do fornecedor), não só a licença. Vale também para serviços, como IA cobrada por consumo.
+F46 - Requisitos de desempenho, como tempo de resposta e disponibilidade, entram no termo de referência como requisitos mensuráveis. Certificação de qualidade do fornecedor não os substitui.
