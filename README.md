@@ -27,6 +27,7 @@ A cada push, o GitHub roda `scripts/atualizar_bases.py`, que lê **todas** as pl
 |---|---|
 | `dados/assuntos.csv` | Os 71 assuntos do edital. |
 | `dados/historico.csv` | Todas as questões de todas as rodadas, com o subitem. |
+| `dados/subitens.csv` | Os 177 subitens do edital, para o painel abrir cada assunto por subitem. |
 | `dados/prioridades.csv` | Um assunto por linha, ordenado pelos pontos em jogo (mesma conta do painel), com subitens cobertos/total. |
 | `dados/contexto.md` | Resumo para o chat ler antes de montar uma rodada: próxima rodada, desempenho por prova, prioridades, subitens nunca cobrados, subitens com erros/brancos, itens para revisão e temas recentes. |
 | `dados/avisos.txt` | Linhas fora do padrão. Vazio = tudo certo. |
