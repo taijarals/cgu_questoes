@@ -1,17 +1,17 @@
 # Contexto dos simulados CGU 2026 (gerado automaticamente — não editar)
 
-- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17
-- **Próxima rodada: R18** → salvar como `simulados/CGU_Simulado_Rodada_18.xlsx`
-- Questões registradas: 460
+- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18
+- **Próxima rodada: R19** → salvar como `simulados/CGU_Simulado_Rodada_19.xlsx`
+- Questões registradas: 480
 
 ## Desempenho acumulado por prova
 
 | Prova | Questões | C | E | B | Líquido | Projeção | Mínimo |
 |---|---|---|---|---|---|---|---|
-| P1 | 97 | 73 | 10 | 14 | 65% | 26.0 de 40 | 8 |
-| P2 | 94 | 74 | 10 | 10 | 68% | 27.2 de 40 | 12 |
-| P3 | 269 | 155 | 26 | 88 | 48% | 86.3 de 180 | 54 |
-| Total | | | | | | 139.5 de 260 | 78 |
+| P1 | 102 | 77 | 11 | 14 | 65% | 25.9 de 40 | 8 |
+| P2 | 99 | 78 | 10 | 11 | 69% | 27.5 de 40 | 12 |
+| P3 | 279 | 157 | 26 | 96 | 47% | 84.5 de 180 | 54 |
+| Total | | | | | | 137.9 de 260 | 78 |
 
 ## Prioridade por assunto (maior primeiro)
 
@@ -19,54 +19,54 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 
 | # | Código | Assunto | Q | C/E/B | Líquido | Status | Última | Pts | Subitens cobertos |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | P3.1.2 | Probabilidade e inferência | 24 | 6/8/10 | -8% | Crítico | R16 | 8.3 | 2/2 |
-| 2 | P3.3.4 | Redes neurais | 11 | 0/0/11 | 0% | Crítico | R16 | 7.3 | 5/5 |
-| 3 | P3.1.1 | Exploração e descrição | 13 | 5/3/5 | 15% | Crítico | R16 | 6.4 | 1/1 |
-| 4 | P3.2.3 | Ingestão e integração | 21 | 10/5/6 | 24% | Crítico | R14 | 6.0 | 1/1 |
-| 5 | P3.3.3 | Métricas e efeitos das decisões | 28 | 9/1/18 | 29% | Atenção | R16 | 5.7 | 5/5 |
-| 6 | P3.3.2 | Validação e generalização | 11 | 4/1/6 | 27% | Atenção | R15 | 5.6 | 6/6 |
-| 7 | P3.1.5 | Preparação e transformação | 6 | 2/0/4 | 33% | Atenção | R16 | 5.1 | 1/1 |
+| 1 | P3.1.2 | Probabilidade e inferência | 26 | 8/8/10 | 0% | Crítico | R18 | 7.8 | 2/2 |
+| 2 | P3.3.4 | Redes neurais | 13 | 0/0/13 | 0% | Crítico | R18 | 7.5 | 5/5 |
+| 3 | P3.1.1 | Exploração e descrição | 14 | 5/3/6 | 14% | Crítico | R18 | 6.5 | 1/1 |
+| 4 | P3.2.3 | Ingestão e integração | 22 | 10/5/7 | 23% | Crítico | R18 | 6.1 | 1/1 |
+| 5 | P3.3.2 | Validação e generalização | 12 | 4/1/7 | 25% | Atenção | R18 | 5.8 | 6/6 |
+| 6 | P3.3.3 | Métricas e efeitos das decisões | 29 | 9/1/19 | 28% | Atenção | R18 | 5.8 | 5/5 |
+| 7 | P3.1.5 | Preparação e transformação | 7 | 2/0/5 | 29% | Atenção | R18 | 5.4 | 1/1 |
 | 8 | P3.1.3 | Relações entre variáveis | 11 | 6/2/3 | 36% | Atenção | R15 | 5.0 | 2/2 |
 | 9 | P3.2.4 | Processamento distribuído | 11 | 5/1/5 | 36% | Atenção | R15 | 5.0 | 4/4 |
 | 10 | P3.4.2 | Sustentação de soluções analíticas | 10 | 6/2/2 | 40% | Atenção | R17 | 4.8 | 4/4 |
-| 11 | P3.3.5 | Linguagem natural e modelos generativos | 15 | 7/0/8 | 47% | Atenção | R15 | 4.3 | 5/5 |
+| 11 | P3.3.5 | Linguagem natural e modelos generativos | 16 | 7/0/9 | 44% | Atenção | R18 | 4.6 | 5/5 |
 | 12 | P3.2.6 | Compartilhamento e proteção | 10 | 7/1/2 | 60% | Bom | R14 | 3.5 | 5/5 |
 | 13 | P3.3.1 | Seleção e construção de modelos | 4 | 3/0/1 | 75% | Bom | R16 | 3.0 | 2/2 |
-| 14 | P3.4.5 | Contratação e controle de soluções | 13 | 10/1/2 | 69% | Bom | R17 | 2.8 | 7/7 |
-| 15 | P3.4.3 | Governança e responsabilidade | 8 | 7/1/0 | 75% | Bom | R17 | 2.6 | 5/5 |
-| 16 | P3.2.5 | Qualidade e rastreabilidade | 12 | 10/0/2 | 83% | Bom | R16 | 1.9 | 5/5 |
-| 17 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.8 | 4/4 |
+| 14 | P3.4.5 | Contratação e controle de soluções | 13 | 10/1/2 | 69% | Bom | R17 | 2.9 | 7/7 |
+| 15 | P3.4.3 | Governança e responsabilidade | 8 | 7/1/0 | 75% | Bom | R17 | 2.7 | 5/5 |
+| 16 | P3.2.5 | Qualidade e rastreabilidade | 12 | 10/0/2 | 83% | Bom | R16 | 2.0 | 5/5 |
+| 17 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.9 | 4/4 |
 | 18 | P3.4.1 | Ciclo de vida e MLOps | 17 | 15/0/2 | 88% | Bom | R17 | 1.5 | 6/6 |
 | 19 | P3.2.1 | Modelagem e arquiteturas | 12 | 11/0/1 | 92% | Bom | R16 | 1.4 | 2/2 |
 | 20 | P3.1.4 | Programação para análise | 7 | 7/0/0 | 100% | Bom | R14 | 1.3 | 1/1 |
-| 21 | P1.4.4 | Planejamento e recursos | 4 | 0/0/4 | 0% | Crítico | R14 | 1.2 | 1/1 |
-| 22 | P3.4.4 | Gestão de produtos de dados | 8 | 8/0/0 | 100% | Bom | R17 | 1.2 | 6/6 |
-| 23 | P1.4.1 | Organização administrativa | 8 | 5/3/0 | 25% | Atenção | R14 | 1.1 | 1/1 |
-| 24 | P2.1.2 | Riscos e controles essenciais | 12 | 7/4/1 | 25% | Atenção | R16 | 1.1 | 2/2 |
-| 25 | P2.2.1 | Acesso à informação | 5 | 3/2/0 | 20% | Crítico | R14 | 1.0 | 2/2 |
+| 21 | P3.4.4 | Gestão de produtos de dados | 8 | 8/0/0 | 100% | Bom | R17 | 1.2 | 6/6 |
+| 22 | P1.4.4 | Planejamento e recursos | 5 | 1/0/4 | 20% | Crítico | R18 | 1.1 | 1/1 |
+| 23 | P2.1.2 | Riscos e controles essenciais | 13 | 8/4/1 | 31% | Atenção | R18 | 1.0 | 2/2 |
+| 24 | P2.2.1 | Acesso à informação | 5 | 3/2/0 | 20% | Crítico | R14 | 1.0 | 2/2 |
+| 25 | P1.4.1 | Organização administrativa | 9 | 6/3/0 | 33% | Atenção | R18 | 1.0 | 1/1 |
 | 26 | P1.4.2 | Modelos de administração | 4 | 1/0/3 | 25% | Atenção | R15 | 1.0 | 1/1 |
 | 27 | P1.1.7 | Mecanismos de reprodução e captura | 3 | 1/0/2 | 33% | Atenção | R14 | 0.8 | 2/2 |
-| 28 | P3.2.2 | SQL e consultas analíticas | 13 | 13/0/0 | 100% | Bom | R16 | 0.8 | 2/2 |
-| 29 | P2.2.4 | Participação e melhoria de serviços | 5 | 3/1/1 | 40% | Atenção | R16 | 0.8 | 4/5 |
+| 28 | P1.2.3 | População, território e trabalho | 7 | 5/2/0 | 43% | Atenção | R18 | 0.8 | 1/1 |
+| 29 | P3.2.2 | SQL e consultas analíticas | 13 | 13/0/0 | 100% | Bom | R16 | 0.8 | 2/2 |
 | 30 | P1.1.3 | Federalismo e capacidades estatais | 4 | 3/1/0 | 50% | Atenção | R14 | 0.7 | 1/1 |
-| 31 | P1.1.9 | Estado e modelos de desenvolvimento econômico | 4 | 3/1/0 | 50% | Atenção | R14 | 0.7 | 4/4 |
-| 32 | P1.4.3 | Políticas públicas | 11 | 8/2/1 | 55% | Atenção | R16 | 0.7 | 1/1 |
-| 33 | P2.4.3 | Inferências e erros de raciocínio | 8 | 5/1/2 | 50% | Atenção | R16 | 0.7 | 2/2 |
+| 31 | P1.4.3 | Políticas públicas | 11 | 8/2/1 | 55% | Atenção | R16 | 0.7 | 1/1 |
+| 32 | P2.4.3 | Inferências e erros de raciocínio | 8 | 5/1/2 | 50% | Atenção | R16 | 0.7 | 2/2 |
+| 33 | P2.2.4 | Participação e melhoria de serviços | 6 | 4/1/1 | 50% | Atenção | R18 | 0.7 | 5/5 |
 | 34 | P1.2.2 | Formação social e cidadania no Brasil | 2 | 1/0/1 | 50% | Atenção | R16 | 0.7 | 1/1 |
 | 35 | P2.4.5 | Uso responsável de inteligência artificial | 4 | 3/1/0 | 50% | Atenção | R14 | 0.7 | 3/3 |
-| 36 | P1.2.4 | Diversidade e acesso a direitos | 5 | 4/1/0 | 60% | Bom | R14 | 0.6 | 1/1 |
-| 37 | P2.1.1 | Governança e responsabilidades | 2 | 1/0/1 | 50% | Atenção | R14 | 0.6 | 1/1 |
-| 38 | P2.3.2 | Processo e garantias | 2 | 1/0/1 | 50% | Atenção | R13 | 0.6 | 2/2 |
-| 39 | P2.4.1 | Perguntas e fontes | 2 | 1/0/1 | 50% | Atenção | R13 | 0.6 | 2/2 |
-| 40 | P2.5.2 | Ciclo do trabalho | 5 | 4/1/0 | 60% | Bom | R14 | 0.6 | 3/3 |
-| 41 | P1.2.1 | Fundamentos sociológicos | 3 | 2/0/1 | 67% | Bom | R13 | 0.6 | 1/1 |
-| 42 | P1.2.3 | População, território e trabalho | 6 | 5/1/0 | 67% | Bom | R14 | 0.6 | 1/1 |
-| 43 | P1.3.3 | Conflitos de interesses e imparcialidade | 6 | 5/1/0 | 67% | Bom | R14 | 0.6 | 2/2 |
-| 44 | P2.3.3 | Funções de controle e melhoria da gestão | 3 | 2/0/1 | 67% | Bom | R14 | 0.5 | 3/4 |
-| 45 | P2.4.2 | Leitura de dados e indicadores | 3 | 2/0/1 | 67% | Bom | R12 | 0.5 | 2/2 |
+| 36 | P1.1.9 | Estado e modelos de desenvolvimento econômico | 5 | 4/1/0 | 60% | Bom | R18 | 0.6 | 4/4 |
+| 37 | P1.2.4 | Diversidade e acesso a direitos | 5 | 4/1/0 | 60% | Bom | R14 | 0.6 | 1/1 |
+| 38 | P2.1.1 | Governança e responsabilidades | 2 | 1/0/1 | 50% | Atenção | R14 | 0.6 | 1/1 |
+| 39 | P2.3.2 | Processo e garantias | 2 | 1/0/1 | 50% | Atenção | R13 | 0.6 | 2/2 |
+| 40 | P2.4.1 | Perguntas e fontes | 2 | 1/0/1 | 50% | Atenção | R13 | 0.6 | 2/2 |
+| 41 | P2.5.2 | Ciclo do trabalho | 5 | 4/1/0 | 60% | Bom | R14 | 0.6 | 3/3 |
+| 42 | P1.2.1 | Fundamentos sociológicos | 3 | 2/0/1 | 67% | Bom | R13 | 0.6 | 1/1 |
+| 43 | P2.4.2 | Leitura de dados e indicadores | 3 | 2/0/1 | 67% | Bom | R12 | 0.5 | 2/2 |
+| 44 | P2.5.1 | Propósito, serviços e papéis | 6 | 4/0/2 | 67% | Bom | R18 | 0.5 | 4/4 |
+| 45 | P1.3.3 | Conflitos de interesses e imparcialidade | 7 | 6/1/0 | 71% | Bom | R18 | 0.5 | 2/2 |
 | 46 | P1.1.1 | Estado e legitimidade | 1 | 1/0/0 | 100% | Bom | R11 | 0.4 | 1/1 |
-| 47 | P1.1.2 | Democracia e representação | 9 | 7/0/2 | 78% | Bom | R16 | 0.4 | 1/1 |
-| 48 | P2.5.1 | Propósito, serviços e papéis | 5 | 4/0/1 | 80% | Bom | R14 | 0.4 | 4/4 |
+| 47 | P2.3.3 | Funções de controle e melhoria da gestão | 4 | 3/0/1 | 75% | Bom | R18 | 0.4 | 4/4 |
+| 48 | P1.1.2 | Democracia e representação | 9 | 7/0/2 | 78% | Bom | R16 | 0.4 | 1/1 |
 | 49 | P2.3.5 | Proteção e encaminhamento | 1 | 1/0/0 | 100% | Bom | R11 | 0.4 | 1/1 |
 | 50 | P1.1.4 | Ordem constitucional e direitos | 2 | 2/0/0 | 100% | Bom | R16 | 0.3 | 1/1 |
 | 51 | P1.1.5 | Valor público e controle | 2 | 2/0/0 | 100% | Bom | R15 | 0.3 | 1/1 |
@@ -81,62 +81,61 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 | 60 | P2.5.4 | Comunicação e acompanhamento | 2 | 2/0/0 | 100% | Bom | R12 | 0.3 | 2/2 |
 | 61 | P2.5.5 | Integração entre funções da CGU | 2 | 2/0/0 | 100% | Bom | R15 | 0.3 | 2/2 |
 | 62 | P1.1.8 | Consequências e respostas à corrupção | 3 | 3/0/0 | 100% | Bom | R15 | 0.3 | 3/3 |
-| 63 | P2.1.5 | Prevenção e melhoria institucional | 3 | 3/0/0 | 100% | Bom | R15 | 0.3 | 3/3 |
-| 64 | P2.2.3 | Ouvidoria e proteção das pessoas | 3 | 3/0/0 | 100% | Bom | R15 | 0.3 | 3/3 |
-| 65 | P2.2.5 | Integridade da informação e comunicação | 3 | 3/0/0 | 100% | Bom | R15 | 0.3 | 3/4 |
-| 66 | P2.3.4 | Responsabilização em nível introdutório | 3 | 3/0/0 | 100% | Bom | R16 | 0.3 | 2/2 |
-| 67 | P1.3.2 | Deveres profissionais | 4 | 4/0/0 | 100% | Bom | R15 | 0.2 | 2/2 |
+| 63 | P1.3.2 | Deveres profissionais | 4 | 4/0/0 | 100% | Bom | R15 | 0.2 | 2/2 |
+| 64 | P2.1.5 | Prevenção e melhoria institucional | 3 | 3/0/0 | 100% | Bom | R15 | 0.2 | 3/3 |
+| 65 | P2.2.3 | Ouvidoria e proteção das pessoas | 3 | 3/0/0 | 100% | Bom | R15 | 0.2 | 3/3 |
+| 66 | P2.3.4 | Responsabilização em nível introdutório | 3 | 3/0/0 | 100% | Bom | R16 | 0.2 | 2/2 |
+| 67 | P2.2.5 | Integridade da informação e comunicação | 4 | 4/0/0 | 100% | Bom | R18 | 0.2 | 4/4 |
 | 68 | P2.4.4 | Integridade da evidência e proteção | 4 | 4/0/0 | 100% | Bom | R15 | 0.2 | 3/3 |
 | 69 | P1.2.5 | Desenvolvimento e realidade brasileira | 6 | 6/0/0 | 100% | Bom | R15 | 0.2 | 1/1 |
 | 70 | P2.5.3 | Evidência e conclusão | 5 | 5/0/0 | 100% | Bom | R16 | 0.2 | 2/2 |
 | 71 | P2.3.1 | Decisão administrativa | 6 | 6/0/0 | 100% | Bom | R07 | 0.2 | 2/2 |
 
-## Subitens nunca cobrados (3 de 177) — na ordem de prioridade do assunto
+## Subitens nunca cobrados (0 de 177) — na ordem de prioridade do assunto
 
 Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 
-- **P2.2.4:** P2.2.4.2.1 Subnotificação
-- **P2.3.3:** P2.3.3.2 Avaliação da ação governamental e apoio ao aprimoramento da gestão, da…
-- **P2.2.5:** P2.2.5.3 Liberdade de expressão e pluralismo
 
 ## Subitens com erros ou brancos (acumulado)
 
 | Subitem | C/E/B |
 |---|---|
-| P3.1.2.1 | 3/8/5 |
-| P3.2.3.1 | 10/5/6 |
-| P3.3.3.1 | 6/1/10 |
-| P3.1.1.1 | 5/3/5 |
-| P2.1.2.1 | 6/4/1 |
-| P3.1.2.2 | 3/0/5 |
+| P3.1.2.1 | 4/8/5 |
+| P3.2.3.1 | 10/5/7 |
+| P3.3.3.1 | 6/1/11 |
+| P3.1.1.1 | 5/3/6 |
+| P2.1.2.1 | 7/4/1 |
+| P3.1.2.2 | 4/0/5 |
+| P3.1.5.1 | 2/0/5 |
 | P3.3.3.2 | 1/0/5 |
-| P1.4.4.1 | 0/0/4 |
+| P3.3.4.2 | 0/0/5 |
+| P1.4.4.1 | 1/0/4 |
 | P3.1.3.1 | 1/1/3 |
-| P3.1.5.1 | 2/0/4 |
-| P3.3.4.2 | 0/0/4 |
+| P3.3.4.3 | 0/0/4 |
 | P3.3.5.2 | 0/0/4 |
-| P1.4.1.1 | 5/3/0 |
+| P3.3.5.4 | 2/0/4 |
+| P1.4.1.1 | 6/3/0 |
 | P1.4.2.1 | 1/0/3 |
 | P1.4.3.1 | 8/2/1 |
-| P3.3.4.3 | 0/0/3 |
-| P3.3.5.4 | 2/0/3 |
 | P1.1.2.1 | 7/0/2 |
 | P1.1.7.2 | 0/0/2 |
+| P1.2.3.1 | 5/2/0 |
 | P2.4.3.1 | 4/1/1 |
+| P2.5.1.4 | 1/0/2 |
 | P3.2.4.1 | 2/1/1 |
 | P3.2.4.4 | 0/0/2 |
+| P3.3.2.1 | 1/1/1 |
 | P3.3.2.3 | 0/0/2 |
 | P3.3.2.4 | 0/0/2 |
 | P3.3.4.1 | 0/0/2 |
 | P3.4.1.6 | 5/0/2 |
 | P3.4.2.2 | 0/1/1 |
 | P1.1.3.1 | 3/1/0 |
-| P1.1.9.2 | 0/1/0 |
+| P1.1.9.2 | 1/1/0 |
 | P1.2.1.1 | 2/0/1 |
 | P1.2.2.1 | 1/0/1 |
-| P1.2.3.1 | 5/1/0 |
 | P1.2.4.1 | 4/1/0 |
-| P1.3.3.2 | 1/1/0 |
+| P1.3.3.2 | 2/1/0 |
 | P2.1.1.1 | 1/0/1 |
 | P2.2.1.1 | 3/1/0 |
 | P2.2.1.2 | 0/1/0 |
@@ -148,7 +147,6 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P2.4.2.1 | 1/0/1 |
 | P2.4.3.2 | 1/0/1 |
 | P2.4.5.2 | 1/1/0 |
-| P2.5.1.4 | 1/0/1 |
 | P2.5.2.1 | 2/1/0 |
 | P3.1.3.2 | 5/1/0 |
 | P3.2.1.2 | 5/0/1 |
@@ -160,7 +158,6 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.2.6.3 | 2/1/0 |
 | P3.2.6.5 | 0/0/1 |
 | P3.3.1.2 | 1/0/1 |
-| P3.3.2.1 | 1/1/0 |
 | P3.3.2.2 | 2/0/1 |
 | P3.3.2.6 | 0/0/1 |
 | P3.3.3.3 | 1/0/1 |
@@ -176,7 +173,7 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.4.5.5 | 1/1/0 |
 | P3.4.5.6 | 1/0/1 |
 
-## Itens para revisão (153) — errados ou em branco na última vez em que apareceram
+## Itens para revisão (163) — errados ou em branco na última vez em que apareceram
 
 Use como base para questões de revisão com enunciado e contexto diferentes.
 
@@ -191,6 +188,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P1.2.1.1 | R04 | Em branco | C | A mobilidade social ascendente de determinados indivíduos é compatível com a persistência de desigualdades estruturais na sociedade. |
 | P1.2.2.1 | R16 | Em branco | C | Segundo uma análise clássica sobre a formação da cidadania no Brasil, os direitos sociais se expandiram antes que os direitos políticos se consolidassem, o que inverte a sequência observada na Inglaterra. |
 | P1.2.3.1 | R09 | Errado | C | Em uma região onde o número de nascimentos diminuiu, a proporção de idosos na população pode aumentar mesmo que o número absoluto de idosos permaneça estável. |
+| P1.2.3.1 | R18 | Errado | C | A informalidade no mercado de trabalho brasileiro tende a reduzir o acesso dos trabalhadores a direitos previdenciários e trabalhistas, o que afeta a cobertura da proteção social. |
 | P1.2.4.1 | R09 | Errado | C | Políticas universais de saúde tendem a reduzir desigualdades de acesso entre grupos sociais, ainda que persistam diferenças regionais. |
 | P1.3.3.2 | R13 | Errado | E | Um servidor designado para instruir processo administrativo mantém amizade íntima com o interessado. Nessa situação, configura-se impedimento, e a omissão do servidor em comunicar o fato à autoridade competente constitui falta grave para efeitos disciplinares. |
 | P1.4.1.1 | R04 | Errado | C | A criação de uma autarquia constitui uma forma de descentralização administrativa, que preserva a autonomia administrativa da entidade e a sujeita à supervisão ministerial nos limites legais. |
@@ -225,6 +223,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P2.4.3.1 | R09 | Em branco | C | Comparar tendência antes e depois com grupo de comparação ajuda a sustentar inferência causal. |
 | P2.4.5.2 | R03 | Errado | E | O uso de algoritmos em políticas públicas elimina vieses humanos presentes nas decisões. |
 | P2.5.1.4 | R14 | Em branco | C | No modelo das três linhas, a auditoria interna integra a terceira linha e, para preservar sua independência, não deve assumir a responsabilidade pela concepção e pela operação dos controles que avalia. |
+| P2.5.1.4 | R18 | Em branco | C | No modelo das três linhas, cabe à gestão, como primeira linha, a responsabilidade por manter controles internos eficazes nos processos sob sua gestão. |
 | P2.5.2.1 | R06 | Errado | C | Papéis de trabalho documentam procedimentos realizados e conclusões alcançadas pela auditoria. |
 | P3.1.1.1 | R02 | Em branco | E | Em uma distribuição de dados fortemente assimétrica, a média aritmética é necessariamente uma medida de tendência central mais representativa que a mediana. |
 | P3.1.1.1 | R03 | Errado | E | A mediana é sempre maior que a média em distribuições assimétricas à direita. |
@@ -234,6 +233,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.1.1.1 | R14 | Em branco | E | O desvio padrão de um conjunto de valores de contratos aumenta em R$ 1.000,00 se a todos os valores for somada uma mesma taxa fixa de R$ 1.000,00. |
 | P3.1.1.1 | R15 | Errado | E | Em um boxplot, a linha central da caixa representa a média dos dados. |
 | P3.1.1.1 | R16 | Em branco | C | Por ser adimensional, o coeficiente de variação permite comparar a dispersão de variáveis medidas em unidades diferentes. |
+| P3.1.1.1 | R18 | Em branco | C | Em uma base de valores de contratos, o intervalo interquartílico é menos sensível a valores extremos do que a amplitude total. |
 | P3.1.2.1 | R01 | Errado | C | Em uma amostra aleatória, aumentar o tamanho da amostra tende a reduzir a margem de erro das estimativas, mantendo os demais fatores constantes. |
 | P3.1.2.1 | R01 | Errado | C | Intervalos de confiança mais estreitos indicam maior precisão da estimativa, mantidas as demais condições. |
 | P3.1.2.1 | R03 | Em branco | C | Em uma distribuição normal, média e mediana coincidem. |
@@ -260,6 +260,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.1.5.1 | R11 | Em branco | C | Codificar a variável categórica unidade da federação com números inteiros de 1 a 27 e usá-la diretamente em uma regressão linear pode introduzir uma ordem artificial entre as categorias, problema que a codificação one-hot evita. |
 | P3.1.5.1 | R11 | Em branco | E | Substituir os valores ausentes de renda pela média geral da base é um procedimento neutro, que preserva a variância original da variável. |
 | P3.1.5.1 | R16 | Em branco | C | Usar a base inteira para escolher os atributos mais correlacionados com o alvo, antes de separar treino e teste, pode introduzir vazamento de informação. |
+| P3.1.5.1 | R18 | Em branco | C | A padronização por escore z transforma uma variável para que tenha média zero e desvio padrão um, e seus parâmetros devem ser calculados apenas no conjunto de treino e depois aplicados ao conjunto de teste. |
 | P3.2.1.2 | R09 | Em branco | C | Data warehouse integra dados de múltiplas fontes para análise histórica. |
 | P3.2.3.1 | R02 | Em branco | C | Em um pipeline de processamento incremental, a idempotência permite que uma mesma operação seja executada novamente sem produzir efeitos adicionais indevidos, como a duplicação de registros. |
 | P3.2.3.1 | R03 | Em branco | C | Pipelines idempotentes ajudam a evitar duplicação de registros quando uma execução é repetida. |
@@ -271,6 +272,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.2.3.1 | R09 | Errado | C | Uma janela de releitura combinada com escrita idempotente ajuda a recuperar registros que chegaram atrasados. |
 | P3.2.3.1 | R10 | Em branco | C | Uma equipe migrou uma base de notas fiscais de arquivos CSV para Parquet. Em consultas analíticas que usam poucas colunas de uma tabela larga, o formato colunar do Parquet permite ler apenas as colunas necessárias, o que tende a reduzir o volume lido e o tempo de processamento. |
 | P3.2.3.1 | R14 | Em branco | E | Em uma carga incremental baseada em captura de mudanças (CDC), as exclusões de registros na origem são refletidas automaticamente no destino, mesmo que o processo leia apenas inserções e atualizações. |
+| P3.2.3.1 | R18 | Em branco | E | Em pipelines de processamento em fluxo, os eventos chegam sempre na ordem em que ocorreram, razão pela qual agrupá-los pelo horário de chegada produz os mesmos resultados que agrupá-los pelo horário em que ocorreram. |
 | P3.2.4.1 | R04 | Em branco | C | Em um pipeline analítico, o particionamento dos dados por data pode reduzir o volume de leitura quando a consulta filtra apenas um intervalo de datas e o mecanismo de execução consegue descartar as partições fora desse intervalo. |
 | P3.2.4.1 | R05 | Errado | C | Uma consulta com filtro por data não se beneficia de particionamento por data quando o intervalo solicitado abrange todas as partições. |
 | P3.2.4.2 | R09 | Em branco | C | Processamento distribuído pode aumentar a resiliência a falhas de nós isolados. |
@@ -289,6 +291,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.2.6 | R11 | Em branco | E | Entre dois modelos para triagem de denúncias, deve-se escolher o de maior acurácia global, independentemente do custo relativo de falsos negativos e falsos positivos no uso pretendido. |
 | P3.3.2.2 | R14 | Em branco | E | Em um modelo que prevê atrasos de obras com dados de 2019 a 2025, a validação cruzada com embaralhamento aleatório dos registros é mais adequada que uma divisão temporal, pois aproveita melhor todos os dados disponíveis. |
 | P3.3.2.4 | R15 | Em branco | C | Aumentar a profundidade máxima de uma árvore de decisão tende a reduzir o viés e a aumentar a variância do modelo. |
+| P3.3.2.1 | R18 | Em branco | C | Ajustar os hiperparâmetros de um modelo com base no conjunto de validação e reportar o desempenho final no conjunto de teste, utilizado uma única vez, evita superestimar o desempenho do modelo em dados novos. |
 | P3.3.3.1 | R01 | Em branco | C | Num modelo de classificação para identificar possíveis fraudes em contratos públicos, aumentar o limiar de decisão tende a reduzir a sensibilidade e aumentar a especificidade do modelo. |
 | P3.3.3.1 | R01 | Em branco | C | Em um modelo de classificação treinado com dados altamente desbalanceados, uma acurácia elevada pode coexistir com baixa capacidade de identificar corretamente os casos da classe minoritária. |
 | P3.3.3.2 | R02 | Em branco | C | Em um problema de classificação de fraudes, a redução do limiar de decisão tende a aumentar a sensibilidade do modelo, podendo também aumentar a quantidade de falsos positivos. |
@@ -307,6 +310,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.3.2 | R14 | Em branco | C | Em uma triagem de denúncias em que deixar de investigar um caso grave tem custo muito maior do que analisar um caso improcedente, é recomendável reduzir o limiar de decisão, ainda que isso aumente a quantidade de falsos positivos. |
 | P3.3.3.3 | R14 | Em branco | E | Se um modelo de concessão de benefícios apresentar a mesma acurácia global antes e depois de um ajuste, pode-se concluir que as taxas de erro em cada subgrupo regional permaneceram inalteradas. |
 | P3.3.3.1 | R16 | Em branco | E | A especificidade de um classificador é a proporção de casos negativos que o modelo classificou como positivos. |
+| P3.3.3.1 | R18 | Em branco | E | Um modelo sinalizou 40 empenhos como suspeitos, dos quais 30 eram de fato irregulares. Havia, na base, 60 empenhos irregulares. Nesse cenário, a precisão do modelo foi de 50%, e a sensibilidade, de 75%. |
 | P3.3.4.3 | R04 | Em branco | C | O mecanismo de atenção empregado em arquiteturas Transformer permite atribuir diferentes pesos às relações entre elementos de uma sequência durante seu processamento. |
 | P3.3.4.2 | R10 | Em branco | C | No treinamento de uma rede neural, a perda no conjunto de treino continuou caindo, enquanto a perda no conjunto de validação passou a subir. Esse padrão sugere sobreajuste, e técnicas como dropout e parada antecipada podem ser empregadas para mitigá-lo. |
 | P3.3.4.1 | R11 | Em branco | E | Um perceptron simples, de uma única camada, consegue separar corretamente classes que não são linearmente separáveis, como as do problema XOR. |
@@ -318,6 +322,8 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.4.2 | R14 | Em branco | E | A função de ativação softmax é usada na camada de saída de redes de regressão para garantir que a previsão do valor contínuo fique entre 0 e 1. |
 | P3.3.4.3 | R14 | Em branco | C | Redes convolucionais exploram a estrutura espacial local dos dados, compartilhando os pesos dos filtros ao longo da imagem, o que reduz o número de parâmetros em comparação com uma rede totalmente conectada com a mesma entrada. |
 | P3.3.4.2 | R16 | Em branco | E | Na retropropagação, apenas os pesos da camada de saída são atualizados, e os pesos das camadas ocultas permanecem fixos. |
+| P3.3.4.2 | R18 | Em branco | C | A função de ativação ReLU retorna zero para entradas negativas e a própria entrada para valores positivos, e seu uso em camadas ocultas ajuda a mitigar o problema do desaparecimento do gradiente. |
+| P3.3.4.3 | R18 | Em branco | E | Em redes recorrentes, o desaparecimento do gradiente facilita o aprendizado de dependências de longo prazo em sequências extensas, e as redes LSTM foram concebidas para intensificar esse efeito. |
 | P3.3.5.4 | R01 | Em branco | C | A técnica RAG permite que um modelo de linguagem consulte fontes externas de informação para fundamentar suas respostas, sem mudar os parâmetros do modelo. |
 | P3.3.5.2 | R04 | Em branco | C | Em sistemas com modelos de linguagem, embeddings podem representar textos como vetores, permitindo recuperar documentos por proximidade semântica mesmo quando a consulta e o documento usam palavras diferentes. |
 | P3.3.5.4 | R05 | Em branco | C | Em modelos de linguagem, o ajuste fino, fine-tuning, altera os parâmetros do modelo a partir de dados adicionais de treinamento. |
@@ -325,6 +331,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.5.3 | R11 | Em branco | C | Modelos de linguagem de grande porte geram texto prevendo os próximos tokens com base em padrões aprendidos, razão pela qual podem produzir afirmações fluentes e plausíveis, porém falsas. |
 | P3.3.5.4 | R14 | Em branco | E | Na técnica RAG, os documentos recuperados são incorporados ao contexto do prompt, e os parâmetros do modelo de linguagem são atualizados a cada consulta para refletir o novo conteúdo. |
 | P3.3.5.2 | R15 | Em branco | E | Na busca semântica, dois textos só obtêm embeddings próximos quando compartilham a maior parte das palavras. |
+| P3.3.5.4 | R18 | Em branco | E | O ajuste fino de um modelo de linguagem dispensa dados de exemplo da tarefa, pois consiste apenas em reescrever o prompt enviado ao modelo, sem alteração de seus parâmetros. |
 | P3.4.1.6 | R04 | Em branco | C | No aprendizado supervisionado, pode ocorrer mudança na relação entre as variáveis de entrada e o alvo mesmo quando a distribuição das variáveis de entrada permanece estável. |
 | P3.4.1.6 | R16 | Em branco | E | No monitoramento de um modelo em produção, é possível dispensar a comparação entre a distribuição dos dados de entrada e a dos dados de treino, desde que a acurácia no teste inicial tenha sido alta. |
 | P3.4.2.3 | R04 | Errado | C | Uma equipe usa o tempo médio de resposta para monitorar um serviço de inferência. Mesmo que essa média permaneça estável, o tempo de resposta das solicitações mais lentas pode aumentar. |
@@ -336,7 +343,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.4.5.5 | R15 | Errado | E | No termo de referência de uma solução de IA, requisitos de desempenho, como tempo de resposta e disponibilidade, são dispensáveis quando o fornecedor apresenta certificação de qualidade. |
 | P3.4.5.6 | R17 | Em branco | C | Em contratos de desenvolvimento de soluções analíticas, vincular o pagamento a entregas verificáveis, com critérios de aceite definidos, favorece a fiscalização em comparação com o pagamento por horas trabalhadas sem aferição de resultado. |
 
-## Temas das últimas rodadas (R16, R17) — evitar repetir em bloco
+## Temas das últimas rodadas (R17, R18) — evitar repetir em bloco
 
-- **R16:** P1.4.3.1 Avaliação subsidia ajustes na execução; P1.1.4.1 Direitos sociais são fundamentais; P1.2.2.1 Sequência invertida da cidadania; P1.3.5.1 Integridade depende da organização; P1.1.2.1 Veto e derrubada como freios; P2.3.4.1 Falha de gestão não é irregularidade; P2.2.4.4 CGU monitora a LAI e julga recursos; P2.5.3.2 Sinal de risco não é conclusão; P2.4.3.1 Regressão à média como explicação; P2.1.2.1 Risco inerente versus residual; P3.1.2.1 Regra empírica da normal; P3.1.1.1 Coeficiente de variação adimensional; P3.3.3.1 Definição de especificidade; P3.1.5.1 Seleção de atributos antes da divisão vaza; P3.2.2.2 COUNT(coluna) ignora nulos; P3.2.1.1 Fato e dimensão no esquema estrela; P3.3.4.2 Retropropagação atualiza todas as camadas; P3.4.1.6 Monitorar drift mesmo com boa acurácia; P3.2.5.4 Conciliação detecta perdas e duplicações; P3.3.1.1 Agrupamento é não supervisionado
 - **R17:** P3.4.4.3 Descoberta contínua com usuários; P3.4.1.6 Concept drift sem drift de entrada; P3.4.2.3 Média estável esconde cauda de latência; P3.4.5.2 Licença não é custo total; P3.4.3.1 Documentação gera evidência auditável; P3.4.4.5 Produto de dados alinhado ao PDTIC; P3.4.2.4 Senha no código, mesmo em repositório privado; P3.4.1.2 Registro completo de experimentos; P3.4.5.6 Pagamento por entregas verificáveis; P3.4.3.3 Salvaguardas persistem após o treino; P3.4.4.2 Priorização por valor e esforço; P3.4.2.2 Memória limita LLM local; P3.4.5.3 Nuvem não dispensa equipe própria; P3.4.1.5 Versão anterior permite reversão; P3.4.3.2 Avaliação de impacto antes e durante; P3.4.5.4 Pesquisa de preços com várias fontes; P3.4.4.4 Sprints são do Scrum, WIP do Kanban; P3.4.2.1 Serviço gerenciado: menos manutenção, mais dependência; P3.4.5.5 Requisitos de proteção não só para sigilosos; P3.4.5.7 Propriedade intelectual definida em contrato
+- **R18:** P1.4.4.1 Princípio da exclusividade da LOA; P1.3.3.2 Impedimento exige comunicação e abstenção; P1.4.1.1 Autarquia criada por lei é descentralização; P1.1.9.2 Estatais e investimento em infraestrutura; P1.2.3.1 Informalidade reduz proteção social; P2.2.4.2.1 Poucas manifestações podem ser subnotificação; P2.3.3.2 Controle interno apoia a melhoria da gestão; P2.2.5.3 Combate à desinformação preserva pluralismo; P2.1.2.1 Risco residual é após o tratamento; P2.5.1.4 Primeira linha mantém os controles; P3.1.2.1 Probabilidade pela regra do produto; P3.1.2.2 Valor P não é probabilidade de H0; P3.3.4.2 ReLU e desaparecimento do gradiente; P3.3.4.3 LSTM combate o desaparecimento do gradiente; P3.1.1.1 IQR resiste a valores extremos; P3.2.3.1 Tempo de evento versus tempo de chegada; P3.3.3.1 Cálculo: precisão e sensibilidade trocadas; P3.3.2.1 Validação ajusta, teste avalia uma vez; P3.1.5.1 Padronização com parâmetros do treino; P3.3.5.4 Ajuste fino altera parâmetros
