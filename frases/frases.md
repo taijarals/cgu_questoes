@@ -38,6 +38,13 @@ F10 - Um registro que chega atrasado, com data anterior ao marco, fica fora da c
 F11 - Janela de releitura: volta antes do marco para pegar os atrasados e só é segura com escrita idempotente.
 F12 - Logs e metadados são essenciais para auditoria, rastreabilidade e reprodutibilidade.
 
+## P3.3.2 — Validação e generalização
+F47 - Subajuste (underfitting): erro alto no treino e na validação; modelo simples demais, com viés alto.
+F48 - Sobreajuste (overfitting): erro baixo no treino e alto na validação; o modelo decorou o ruído, com variância alta.
+F49 - Viés: erro sistemático do modelo. Cai com mais capacidade, atributos relevantes ou menos regularização; mais exemplos não o corrigem.
+F50 - Variância: sensibilidade do modelo aos dados de treino. Cai com mais exemplos, regularização ou modelo mais simples.
+F51 - Regularização reduz a variância e aumenta o viés; em excesso, leva ao subajuste e não corrige um modelo que já erra no treino.
+
 ## P3.3.3 — Métricas e efeitos das decisões
 F23 - Precisão: dos casos que o modelo sinalizou, quantos eram de fato positivos. Verdadeiros positivos divididos por todos os sinalizados.
 F24 - Sensibilidade (recall): dos casos de fato positivos, quantos o modelo encontrou. Verdadeiros positivos divididos por todos os positivos reais.
@@ -49,10 +56,23 @@ F29 - Especificidade: dos casos de fato negativos, quantos o modelo classificou 
 F30 - Tirar o atributo sensível do modelo não garante desempenho igual entre grupos: outras variáveis podem funcionar como substitutas (proxies). É preciso medir o desempenho por grupo.
 
 ## P3.3.4 — Redes neurais
-F34 - Perceptron de uma camada só separa classes linearmente separáveis. Problemas como o XOR exigem rede com camada oculta.
+F34 - Perceptron de uma camada só separa classes linearmente separáveis. Problemas como o XOR exigem rede com camada oculta; mais dados não superam essa limitação, que é da estrutura.
 F35 - Sobreajuste na curva de perda: a perda de treino continua caindo e a de validação passa a subir. Dropout e parada antecipada ajudam a mitigar.
 F36 - Transferência de aprendizado: reaproveitar um modelo pré-treinado e ajustá-lo à tarefa, com menos dados rotulados e menor custo.
 F37 - Rede profunda não é escolha automática: com poucos dados tabulares ou exigência de interpretação, árvore de decisão ou regressão logística podem ser mais adequadas.
+F52 - Ativação degrau: transforma a soma em 0 ou 1, sem valores intermediários; é a do perceptron original.
+F53 - Sem ativação não linear nas camadas ocultas, a rede equivale a uma única camada e só traça fronteiras lineares.
+F54 - Ativações: ReLU nas camadas ocultas; sigmoide na saída binária; softmax na saída com várias classes exclusivas (probabilidades somam 1); saída linear na regressão.
+F55 - Função de perda: regressão usa erro quadrático médio (MSE); classificação usa entropia cruzada, que pune muito o erro confiante.
+F56 - Retropropagação calcula os gradientes, a parcela de culpa de cada peso no erro; quem atualiza os pesos é o otimizador.
+F57 - Gradiente descendente: ajusta os pesos no sentido contrário ao gradiente, morro abaixo, até a perda convergir. Não garante o mínimo global.
+F58 - Taxa de aprendizado alta faz a perda oscilar ou divergir; baixa deixa o treino lento.
+F59 - Dropout desliga neurônios aleatoriamente só no treino; na inferência, todos ficam ativos.
+F60 - CNN: filtros analisam regiões locais e são aplicados com os mesmos pesos em toda a imagem, o que reduz os parâmetros e reconhece o padrão em qualquer posição.
+F61 - RNN: processa a sequência passo a passo com uma memória e esquece dependências longas; LSTM e GRU usam portões para controlar o que guardar e o que esquecer.
+F62 - Transformer: processa a sequência em paralelo pelo mecanismo de atenção e por isso precisa de codificação posicional para saber a ordem das palavras.
+F63 - Dados tabulares: modelos de árvores, como gradient boosting, costumam superar redes neurais, com menor custo e maior interpretabilidade.
+F64 - Ajuste fino (fine-tuning): usa taxa de aprendizado baixa para adaptar o modelo sem apagar o conhecimento pré-treinado (esquecimento catastrófico).
 
 ## P3.4.1 — Ciclo de vida e MLOps
 F42 - Concept drift: a relação entre as entradas e o alvo muda, mesmo com a distribuição das entradas estável.
