@@ -1,8 +1,8 @@
 # Contexto dos simulados CGU 2026 (gerado automaticamente — não editar)
 
-- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18
-- **Próxima rodada: R19** → salvar como `simulados/CGU_Simulado_Rodada_19.xlsx`
-- Questões registradas: 480
+- Rodadas registradas: R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19
+- **Próxima rodada: R20** → salvar como `simulados/CGU_Simulado_Rodada_20.xlsx`
+- Questões registradas: 500
 
 ## Desempenho acumulado por prova
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|---|---|
 | P1 | 102 | 77 | 11 | 14 | 65% | 25.9 de 40 | 8 |
 | P2 | 99 | 78 | 10 | 11 | 69% | 27.5 de 40 | 12 |
-| P3 | 279 | 157 | 26 | 96 | 47% | 84.5 de 180 | 54 |
-| Total | | | | | | 137.9 de 260 | 78 |
+| P3 | 299 | 172 | 30 | 97 | 47% | 85.5 de 180 | 54 |
+| Total | | | | | | 138.8 de 260 | 78 |
 
 ## Prioridade por assunto (maior primeiro)
 
@@ -20,22 +20,22 @@ Pontos em jogo = quanto o assunto ainda pode render na prova real, pela mesma co
 | # | Código | Assunto | Q | C/E/B | Líquido | Status | Última | Pts | Subitens cobertos |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | P3.1.2 | Probabilidade e inferência | 26 | 8/8/10 | 0% | Crítico | R18 | 7.8 | 2/2 |
-| 2 | P3.3.4 | Redes neurais | 13 | 0/0/13 | 0% | Crítico | R18 | 7.5 | 5/5 |
-| 3 | P3.1.1 | Exploração e descrição | 14 | 5/3/6 | 14% | Crítico | R18 | 6.5 | 1/1 |
+| 2 | P3.1.1 | Exploração e descrição | 14 | 5/3/6 | 14% | Crítico | R18 | 6.5 | 1/1 |
+| 3 | P3.3.2 | Validação e generalização | 17 | 6/3/8 | 18% | Crítico | R19 | 6.4 | 6/6 |
 | 4 | P3.2.3 | Ingestão e integração | 22 | 10/5/7 | 23% | Crítico | R18 | 6.1 | 1/1 |
-| 5 | P3.3.2 | Validação e generalização | 12 | 4/1/7 | 25% | Atenção | R18 | 5.8 | 6/6 |
-| 6 | P3.3.3 | Métricas e efeitos das decisões | 29 | 9/1/19 | 28% | Atenção | R18 | 5.8 | 5/5 |
-| 7 | P3.1.5 | Preparação e transformação | 7 | 2/0/5 | 29% | Atenção | R18 | 5.4 | 1/1 |
-| 8 | P3.1.3 | Relações entre variáveis | 11 | 6/2/3 | 36% | Atenção | R15 | 5.0 | 2/2 |
-| 9 | P3.2.4 | Processamento distribuído | 11 | 5/1/5 | 36% | Atenção | R15 | 5.0 | 4/4 |
+| 5 | P3.3.3 | Métricas e efeitos das decisões | 29 | 9/1/19 | 28% | Atenção | R18 | 5.8 | 5/5 |
+| 6 | P3.1.5 | Preparação e transformação | 7 | 2/0/5 | 29% | Atenção | R18 | 5.4 | 1/1 |
+| 7 | P3.1.3 | Relações entre variáveis | 11 | 6/2/3 | 36% | Atenção | R15 | 5.0 | 2/2 |
+| 8 | P3.2.4 | Processamento distribuído | 11 | 5/1/5 | 36% | Atenção | R15 | 5.0 | 4/4 |
+| 9 | P3.3.4 | Redes neurais | 28 | 13/2/13 | 39% | Atenção | R19 | 4.9 | 5/5 |
 | 10 | P3.4.2 | Sustentação de soluções analíticas | 10 | 6/2/2 | 40% | Atenção | R17 | 4.8 | 4/4 |
-| 11 | P3.3.5 | Linguagem natural e modelos generativos | 16 | 7/0/9 | 44% | Atenção | R18 | 4.6 | 5/5 |
+| 11 | P3.3.5 | Linguagem natural e modelos generativos | 16 | 7/0/9 | 44% | Atenção | R18 | 4.5 | 5/5 |
 | 12 | P3.2.6 | Compartilhamento e proteção | 10 | 7/1/2 | 60% | Bom | R14 | 3.5 | 5/5 |
 | 13 | P3.3.1 | Seleção e construção de modelos | 4 | 3/0/1 | 75% | Bom | R16 | 3.0 | 2/2 |
 | 14 | P3.4.5 | Contratação e controle de soluções | 13 | 10/1/2 | 69% | Bom | R17 | 2.9 | 7/7 |
 | 15 | P3.4.3 | Governança e responsabilidade | 8 | 7/1/0 | 75% | Bom | R17 | 2.7 | 5/5 |
-| 16 | P3.2.5 | Qualidade e rastreabilidade | 12 | 10/0/2 | 83% | Bom | R16 | 2.0 | 5/5 |
-| 17 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.9 | 4/4 |
+| 16 | P3.2.5 | Qualidade e rastreabilidade | 12 | 10/0/2 | 83% | Bom | R16 | 1.9 | 5/5 |
+| 17 | P3.3.6 | Agentes e uso seguro de ferramentas | 4 | 4/0/0 | 100% | Bom | R12 | 1.8 | 4/4 |
 | 18 | P3.4.1 | Ciclo de vida e MLOps | 17 | 15/0/2 | 88% | Bom | R17 | 1.5 | 6/6 |
 | 19 | P3.2.1 | Modelagem e arquiteturas | 12 | 11/0/1 | 92% | Bom | R16 | 1.4 | 2/2 |
 | 20 | P3.1.4 | Programação para análise | 7 | 7/0/0 | 100% | Bom | R14 | 1.3 | 1/1 |
@@ -107,16 +107,18 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P2.1.2.1 | 7/4/1 |
 | P3.1.2.2 | 4/0/5 |
 | P3.1.5.1 | 2/0/5 |
+| P3.3.2.4 | 2/2/3 |
 | P3.3.3.2 | 1/0/5 |
-| P3.3.4.2 | 0/0/5 |
+| P3.3.4.2 | 3/0/5 |
 | P1.4.4.1 | 1/0/4 |
 | P3.1.3.1 | 1/1/3 |
-| P3.3.4.3 | 0/0/4 |
+| P3.3.4.3 | 3/0/4 |
 | P3.3.5.2 | 0/0/4 |
 | P3.3.5.4 | 2/0/4 |
 | P1.4.1.1 | 6/3/0 |
 | P1.4.2.1 | 1/0/3 |
 | P1.4.3.1 | 8/2/1 |
+| P3.3.4.1 | 2/1/2 |
 | P1.1.2.1 | 7/0/2 |
 | P1.1.7.2 | 0/0/2 |
 | P1.2.3.1 | 5/2/0 |
@@ -126,8 +128,7 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.2.4.4 | 0/0/2 |
 | P3.3.2.1 | 1/1/1 |
 | P3.3.2.3 | 0/0/2 |
-| P3.3.2.4 | 0/0/2 |
-| P3.3.4.1 | 0/0/2 |
+| P3.3.4.5 | 2/1/1 |
 | P3.4.1.6 | 5/0/2 |
 | P3.4.2.2 | 0/1/1 |
 | P1.1.3.1 | 3/1/0 |
@@ -163,8 +164,7 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.3.3.3 | 1/0/1 |
 | P3.3.3.4 | 0/0/1 |
 | P3.3.3.5 | 1/0/1 |
-| P3.3.4.4 | 0/0/1 |
-| P3.3.4.5 | 0/0/1 |
+| P3.3.4.4 | 3/0/1 |
 | P3.3.5.3 | 0/0/1 |
 | P3.4.2.3 | 3/1/0 |
 | P3.4.2.4 | 1/0/1 |
@@ -173,7 +173,7 @@ Texto completo de cada subitem em `scripts/edital_subitens.csv`.
 | P3.4.5.5 | 1/1/0 |
 | P3.4.5.6 | 1/0/1 |
 
-## Itens para revisão (163) — errados ou em branco na última vez em que apareceram
+## Itens para revisão (168) — errados ou em branco na última vez em que apareceram
 
 Use como base para questões de revisão com enunciado e contexto diferentes.
 
@@ -292,6 +292,9 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.2.2 | R14 | Em branco | E | Em um modelo que prevê atrasos de obras com dados de 2019 a 2025, a validação cruzada com embaralhamento aleatório dos registros é mais adequada que uma divisão temporal, pois aproveita melhor todos os dados disponíveis. |
 | P3.3.2.4 | R15 | Em branco | C | Aumentar a profundidade máxima de uma árvore de decisão tende a reduzir o viés e a aumentar a variância do modelo. |
 | P3.3.2.1 | R18 | Em branco | C | Ajustar os hiperparâmetros de um modelo com base no conjunto de validação e reportar o desempenho final no conjunto de teste, utilizado uma única vez, evita superestimar o desempenho do modelo em dados novos. |
+| P3.3.2.4 | R19 | Errado | C | Em uma árvore de decisão, limitar a profundidade máxima tende a aumentar o viés e a reduzir a variância do modelo. |
+| P3.3.2.4 | R19 | Em branco | C | Aumentar a regularização de uma rede neural, por exemplo elevando o coeficiente da penalidade L2, tende a reduzir a variância do modelo, podendo aumentar o seu viés. |
+| P3.3.2.4 | R19 | Errado | E | Ensembles por bagging, como as florestas aleatórias, reduzem principalmente o viés dos modelos de base, sem efeito relevante sobre a variância. |
 | P3.3.3.1 | R01 | Em branco | C | Num modelo de classificação para identificar possíveis fraudes em contratos públicos, aumentar o limiar de decisão tende a reduzir a sensibilidade e aumentar a especificidade do modelo. |
 | P3.3.3.1 | R01 | Em branco | C | Em um modelo de classificação treinado com dados altamente desbalanceados, uma acurácia elevada pode coexistir com baixa capacidade de identificar corretamente os casos da classe minoritária. |
 | P3.3.3.2 | R02 | Em branco | C | Em um problema de classificação de fraudes, a redução do limiar de decisão tende a aumentar a sensibilidade do modelo, podendo também aumentar a quantidade de falsos positivos. |
@@ -324,6 +327,8 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.3.4.2 | R16 | Em branco | E | Na retropropagação, apenas os pesos da camada de saída são atualizados, e os pesos das camadas ocultas permanecem fixos. |
 | P3.3.4.2 | R18 | Em branco | C | A função de ativação ReLU retorna zero para entradas negativas e a própria entrada para valores positivos, e seu uso em camadas ocultas ajuda a mitigar o problema do desaparecimento do gradiente. |
 | P3.3.4.3 | R18 | Em branco | E | Em redes recorrentes, o desaparecimento do gradiente facilita o aprendizado de dependências de longo prazo em sequências extensas, e as redes LSTM foram concebidas para intensificar esse efeito. |
+| P3.3.4.1 | R19 | Errado | C | Uma rede com uma única camada oculta, com número suficiente de neurônios e ativação não linear, pode aproximar qualquer função contínua em um domínio limitado, o que, entretanto, não garante que o treinamento encontre os pesos adequados. |
+| P3.3.4.5 | R19 | Errado | C | Em uma tarefa com poucos dados rotulados, congelar as camadas iniciais de uma rede pré-treinada e ajustar apenas as camadas finais reduz o número de parâmetros treinados e o risco de sobreajuste. |
 | P3.3.5.4 | R01 | Em branco | C | A técnica RAG permite que um modelo de linguagem consulte fontes externas de informação para fundamentar suas respostas, sem mudar os parâmetros do modelo. |
 | P3.3.5.2 | R04 | Em branco | C | Em sistemas com modelos de linguagem, embeddings podem representar textos como vetores, permitindo recuperar documentos por proximidade semântica mesmo quando a consulta e o documento usam palavras diferentes. |
 | P3.3.5.4 | R05 | Em branco | C | Em modelos de linguagem, o ajuste fino, fine-tuning, altera os parâmetros do modelo a partir de dados adicionais de treinamento. |
@@ -343,7 +348,7 @@ Use como base para questões de revisão com enunciado e contexto diferentes.
 | P3.4.5.5 | R15 | Errado | E | No termo de referência de uma solução de IA, requisitos de desempenho, como tempo de resposta e disponibilidade, são dispensáveis quando o fornecedor apresenta certificação de qualidade. |
 | P3.4.5.6 | R17 | Em branco | C | Em contratos de desenvolvimento de soluções analíticas, vincular o pagamento a entregas verificáveis, com critérios de aceite definidos, favorece a fiscalização em comparação com o pagamento por horas trabalhadas sem aferição de resultado. |
 
-## Temas das últimas rodadas (R17, R18) — evitar repetir em bloco
+## Temas das últimas rodadas (R18, R19) — evitar repetir em bloco
 
-- **R17:** P3.4.4.3 Descoberta contínua com usuários; P3.4.1.6 Concept drift sem drift de entrada; P3.4.2.3 Média estável esconde cauda de latência; P3.4.5.2 Licença não é custo total; P3.4.3.1 Documentação gera evidência auditável; P3.4.4.5 Produto de dados alinhado ao PDTIC; P3.4.2.4 Senha no código, mesmo em repositório privado; P3.4.1.2 Registro completo de experimentos; P3.4.5.6 Pagamento por entregas verificáveis; P3.4.3.3 Salvaguardas persistem após o treino; P3.4.4.2 Priorização por valor e esforço; P3.4.2.2 Memória limita LLM local; P3.4.5.3 Nuvem não dispensa equipe própria; P3.4.1.5 Versão anterior permite reversão; P3.4.3.2 Avaliação de impacto antes e durante; P3.4.5.4 Pesquisa de preços com várias fontes; P3.4.4.4 Sprints são do Scrum, WIP do Kanban; P3.4.2.1 Serviço gerenciado: menos manutenção, mais dependência; P3.4.5.5 Requisitos de proteção não só para sigilosos; P3.4.5.7 Propriedade intelectual definida em contrato
 - **R18:** P1.4.4.1 Princípio da exclusividade da LOA; P1.3.3.2 Impedimento exige comunicação e abstenção; P1.4.1.1 Autarquia criada por lei é descentralização; P1.1.9.2 Estatais e investimento em infraestrutura; P1.2.3.1 Informalidade reduz proteção social; P2.2.4.2.1 Poucas manifestações podem ser subnotificação; P2.3.3.2 Controle interno apoia a melhoria da gestão; P2.2.5.3 Combate à desinformação preserva pluralismo; P2.1.2.1 Risco residual é após o tratamento; P2.5.1.4 Primeira linha mantém os controles; P3.1.2.1 Probabilidade pela regra do produto; P3.1.2.2 Valor P não é probabilidade de H0; P3.3.4.2 ReLU e desaparecimento do gradiente; P3.3.4.3 LSTM combate o desaparecimento do gradiente; P3.1.1.1 IQR resiste a valores extremos; P3.2.3.1 Tempo de evento versus tempo de chegada; P3.3.3.1 Cálculo: precisão e sensibilidade trocadas; P3.3.2.1 Validação ajusta, teste avalia uma vez; P3.1.5.1 Padronização com parâmetros do treino; P3.3.5.4 Ajuste fino altera parâmetros
+- **R19:** P3.3.4.1 Perceptron converge se linearmente separável; P3.3.4.2 Sigmoide com entropia cruzada binária; P3.3.4.3 CNN detecta padrões locais; P3.3.4.4 Árvores competem em dados tabulares; P3.3.4.5 Pré-treino reduz necessidade de rótulos; P3.3.2.4 Erro alto em treino e validação é viés; P3.3.4.1 MLP: neurônio recebe todas as entradas; P3.3.4.2 Retropropagação vai da saída para a entrada; P3.3.4.3 Autoatenção é paralela e usa posição; P3.3.4.4 Rede profunda não serve para qualquer caso; P3.3.4.5 Transferência exige avaliar no destino; P3.3.2.4 Limitar profundidade: mais viés, menos variância; P3.3.4.1 Aproximação universal não garante treino; P3.3.4.2 Dropout regulariza no treino; P3.3.4.3 LSTM não elimina limite de contexto; P3.3.4.4 Explicabilidade em decisões sobre direitos; P3.3.4.5 Congelar camadas iniciais com poucos dados; P3.3.2.4 Regularização L2 reduz variância; P3.3.2.4 Treino perfeito e validação ruim é variância; P3.3.2.4 Bagging reduz variância
