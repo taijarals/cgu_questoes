@@ -18,7 +18,7 @@ Os 177 subitens estão em [`scripts/edital_subitens.csv`](scripts/edital_subiten
 | `simulados/` | **chat do simulado** (ChatGPT ou Claude) | Uma planilha por rodada: `CGU_Simulado_Rodada_NN.xlsx`. |
 | `frases/frases.md` | **chat do simulado** | Frases corretas para ouvir e fixar. |
 | `dados/` | **automático** (GitHub Actions) | Bases geradas a partir de todas as planilhas. Não editar à mão. |
-| `PROMPT.md`, `index.html`, `scripts/`, `modelos/`, `.github/` | **Claude** | Prompt, painel, scripts, modelo de planilha e automação. |
+| `PROMPT.md`, `index.html`, `revisao.js`, `scripts/`, `modelos/`, `.github/` | **Claude** | Prompt, painel, scripts, modelo de planilha e automação. |
 | `simulados/legado/` | ninguém | Planilhas cumulativas antigas (R01–R09), só como arquivo. O script não lê. |
 
 A cada push, o GitHub roda `scripts/atualizar_bases.py`, que lê **todas** as planilhas de `simulados/` (uma rodada cada) e regrava:
@@ -50,3 +50,7 @@ A cada push, o GitHub roda `scripts/atualizar_bases.py`, que lê **todas** as pl
 - Líquido = (certas − erradas) ÷ questões feitas, com as em branco contando no total.
 - Projeção na objetiva = líquido de cada prova × itens do edital × peso (P1: 40 × 1, P2: 40 × 1, P3: 90 × 2; máximo 260). Mínimos: P1 8, P2 12, P3 54, total 78.
 - Pontos em jogo de um assunto = (1 − líquido ajustado) × itens × peso ÷ nº de assuntos da prova. O líquido ajustado puxa o do assunto para a média da prova quando há poucas questões; assunto nunca treinado usa a média da prova − 15 pontos.
+
+## Cópia do painel no Claude e marcação de revisadas
+
+O painel também é publicado no Claude (para redes que bloqueiam o GitHub Pages). Essa cópia é o `index.html` deste repositório com a frase de data, a mensagem de erro e a linha `<script src="revisao.js"></script>` antes de `</body>`. O [`revisao.js`](revisao.js) põe a caixinha "revisada" em cada questão e guarda as marcações no banco do Claude, por usuário; a cada mudança ele dispara o evento `revisoes` com as chaves marcadas (`R12-5`), e o painel passa a mostrar o estado "Revisado" nos subitens e a contagem de questões por revisar. No GitHub Pages o `revisao.js` não é carregado e o painel funciona sem esses dois itens. A tarefa diária do Claude troca só os CSVs e a data da cópia: mudanças no `index.html` precisam ser republicadas lá à mão.
